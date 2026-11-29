@@ -2,7 +2,7 @@
   "scan_date": "2026-11-29",
   "total_ads": 51,
   "total_video_ads": 28,
-  "analyzed_video_ads": 17,
+  "analyzed_video_ads": 18,
   "failed_video_ads": 0,
   "competitors": [
     {
@@ -236,11 +236,11 @@
       "image_url": "",
       "analysis_status": "success",
       "video_analysis": {
-        "transcript": "التفريغ النصي للفيديو\n\nDon't tell your dreams to everybody around.\nSome people smile but want to see you down.\nKeep it quiet. Don't make a sound.\nLet your success be what shakes the ground.\nDon't tell your dreams to everybody around.\nSome people smile but want to see you down.\nKeep it quiet. Don't make a sound.\nLet your success be what shakes the ground.\nHaven't earned a million yet, but I'm aiming for the sky.\nOne day I'll fill a stadium, watch the crowd multiply.\n\n---",
-        "summary": "### 2. الملخص الاستراتيجي\n\n*   **الرسالة التحفيزية (Voiceover):** يستخدم الفيديو تعليقاً صوتياً ملهماً يركز على قيمة \"الخصوصية في العمل\" و\"التركيز على النتائج\" بدلاً من التباهي بالخطط، مما يبني علاقة عاطفية مع المشاهد ويجعله يربط بين \"النجاح\" وبين جودة العمل المقدم.\n*   **استراتيجية العرض البصري:** تم اعتماد أسلوب \"التصوير السينمائي القريب\" (Close-up) لتسليط الضوء على تفاصيل التعديلات الخارجية للسيارة، مما يعزز ثقة العميل في دقة العمل المهني في مركز العناية بالسيارات.\n*   **تكامل الهوية البصرية:** اختيار لون السيارة المطفي (Matte) مع الإضاءة الاحترافية في بيئة الورشة يعطي انطباعاً بالفخامة والتميز، مما يستهدف شريحة محددة من أصحاب السيارات الفاخرة (Luxury Car Owners).\n*   **عنصر \"المفاجأة\":** يبدأ الفيديو بشاشة هاتف فارغة ثم ينتقل بسلاسة إلى كواليس العمل، وهي حركة ذكية تشد الانتباه في الثواني الأولى (Hook) لمنع المستخدم من التمرير (Scroll).\n*   **الدعوة للعمل (CTA):** ينتهي الفيديو بظهور شعار الشركة بشكل خاطف، مما يعزز العلامة التجارية ويرسخ هويتها في ذهن المشاهد.",
+        "confidence": "normal",
         "processing_method": "gemini_video",
         "result_type": "video_understanding",
-        "confidence": "normal"
+        "summary": "### 2. الملخص الاستراتيجي\n\n*   **الرسالة التحفيزية (Voiceover):** يستخدم الفيديو تعليقاً صوتياً ملهماً يركز على قيمة \"الخصوصية في العمل\" و\"التركيز على النتائج\" بدلاً من التباهي بالخطط، مما يبني علاقة عاطفية مع المشاهد ويجعله يربط بين \"النجاح\" وبين جودة العمل المقدم.\n*   **استراتيجية العرض البصري:** تم اعتماد أسلوب \"التصوير السينمائي القريب\" (Close-up) لتسليط الضوء على تفاصيل التعديلات الخارجية للسيارة، مما يعزز ثقة العميل في دقة العمل المهني في مركز العناية بالسيارات.\n*   **تكامل الهوية البصرية:** اختيار لون السيارة المطفي (Matte) مع الإضاءة الاحترافية في بيئة الورشة يعطي انطباعاً بالفخامة والتميز، مما يستهدف شريحة محددة من أصحاب السيارات الفاخرة (Luxury Car Owners).\n*   **عنصر \"المفاجأة\":** يبدأ الفيديو بشاشة هاتف فارغة ثم ينتقل بسلاسة إلى كواليس العمل، وهي حركة ذكية تشد الانتباه في الثواني الأولى (Hook) لمنع المستخدم من التمرير (Scroll).\n*   **الدعوة للعمل (CTA):** ينتهي الفيديو بظهور شعار الشركة بشكل خاطف، مما يعزز العلامة التجارية ويرسخ هويتها في ذهن المشاهد.",
+        "transcript": "التفريغ النصي للفيديو\n\nDon't tell your dreams to everybody around.\nSome people smile but want to see you down.\nKeep it quiet. Don't make a sound.\nLet your success be what shakes the ground.\nDon't tell your dreams to everybody around.\nSome people smile but want to see you down.\nKeep it quiet. Don't make a sound.\nLet your success be what shakes the ground.\nHaven't earned a million yet, but I'm aiming for the sky.\nOne day I'll fill a stadium, watch the crowd multiply.\n\n---"
       }
     },
     {
@@ -321,7 +321,15 @@
       "cta": "إرسال رسالة",
       "ad_url": "https://www.facebook.com/ads/library/?id=999162582774607",
       "video_url": "https://scontent.famm2-3.fna.fbcdn.net/o1/v/t2/f2/m366/AQNyZ_ljAipr7V0pvAg4SosrrXGy_KlnghhyKCXP4lC86LxhYaOFeMfJwXWhoMH1hS1qqpulgQsErGuKvVTJeEiAgHnIrp2qv8UyHAn0hcz-4w.mp4?_nc_cat=107&_nc_oc=AdpNqu6Gm8HTCMmWMWVQOxg87l1RAOKETajVIf3B61wihUP-gNf5N-CSP0bAL102leg&_nc_sid=b66105&_nc_ht=scontent.famm2-3.fna.fbcdn.net&_nc_ohc=Be4NMdYaYiIQ7kNvwHWcaYr&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExNzA0ODUxODg2NjE2MzcsImFzc2V0X2FnZV9kYXlzIjo2LCJ2aV91c2VjYXNlX2lkIjoxMjM3MywiZHVyYXRpb25fcyI6NTMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=3bf5caf92638c035&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zRDE3NjFCNjBEMzE0QTk0OTVERTM5NTY4ODBERjhBQl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzA1NTMyNzIxNjk0RjQwMjRCOUIzNUY4Q0M3RUVCOUI0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaKxpSemqOUBBUCKAJDMywXQEqmZmZmZmYYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=dl3uKzavCzCzKjgHaFxOHA&_nc_ss=7b3a8&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeHGqY93b-GvXgJJSvXCY846Ouc95iw720I65z3mLDvbQhMTtHIbXwJOOioeILCeHslcNtc9zhYfBZ5sDi58KmGy&_nc_enc=UzsdcqeeJTM8uSNkxfslSloFuoDmjVN3mZ7FCSLi9Ct_dCXYpHEc9qirB--H4GMiRzFF_FEl5MnbYabztqImBfgs2jPq_qG4VYCPrpMRebIPeah9e8N1EFlcK88&oh=00_AQU9jQ7meT6HJRF3kOlsK5Z1Xldh-ZWGh1NWV1IMROLInQ&oe=6B11FA5D",
-      "image_url": ""
+      "image_url": "",
+      "analysis_status": "success",
+      "video_analysis": {
+        "transcript": "إليك تحليل الفيديو من منظور منافس:\n\n التفريغ النصي:\n\n\"تعال شوف، هاي الشكل الأول، وهي عندك كمان الشكل الثاني، وهي الشكل الثالث، وهي كمان الشكل الرابع. الأفرشة التركية اللي وفرلك إياها اليوم الدبل إم ما بتنتهي معلم، شوف التصاميم الجديدة ما أحلاها من فروشي الجي بي. فروشي بتجمع ما بين القماش وبنفس الوقت ما بين الجلد، مناسب جداً وخصوصاً للشتوية. شوف الألوان اللي وفرلك إياها معلم، والتصاميم الجديدة من الدبل إم، وطبعاً تنفيخات، شوف ما شاء الله قديش سميكة، بتعطيك راحة مش طبيعية معلم. شوف ما أحلى التصاميم، تصاميم بتلبق على جميع أنواع السيارات مهما يكون لون داخلية سيارتك سيلفر أو حتى أسود أو حتى بيج. كل الألوان بإذن الله رح تكون متوفرة عنا في الدبل إم حصرياً. إذا حبيت تركب عندك على سيارتك من هاي الفروش، احكيلي بس نوع سيارتك أو اللون والتصميم اللي عجبك، واحنا بنزودك بالأسعار مع كامل التفاصيل، وأهلاً وسهلاً فيكم.\"\n\n---",
+        "summary": "### 2. الملخص الاستراتيجي:\n\n*   **استغلال الجانب الحسي:** التركيز على جودة المواد (مزيج الجلد والقماش) وسماكة الحشوة (التنفيخات) يخاطب رغبة العميل في الراحة والتدفئة، خاصة في الشتاء.\n*   **استراتيجية التنوع:** عرض أربعة تصاميم مختلفة في فيديو واحد يضمن تغطية أكبر قدر من الأذواق وتوافق المنتج مع مختلف ألوان ديكورات السيارات (سيلفر، أسود، بيج).\n*   **خلق ميزة تنافسية (الحصرية):** وضع \"علامة تجارية\" (GB) والترويج لها كمنتجات \"تركية\" و\"حصرية\" لدى المتجر يعطي شعوراً بالتميز والندرة.\n*   **الدعوة لاتخاذ إجراء (CTA) مخصصة:** تم توجيه المستخدم لطلب السعر بناءً على \"نوع السيارة\" و\"التصميم المفضل\"، وهي خطوة ذكية لجمع بيانات العملاء وتسهيل عملية البيع المباشر عبر التعليقات أو الرسائل.\n*   **تعزيز الثقة:** تصوير الفيديو في موقع المتجر الفعلي (دبل إم) يضفي مصداقية وواقعية على العرض.",
+        "processing_method": "gemini_video",
+        "result_type": "video_understanding",
+        "confidence": "normal"
+      }
     },
     {
       "ad_id": "1147072531366233",
