@@ -2,7 +2,7 @@
   "scan_date": "2026-11-29",
   "total_ads": 51,
   "total_video_ads": 28,
-  "analyzed_video_ads": 26,
+  "analyzed_video_ads": 27,
   "failed_video_ads": 1,
   "competitors": [
     {
@@ -741,11 +741,11 @@
       "image_url": "",
       "analysis_status": "success",
       "video_analysis": {
-        "transcript": "بصفتي محللاً للمحتوى، أقدم لك تحليل الفيديو وفق الهيكل المطلوب:\n\n التفريغ النصي الكامل:\n\"واحد، واثنين، وثلاث، وأربعة، وأوعى تنعر بسيارتك إذا ما كنت مركب البريمبو المضيء، فقط 8 دنانير من داخل معرض غازي الزعبي وبالفرعين، وزيادة ليوم الأربعاء، شو بدك أصدم من هيك؟ وأوعى تحكي عن سيارتك 100% إذا ما كنت مركب بريمبو مضيء سيدي، تمام؟\"\n\n---",
-        "summary": "### 2. ملخص استراتيجي:\n*   **عنصر الجذب (The Hook):** استخدام \"الحركة\" والعد التنازلي لإثارة الانتباه، وربط المنتج بمشكلة شائعة (نعر/خدش السيارة) لتقديم الحل فوراً.\n*   **الرسالة البيعية:** التركيز على القيمة مقابل السعر (8 دنانير فقط) مع خلق حالة من \"الاستعجال\" (FOMO) من خلال تخصيص العرض ليوم محدد (يوم الأربعاء).\n*   **بناء الثقة:** استخدام أسلوب \"التحدي\" (إذا ما كنت مركب البريمبو لا تقل سيارتك 100%)، مما يضع المشاهد في حالة نفسية تشعره بأن المنتج هو \"معيار\" لجودة العناية بالسيارة.\n*   **التوظيف المكاني:** إظهار واجهة المحل بوضوح (معرض غازي الزعبي) لتعزيز المصداقية الجغرافية وتسهيل عملية الوصول للعملاء.\n*   **خلاصة الأداء:** فيديو ترويجي قصير ومكثف يعتمد على \"الكاريزما\" الشخصية والتحفيز المباشر، وهو أسلوب فعال جداً لمنصات الفيديو القصيرة (Reels/TikTok).",
+        "confidence": "normal",
         "processing_method": "gemini_video",
         "result_type": "video_understanding",
-        "confidence": "normal"
+        "summary": "### 2. ملخص استراتيجي:\n*   **عنصر الجذب (The Hook):** استخدام \"الحركة\" والعد التنازلي لإثارة الانتباه، وربط المنتج بمشكلة شائعة (نعر/خدش السيارة) لتقديم الحل فوراً.\n*   **الرسالة البيعية:** التركيز على القيمة مقابل السعر (8 دنانير فقط) مع خلق حالة من \"الاستعجال\" (FOMO) من خلال تخصيص العرض ليوم محدد (يوم الأربعاء).\n*   **بناء الثقة:** استخدام أسلوب \"التحدي\" (إذا ما كنت مركب البريمبو لا تقل سيارتك 100%)، مما يضع المشاهد في حالة نفسية تشعره بأن المنتج هو \"معيار\" لجودة العناية بالسيارة.\n*   **التوظيف المكاني:** إظهار واجهة المحل بوضوح (معرض غازي الزعبي) لتعزيز المصداقية الجغرافية وتسهيل عملية الوصول للعملاء.\n*   **خلاصة الأداء:** فيديو ترويجي قصير ومكثف يعتمد على \"الكاريزما\" الشخصية والتحفيز المباشر، وهو أسلوب فعال جداً لمنصات الفيديو القصيرة (Reels/TikTok).",
+        "transcript": "بصفتي محللاً للمحتوى، أقدم لك تحليل الفيديو وفق الهيكل المطلوب:\n\n التفريغ النصي الكامل:\n\"واحد، واثنين، وثلاث، وأربعة، وأوعى تنعر بسيارتك إذا ما كنت مركب البريمبو المضيء، فقط 8 دنانير من داخل معرض غازي الزعبي وبالفرعين، وزيادة ليوم الأربعاء، شو بدك أصدم من هيك؟ وأوعى تحكي عن سيارتك 100% إذا ما كنت مركب بريمبو مضيء سيدي، تمام؟\"\n\n---"
       }
     },
     {
@@ -762,7 +762,15 @@
       "cta": "زيارة الملف الشخصي على Instagram",
       "ad_url": "https://www.facebook.com/ads/library/?id=1171906688613925",
       "video_url": "https://scontent.fadj1-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQNOtTcKzDRXUybRPfAjykSZRU4D6Dl8CdYa8HiIUTP2Q6rRaG85P8GyV1G0bJ192QfnLHz3K0N1J3IvaR4kogcpoC5EZskiat_ZpGzDLGGjbA.mp4?_nc_cat=111&_nc_oc=Adobx7PQStvK-0b-mvvNqMmElyTcgpjc8Rh-7_YGMXCfxIteunIJWXu2CGZrlxLk-5I&_nc_sid=b66105&_nc_ht=scontent.fadj1-1.fna.fbcdn.net&_nc_ohc=B9CGHq0x9nQQ7kNvwHjzL-x&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyMDM5NjMwMDA0NjQ5MDgsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MjMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=5592c23665416dd0&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9GOTMyMDVBQ0YzNDM0MzU0QjhBREVBQ0VDMzQ5QjI5OV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0RDNDM5MzZENDdBQjRGN0JCRjA1NUVCQTE1OEUxRjg4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaYmO37w5_qBxUCKAJDMywXQDcqfvnbItEYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=ZPGOMYertvuUMq1mM08IBg&_nc_ss=7b3a8&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeE55ON7sHFPXUVspLRLAuXxl0H5m5y5r1iXQfmbnLmvWOU2oOwcld3bH0LyipZsUXl_IxHlQVlJfu6ynM8PMzMC&oh=00_AQXctnMF4R32xsekgkMXk0bLjEnwjcNLT_vBQYXcGu5obQ&oe=6B11F561",
-      "image_url": ""
+      "image_url": "",
+      "analysis_status": "success",
+      "video_analysis": {
+        "transcript": "إليك تحليل محتوى الفيديو بناءً على طلبك:\n\n التفريغ النصي للفيديو:\n\n\"بطّل إلك حجة، لأنه ستيكر البانوراما صار بس بـ 5 دنانير. خليك معي لنهاية الفيديو عشان تشوف الحبة هاي النظيفة، كيف رح تطلع من داخل معرض غازي الزعبي، وتعال أفرجيك الحبة هاي، كيف ستيكر البانوراما حولها من النظام العادي لنظام السبورت. وكل هذا وأكثر بس بخمس دنانير، يعني ما إلك حجة، يا بتلحق يا بتروح عليك والعروض متوفرة لنهاية يوم الأربعاء، شو بتستنى؟\"\n\n---",
+        "summary": "### 2. الملخص الاستراتيجي:\n\n*   **العرض الترويجي:** إطلاق تخفيضات \"صادمة\" على خدمة تركيب ستيكر البانوراما للسيارات (سعر موحد: 5 دنانير فقط).\n*   **عامل الجذب البصري:** الاعتماد على عرض عملي (قبل وبعد) للسيارات، مما يبرز التغيير الجمالي من الشكل العادي إلى المظهر الرياضي (Sporty look).\n*   **خلق حالة من الاستعجال (Scarcity & Urgency):** استخدام عبارات تحفيزية مثل \"ما إلك حجة\"، \"يا بتلحق يا بتروح عليك\"، وتحديد سقف زمني للعرض (نهاية يوم الأربعاء) لتحفيز الجمهور على اتخاذ قرار شراء فوري.\n*   **الجمهور المستهدف:** مالكو السيارات الشباب والمهتمون بتعديلات \"تزيين وكهرباء السيارات\" (Car Aesthetics).\n*   **طريقة العرض:** أسلوب مخاطبة مباشر، سريع، وغير متكلف، يركز على سهولة الحصول على الخدمة والسعر التنافسي، مما يعزز الثقة والانتشار العفوي للمحتوى.",
+        "processing_method": "gemini_video",
+        "result_type": "video_understanding",
+        "confidence": "normal"
+      }
     },
     {
       "ad_id": "1077881791920682",
