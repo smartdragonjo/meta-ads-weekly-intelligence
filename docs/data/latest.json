@@ -2,7 +2,7 @@
   "scan_date": "2026-11-29",
   "total_ads": 51,
   "total_video_ads": 28,
-  "analyzed_video_ads": 25,
+  "analyzed_video_ads": 26,
   "failed_video_ads": 1,
   "competitors": [
     {
@@ -717,11 +717,11 @@
       "image_url": "",
       "analysis_status": "success",
       "video_analysis": {
-        "transcript": "أهلاً بك. بصفتي محللاً للمحتوى الترويجي، إليك تحليل هذا الفيديو:\n\n التفريغ النصي للفيديو:\n\n\"بطل إلك حجة، لأنه ستيكر البانوراما صار بس بـ 5 دنانير. خليك معي لنهاية الفيديو عشان تشوف لي الحبة هاي النظيفة كيف رح تطلع من داخل معرض غازي الزعبي، وتعال أفرجيك الحبة هاي كيف ستيكر البانوراما حولها من النظام العادي لنظام السبورت. وكل هاد وأكثر بس بـ 5 دنانير، يعني ما إلك حجة، يا بتلحق يا بتروح عليك، والعروض متوفرة لنهاية يوم الأربعاء، شو بتستنى؟\"\n\n***",
-        "summary": "### 2. الملخص الاستراتيجي:\n\n*   **هوك (Hook) قوي ومباشر:** بدأ الفيديو بنفي الأعذار أمام العميل فوراً (\"بطل إلك حجة\") مع طرح عرض سعري مغرٍ جداً لكسر حاجز التردد.\n*   **خلق الإلحاح (Scarcity & Urgency):** استخدم استراتيجية الوقت المحدود (\"لنهاية يوم الأربعاء\") لضمان تحفيز المشاهد على اتخاذ إجراء سريع (Fear of missing out).\n*   **الإثبات البصري (Demonstration):** اعتمد على \"النتيجة النهائية\" في البداية لجذب الانتباه، ثم عرض التحويل المباشر للسيارة ليظهر القيمة المضافة للتعديل (تحويل السيارة من العادي إلى السبورت).\n*   **اللغة التسويقية:** استخدام أسلوب المخاطبة المباشرة والمحفزة (\"تعال أفرجيك\"، \"شو بتستنى؟\") يكسر الجمود بين العلامة التجارية والجمهور المستهدف.\n*   **تحديد الهدف:** التركيز على فئة محبي تعديل السيارات، مع الحفاظ على رسالة واضحة لا تتجاوز 25 ثانية لضمان استمرارية المشاهدة.",
+        "confidence": "normal",
         "processing_method": "gemini_video",
         "result_type": "video_understanding",
-        "confidence": "normal"
+        "summary": "### 2. الملخص الاستراتيجي:\n\n*   **هوك (Hook) قوي ومباشر:** بدأ الفيديو بنفي الأعذار أمام العميل فوراً (\"بطل إلك حجة\") مع طرح عرض سعري مغرٍ جداً لكسر حاجز التردد.\n*   **خلق الإلحاح (Scarcity & Urgency):** استخدم استراتيجية الوقت المحدود (\"لنهاية يوم الأربعاء\") لضمان تحفيز المشاهد على اتخاذ إجراء سريع (Fear of missing out).\n*   **الإثبات البصري (Demonstration):** اعتمد على \"النتيجة النهائية\" في البداية لجذب الانتباه، ثم عرض التحويل المباشر للسيارة ليظهر القيمة المضافة للتعديل (تحويل السيارة من العادي إلى السبورت).\n*   **اللغة التسويقية:** استخدام أسلوب المخاطبة المباشرة والمحفزة (\"تعال أفرجيك\"، \"شو بتستنى؟\") يكسر الجمود بين العلامة التجارية والجمهور المستهدف.\n*   **تحديد الهدف:** التركيز على فئة محبي تعديل السيارات، مع الحفاظ على رسالة واضحة لا تتجاوز 25 ثانية لضمان استمرارية المشاهدة.",
+        "transcript": "أهلاً بك. بصفتي محللاً للمحتوى الترويجي، إليك تحليل هذا الفيديو:\n\n التفريغ النصي للفيديو:\n\n\"بطل إلك حجة، لأنه ستيكر البانوراما صار بس بـ 5 دنانير. خليك معي لنهاية الفيديو عشان تشوف لي الحبة هاي النظيفة كيف رح تطلع من داخل معرض غازي الزعبي، وتعال أفرجيك الحبة هاي كيف ستيكر البانوراما حولها من النظام العادي لنظام السبورت. وكل هاد وأكثر بس بـ 5 دنانير، يعني ما إلك حجة، يا بتلحق يا بتروح عليك، والعروض متوفرة لنهاية يوم الأربعاء، شو بتستنى؟\"\n\n***"
       }
     },
     {
@@ -738,7 +738,15 @@
       "cta": "زيارة الملف الشخصي على Instagram",
       "ad_url": "https://www.facebook.com/ads/library/?id=1482657397301759",
       "video_url": "https://scontent.famm9-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQNhdBOZ_pVC3Mm-PI1MDQCnQU7YeQ470kjyzpqSFa_k9TBojhO7KIldqQA--RAU9i8Edsy-Gu9x2r7xRmMdlh3KL5Zx-xQ-AZBEIBqqI7QgKg.mp4?_nc_cat=106&_nc_oc=AdoWhoUjQdSFNh5T0PwLtJSbGc0kcuT7QzcamLKPgS1AVmr5_jEk5V8sl7EeF-BSZkE&_nc_sid=b66105&_nc_ht=scontent.famm9-1.fna.fbcdn.net&_nc_ohc=_XOMfwFeqxIQ7kNvwHvUkkD&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI1ODI1NjU5MzU2MDE2OTAsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MjEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=76c8a9aa0fd82364&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CMUY0QTYyRTdDMkQ0MkVBOENDRjQwNTk0RDU2NDdBQ19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzhCOTFGRjI5NzA5RDQwMDlCNDlCRjI1Q0JCQkM0OUVEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa04JrTj7WWCRUCKAJDMywXQDXMzMzMzM0YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=ZPGOMYertvuUMq1mM08IBg&_nc_ss=7b3a8&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeH0PoQ3ayUahnxFPbylujxmuMbi5VtCGQK4xuLlW0IZAt73W3K5BhEI7xkwCv5K-7qv1EHXi5fi72EX8XFfdFmt&oh=00_AQXlfZwd7D0DV-tZYFlyOO6Xbcvz2iL76Sr9pmqTLZijGw&oe=6B1205AA",
-      "image_url": ""
+      "image_url": "",
+      "analysis_status": "success",
+      "video_analysis": {
+        "transcript": "بصفتي محللاً للمحتوى، أقدم لك تحليل الفيديو وفق الهيكل المطلوب:\n\n التفريغ النصي الكامل:\n\"واحد، واثنين، وثلاث، وأربعة، وأوعى تنعر بسيارتك إذا ما كنت مركب البريمبو المضيء، فقط 8 دنانير من داخل معرض غازي الزعبي وبالفرعين، وزيادة ليوم الأربعاء، شو بدك أصدم من هيك؟ وأوعى تحكي عن سيارتك 100% إذا ما كنت مركب بريمبو مضيء سيدي، تمام؟\"\n\n---",
+        "summary": "### 2. ملخص استراتيجي:\n*   **عنصر الجذب (The Hook):** استخدام \"الحركة\" والعد التنازلي لإثارة الانتباه، وربط المنتج بمشكلة شائعة (نعر/خدش السيارة) لتقديم الحل فوراً.\n*   **الرسالة البيعية:** التركيز على القيمة مقابل السعر (8 دنانير فقط) مع خلق حالة من \"الاستعجال\" (FOMO) من خلال تخصيص العرض ليوم محدد (يوم الأربعاء).\n*   **بناء الثقة:** استخدام أسلوب \"التحدي\" (إذا ما كنت مركب البريمبو لا تقل سيارتك 100%)، مما يضع المشاهد في حالة نفسية تشعره بأن المنتج هو \"معيار\" لجودة العناية بالسيارة.\n*   **التوظيف المكاني:** إظهار واجهة المحل بوضوح (معرض غازي الزعبي) لتعزيز المصداقية الجغرافية وتسهيل عملية الوصول للعملاء.\n*   **خلاصة الأداء:** فيديو ترويجي قصير ومكثف يعتمد على \"الكاريزما\" الشخصية والتحفيز المباشر، وهو أسلوب فعال جداً لمنصات الفيديو القصيرة (Reels/TikTok).",
+        "processing_method": "gemini_video",
+        "result_type": "video_understanding",
+        "confidence": "normal"
+      }
     },
     {
       "ad_id": "1171906688613925",
