@@ -2,7 +2,7 @@
   "scan_date": "2026-11-29",
   "total_ads": 51,
   "total_video_ads": 28,
-  "analyzed_video_ads": 23,
+  "analyzed_video_ads": 24,
   "failed_video_ads": 1,
   "competitors": [
     {
@@ -690,7 +690,15 @@
       "cta": "زيارة الملف الشخصي",
       "ad_url": "https://www.facebook.com/ads/library/?id=1821445382434712",
       "video_url": "https://scontent.famm12-1.fna.fbcdn.net/o1/v/t2/f2/m367/AQNEl3HbwHllUormiC0rwEIGjIgIPjZ54mcGTidWQVLfhEXe__nA5x7-KgOJqxGntc2L0w1bjiIfT9eBxnzU8Yl-LCQxBwOYIM8fi9sfZg.mp4?_nc_cat=108&_nc_oc=AdpzWUtVEm67j-5kQjMY31dM47boRHa5hq-3lPJpfCpcT0SBKWzIFTZXOc12lM94v4E&_nc_sid=ef5aa3&_nc_ht=scontent.famm12-1.fna.fbcdn.net&_nc_ohc=rrYyzAoor-0Q7kNvwF4wNsJ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxOTE4MTY1MTc5NTAxMTk0LCJhc3NldF9hZ2VfZGF5cyI6MCwidmlfdXNlY2FzZV9pZCI6MTIzNzQsImR1cmF0aW9uX3MiOjIxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=ZPGOMYertvuUMq1mM08IBg&_nc_ss=7b3a8&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeH_eVd7DAwpsWrXWMPjzcv2gDp7jt111p6AOnuO3XXWnmB6n4H1IOknz4Y63f4tLCRByOrKd20_6Hfuhw98FXtx&oh=00_AQX4tGB22zCVBdUv2zhLLtSR8hHf2leBbstVCrW3kJD5Tg&oe=6B11DC2E",
-      "image_url": ""
+      "image_url": "",
+      "analysis_status": "success",
+      "video_analysis": {
+        "transcript": "بصفتي محلل محتوى، إليك تحليل الفيديو وفقاً للهيكل المطلوب:\n\n التفريغ النصي:\n\"واحد، واثنين، وثلاث، وأربعة، وأوعى تنعر بسيارتك إذا ما كنت مركب البريمبو المضيء، فقط ثمن دنانير من داخل معرض غازي الزعبي وبالفرعين، وزي ما بدك وزيادة ويوم الأربعاء، شو بدك أصدع من هيك؟ وأوعى تحكي عن سيارتك 100% إذا ما كنت مركب بريمبو مضيء سيدي، تمام؟\"\n\n---",
+        "summary": "### 2. الملخص الاستراتيجي:\n*   **خطاف بصري (Visual Hook):** استخدام منتج \"بريمبو\" ضخم وغير مألوف الحجم لجذب الانتباه فوراً وكسر رتابة التصفح.\n*   **أسلوب الطرح:** الاعتماد على نبرة صوت حماسية وسريعة تتناسب مع جمهور الشباب، مع توظيف أسلوب \"التحدي\" (أوعى تحكي عن سيارتك..) لإثارة دافع الشراء.\n*   **القيمة التسويقية:** التركيز على السعر التنافسي (8 دنانير) وذكر الموقع الجغرافي (فرعين) لتعزيز الثقة وتسهيل الوصول.\n*   **دعوة للعمل (CTA):** ربط المنتج بالهوية الشخصية لصاحب السيارة (سيارتك مش 100% بدون البريمبو)، مما يخلق حاجة نفسية ملحة للاقتناء.\n*   **الخلاصة:** الفيديو يمثل نموذجاً ممتازاً للتسويق بالترفيه (Edutainment) الموجه لمحبي تعديل السيارات، حيث يتم التركيز على \"التجربة\" والجاذبية البصرية قبل المواصفات التقنية.",
+        "processing_method": "gemini_video",
+        "result_type": "video_understanding",
+        "confidence": "normal"
+      }
     },
     {
       "ad_id": "1158911029965021",
