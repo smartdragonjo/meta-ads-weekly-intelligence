@@ -1017,6 +1017,16 @@
     },
     "status": "success"
   },
+  "1182796714265979": {
+    "analysis": {
+      "confidence": "normal",
+      "processing_method": "gemini_video",
+      "result_type": "video_understanding",
+      "summary": "### 2. الملخص الاستراتيجي\n\n*   **الرسالة التحفيزية (Voiceover):** يستخدم الفيديو تعليقاً صوتياً ملهماً يركز على قيمة \"الخصوصية في العمل\" و\"التركيز على النتائج\" بدلاً من التباهي بالخطط، مما يبني علاقة عاطفية مع المشاهد ويجعله يربط بين \"النجاح\" وبين جودة العمل المقدم.\n*   **استراتيجية العرض البصري:** تم اعتماد أسلوب \"التصوير السينمائي القريب\" (Close-up) لتسليط الضوء على تفاصيل التعديلات الخارجية للسيارة، مما يعزز ثقة العميل في دقة العمل المهني في مركز العناية بالسيارات.\n*   **تكامل الهوية البصرية:** اختيار لون السيارة المطفي (Matte) مع الإضاءة الاحترافية في بيئة الورشة يعطي انطباعاً بالفخامة والتميز، مما يستهدف شريحة محددة من أصحاب السيارات الفاخرة (Luxury Car Owners).\n*   **عنصر \"المفاجأة\":** يبدأ الفيديو بشاشة هاتف فارغة ثم ينتقل بسلاسة إلى كواليس العمل، وهي حركة ذكية تشد الانتباه في الثواني الأولى (Hook) لمنع المستخدم من التمرير (Scroll).\n*   **الدعوة للعمل (CTA):** ينتهي الفيديو بظهور شعار الشركة بشكل خاطف، مما يعزز العلامة التجارية ويرسخ هويتها في ذهن المشاهد.",
+      "transcript": "التفريغ النصي للفيديو\n\nDon't tell your dreams to everybody around.\nSome people smile but want to see you down.\nKeep it quiet. Don't make a sound.\nLet your success be what shakes the ground.\nDon't tell your dreams to everybody around.\nSome people smile but want to see you down.\nKeep it quiet. Don't make a sound.\nLet your success be what shakes the ground.\nHaven't earned a million yet, but I'm aiming for the sky.\nOne day I'll fill a stadium, watch the crowd multiply.\n\n---"
+    },
+    "status": "success"
+  },
   "1188436217203215": {
     "analysis": {
       "confidence": "normal",

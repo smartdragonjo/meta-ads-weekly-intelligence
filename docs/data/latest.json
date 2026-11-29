@@ -2,7 +2,7 @@
   "scan_date": "2026-11-29",
   "total_ads": 51,
   "total_video_ads": 28,
-  "analyzed_video_ads": 16,
+  "analyzed_video_ads": 17,
   "failed_video_ads": 0,
   "competitors": [
     {
@@ -132,11 +132,11 @@
       "image_url": "",
       "analysis_status": "success",
       "video_analysis": {
-        "transcript": "التفريغ النصي\n\"الفرش القصة التركي، ركزلي على هالاسم، بس بعشر دنانير، تعال معي لهون. شوفلي الفروش يا معلم، الأطقم التركي الأصلي، في منه قماش وفي جلد، عندك البلد إن، وعندك العادي، ولا تنسى الـ RZ، كله عليه خصومات 25%. \nتعال معي لهون يا معلم، هسه عندك الفرش الجلد، عندك الـ 10D والـ 9D، الـ 10D والـ 9D راح يكون بس بـ 30 دينار. وعندك الفرش الجلد ابتداءً بس راح يكون بـ 23 دينار الجلد التقيل، وفي منه أكتر من لون.\nولا تنسى المخصص لكافة أنواع السيارات؛ الـ ID4، الـ ID6، الـ ID3، والـ Rav4 موجود، وعندك الشانجان الـ E-Star، الـ BYD، أي نوع بلد إن ريكارو موجود راح يكون بس بـ 25 دينار، وأهلاً وسهلاً بالجميع، وبتشرفونا.\"",
-        "summary": "### 2. الملخص الاستراتيجي\n* **استراتيجية التسعير:** الاعتماد على \"سعر الجذب\" (ابتداءً من 10 دنانير) لجذب انتباه العميل، مع تقديم عروض خصم واضحة بنسبة 25% لإضفاء طابع الاستعجال والفرصة.\n* **إدارة التشكيلة:** عرض تنوع كبير في المنتجات (قماش، جلد 10D، 9D، مخصص لموديلات سيارات محددة)، مما يغطي كافة شرائح العملاء واحتياجاتهم التقنية والجمالية.\n* **التركيز على القيمة:** تسليط الضوء على \"الجودة\" (التركي الأصلي) مقابل السعر التنافسي، وتحديد أسعار ثابتة ومباشرة للنماذج المختلفة لتعزيز الثقة.\n* **أسلوب العرض:** استخدام لغة تسويقية حماسية ومباشرة (أسلوب النداء والحوار المباشر)، مع تجول سريع في المعرض لتأكيد وفرة المخزون، مما يوحي بالموثوقية وتعدد الخيارات.",
+        "confidence": "normal",
         "processing_method": "gemini_video",
         "result_type": "video_understanding",
-        "confidence": "normal"
+        "summary": "### 2. الملخص الاستراتيجي\n* **استراتيجية التسعير:** الاعتماد على \"سعر الجذب\" (ابتداءً من 10 دنانير) لجذب انتباه العميل، مع تقديم عروض خصم واضحة بنسبة 25% لإضفاء طابع الاستعجال والفرصة.\n* **إدارة التشكيلة:** عرض تنوع كبير في المنتجات (قماش، جلد 10D، 9D، مخصص لموديلات سيارات محددة)، مما يغطي كافة شرائح العملاء واحتياجاتهم التقنية والجمالية.\n* **التركيز على القيمة:** تسليط الضوء على \"الجودة\" (التركي الأصلي) مقابل السعر التنافسي، وتحديد أسعار ثابتة ومباشرة للنماذج المختلفة لتعزيز الثقة.\n* **أسلوب العرض:** استخدام لغة تسويقية حماسية ومباشرة (أسلوب النداء والحوار المباشر)، مع تجول سريع في المعرض لتأكيد وفرة المخزون، مما يوحي بالموثوقية وتعدد الخيارات.",
+        "transcript": "التفريغ النصي\n\"الفرش القصة التركي، ركزلي على هالاسم، بس بعشر دنانير، تعال معي لهون. شوفلي الفروش يا معلم، الأطقم التركي الأصلي، في منه قماش وفي جلد، عندك البلد إن، وعندك العادي، ولا تنسى الـ RZ، كله عليه خصومات 25%. \nتعال معي لهون يا معلم، هسه عندك الفرش الجلد، عندك الـ 10D والـ 9D، الـ 10D والـ 9D راح يكون بس بـ 30 دينار. وعندك الفرش الجلد ابتداءً بس راح يكون بـ 23 دينار الجلد التقيل، وفي منه أكتر من لون.\nولا تنسى المخصص لكافة أنواع السيارات؛ الـ ID4، الـ ID6، الـ ID3، والـ Rav4 موجود، وعندك الشانجان الـ E-Star، الـ BYD، أي نوع بلد إن ريكارو موجود راح يكون بس بـ 25 دينار، وأهلاً وسهلاً بالجميع، وبتشرفونا.\""
       }
     },
     {
@@ -233,7 +233,15 @@
       "cta": "إرسال رسالة",
       "ad_url": "https://www.facebook.com/ads/library/?id=1182796714265979",
       "video_url": "https://scontent.famm9-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQMiOOe5xuu-5zkPx3QAokbR_8UaHxMC7pf_zZbj-ba8jDLizNKZmRkXxVo45MY2P4dpN8p3FGmnGaBmtA4Pv2a5E2XL4b81uVYkiLPnH9ic9Q.mp4?_nc_cat=107&_nc_oc=AdqjsVJgshwVYgqVOSCeCI_N9WNYCed9P_ZGOfANFSPSnbgGZtyjkRgqLZtK5JpdNB0&_nc_sid=b66105&_nc_ht=scontent.famm9-1.fna.fbcdn.net&_nc_ohc=MoML4pEp7K8Q7kNvwEpoqmG&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2NzA2NTA4MTc3MzgzMzAsImFzc2V0X2FnZV9kYXlzIjozMywidmlfdXNlY2FzZV9pZCI6MTIzNzMsImR1cmF0aW9uX3MiOjM5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=edc51f77c296384d&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8yNzAzODE3QzUwREQ0Q0I4OEU4REEyRDE5NDEzMzdEMF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzRGMTQ1N0NCOTEyMzQ2QjRBMjI5MjlDMUUzMjJDMTFCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa02cfI1tz3BRUCKAJDMywXQEOmZmZmZmYYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=dl3uKzavCzCzKjgHaFxOHA&_nc_ss=7b3a8&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeF6ATsHewZ8CD2N9WhmRqNx7MY2KbVWKe7sxjYptVYp7kBcslCl3IjXIG_ze4dOpjZQ-xlY9I7CfC1RV57Lxy1X&oh=00_AQVwcv1Ce8G7Z-yk--8On7KIgfRN4-IXl1GHZ_hggExZ2w&oe=6B120B1D",
-      "image_url": ""
+      "image_url": "",
+      "analysis_status": "success",
+      "video_analysis": {
+        "transcript": "التفريغ النصي للفيديو\n\nDon't tell your dreams to everybody around.\nSome people smile but want to see you down.\nKeep it quiet. Don't make a sound.\nLet your success be what shakes the ground.\nDon't tell your dreams to everybody around.\nSome people smile but want to see you down.\nKeep it quiet. Don't make a sound.\nLet your success be what shakes the ground.\nHaven't earned a million yet, but I'm aiming for the sky.\nOne day I'll fill a stadium, watch the crowd multiply.\n\n---",
+        "summary": "### 2. الملخص الاستراتيجي\n\n*   **الرسالة التحفيزية (Voiceover):** يستخدم الفيديو تعليقاً صوتياً ملهماً يركز على قيمة \"الخصوصية في العمل\" و\"التركيز على النتائج\" بدلاً من التباهي بالخطط، مما يبني علاقة عاطفية مع المشاهد ويجعله يربط بين \"النجاح\" وبين جودة العمل المقدم.\n*   **استراتيجية العرض البصري:** تم اعتماد أسلوب \"التصوير السينمائي القريب\" (Close-up) لتسليط الضوء على تفاصيل التعديلات الخارجية للسيارة، مما يعزز ثقة العميل في دقة العمل المهني في مركز العناية بالسيارات.\n*   **تكامل الهوية البصرية:** اختيار لون السيارة المطفي (Matte) مع الإضاءة الاحترافية في بيئة الورشة يعطي انطباعاً بالفخامة والتميز، مما يستهدف شريحة محددة من أصحاب السيارات الفاخرة (Luxury Car Owners).\n*   **عنصر \"المفاجأة\":** يبدأ الفيديو بشاشة هاتف فارغة ثم ينتقل بسلاسة إلى كواليس العمل، وهي حركة ذكية تشد الانتباه في الثواني الأولى (Hook) لمنع المستخدم من التمرير (Scroll).\n*   **الدعوة للعمل (CTA):** ينتهي الفيديو بظهور شعار الشركة بشكل خاطف، مما يعزز العلامة التجارية ويرسخ هويتها في ذهن المشاهد.",
+        "processing_method": "gemini_video",
+        "result_type": "video_understanding",
+        "confidence": "normal"
+      }
     },
     {
       "ad_id": "1629696941978436",
