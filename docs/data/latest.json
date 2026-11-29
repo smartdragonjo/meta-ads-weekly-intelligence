@@ -3,7 +3,7 @@
   "total_ads": 51,
   "total_video_ads": 28,
   "analyzed_video_ads": 23,
-  "failed_video_ads": 0,
+  "failed_video_ads": 1,
   "competitors": [
     {
       "name": "Alibaba.com",
@@ -444,11 +444,11 @@
       "image_url": "",
       "analysis_status": "success",
       "video_analysis": {
-        "transcript": "إليك تحليل الفيديو المطلوب بناءً على طلبك:\n\n التفريغ النصي للفيديو:\n\n\"اليوم وفرت لك شي جديد عندنا هون في الدبل إم. طبعاً، لكراسي السيارة الأصليات، إذا حبيت إنك تركب عليهم شي، لا قماش ولا جلد فوق الفرش الأصلي، وفرت لك النايلون اللي بيركب على الكراسي على الظهر والمقعد والكراسي الخلفية، وسقفية السيارة. وخصوصاً لجماعة التطبيقات اللي بيشتغلوا على السيارة وبتعرضوا للشوارع، للمطبات وللجُور، وممكن إنه شي ينكب عالفرش، أو للي عنده أطفال وللسيارات الخصوصي إذا الولد الصغير بيخبطلك على الكرسي عشان تحميه، ولازم تركب هاد النايلون على فرش سيارتك عشان لو انكب شي عليها تقدر تمسحه وتغسله بالمي بسهولة. وطبعاً هاد بيركب على كل قطع السيارة، على الكراسي، المقاعد، والظهر، وبيركب للأرضيات والسقفية، وإذا حبيت تعمل شمسية السيارة بيزبط عليه. وهيك صرت تعرف عن الحماية الداخلية لسيارتك، اكتبلي أي جزء حاب تعمله في السيارة، لنجاوبك بالتكاليف، وأهلاً وسهلاً بالجميع.\"\n\n---",
-        "summary": "### 2. الملخص الاستراتيجي:\n\n*   **القيمة المقترحة:** تقديم خدمة تركيب \"غلاف نايلون\" واقي للمقصورة الداخلية للسيارات.\n*   **الجمهور المستهدف:** \n    *   سائقو تطبيقات النقل (لمواجهة كثرة الاستخدام).\n    *   العائلات التي لديها أطفال (لحماية الفرش من الاتساخ).\n    *   أصحاب السيارات الذين يرغبون في الحفاظ على قيمة الفرش الأصلي.\n*   **نقاط القوة التنافسية:**\n    *   تغطية شاملة (مقاعد، أرضيات، سقفية، شماسات).\n    *   سهولة الصيانة (قابلة للغسل والمسح).\n    *   المرونة (يمكن تركيبها فوق الفرش الأصلي دون الحاجة لإزالته).\n*   **استراتيجية التفاعل (Call to Action):** دفع العميل للتعليق (Comment) بطلب تسعير مخصص، مما يرفع من معدل التفاعل (Engagement) ويزيد من فرص التحويل (Conversion).",
+        "confidence": "normal",
         "processing_method": "gemini_video",
         "result_type": "video_understanding",
-        "confidence": "normal"
+        "summary": "### 2. الملخص الاستراتيجي:\n\n*   **القيمة المقترحة:** تقديم خدمة تركيب \"غلاف نايلون\" واقي للمقصورة الداخلية للسيارات.\n*   **الجمهور المستهدف:** \n    *   سائقو تطبيقات النقل (لمواجهة كثرة الاستخدام).\n    *   العائلات التي لديها أطفال (لحماية الفرش من الاتساخ).\n    *   أصحاب السيارات الذين يرغبون في الحفاظ على قيمة الفرش الأصلي.\n*   **نقاط القوة التنافسية:**\n    *   تغطية شاملة (مقاعد، أرضيات، سقفية، شماسات).\n    *   سهولة الصيانة (قابلة للغسل والمسح).\n    *   المرونة (يمكن تركيبها فوق الفرش الأصلي دون الحاجة لإزالته).\n*   **استراتيجية التفاعل (Call to Action):** دفع العميل للتعليق (Comment) بطلب تسعير مخصص، مما يرفع من معدل التفاعل (Engagement) ويزيد من فرص التحويل (Conversion).",
+        "transcript": "إليك تحليل الفيديو المطلوب بناءً على طلبك:\n\n التفريغ النصي للفيديو:\n\n\"اليوم وفرت لك شي جديد عندنا هون في الدبل إم. طبعاً، لكراسي السيارة الأصليات، إذا حبيت إنك تركب عليهم شي، لا قماش ولا جلد فوق الفرش الأصلي، وفرت لك النايلون اللي بيركب على الكراسي على الظهر والمقعد والكراسي الخلفية، وسقفية السيارة. وخصوصاً لجماعة التطبيقات اللي بيشتغلوا على السيارة وبتعرضوا للشوارع، للمطبات وللجُور، وممكن إنه شي ينكب عالفرش، أو للي عنده أطفال وللسيارات الخصوصي إذا الولد الصغير بيخبطلك على الكرسي عشان تحميه، ولازم تركب هاد النايلون على فرش سيارتك عشان لو انكب شي عليها تقدر تمسحه وتغسله بالمي بسهولة. وطبعاً هاد بيركب على كل قطع السيارة، على الكراسي، المقاعد، والظهر، وبيركب للأرضيات والسقفية، وإذا حبيت تعمل شمسية السيارة بيزبط عليه. وهيك صرت تعرف عن الحماية الداخلية لسيارتك، اكتبلي أي جزء حاب تعمله في السيارة، لنجاوبك بالتكاليف، وأهلاً وسهلاً بالجميع.\"\n\n---"
       }
     },
     {
@@ -545,7 +545,8 @@
       "cta": "",
       "ad_url": "https://www.facebook.com/ads/library/?id=1023090396759933",
       "video_url": "https://scontent.famm12-1.fna.fbcdn.net/o1/v/t2/f2/m311/AQPs3sO9xkA9wojO28tLSBBOYhIr0pzeTLg-o8-tqZDe1DwikT4nY9KCu7pgvgjDPYilQJkE120DquHwFh18Sa4583hL2LPE1c8H7aNJ2JPEUthIvGRDwt15np5Q7in7NNg3NhcTWF86-Izb-YnqJLpLBtxznh4WG4WCANQ.mp4?_nc_cat=1&_nc_oc=Ado2UkIWt8Wxq32qQ70zwIZgXOth7fKu3KCmEKUpwpi-fUkuULhghUip88LRSFW6898&_nc_sid=b66105&_nc_ht=scontent.famm12-1.fna.fbcdn.net&_nc_ohc=HJ3XyD_rqskQ7kNvwFqn5P7&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNjQwLmRhc2hfbGl2ZV9tZF9mcmFnXzJfdmlkZW8iLCJ4cHZfYXNzZXRfaWQiOjE5MTYyNjM4NjMwODY1OTMsImFzc2V0X2FnZV9kYXlzIjo0LCJ2aV91c2VjYXNlX2lkIjoxMjM3MywiZHVyYXRpb25fcyI6MjE5MDMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=5e1b4e0fe680f711&_nc_vs=HBksFQIYeHdhc2xpdmVfZmJfcGVybWFuZW50LzA5NzdBQzExRjIzNzRERDJBNjUzNTc1NjFFNjQ1ODlBX3dhc19saXZlX3JlbXV4X2Rhc2hfb2lsX3dpdGhfbGl2ZV90b192b2RfbWFwLXZpZGVvX291dHB1dF9kYXNoLm1wNBUAAsgBEgAVAhh4d2FzbGl2ZV9mYl9wZXJtYW5lbnQvMzU3Q0FDM0VBMDg5NEU2Njg4NEVFQjQ5OTgwMUVEQTJfd2FzX2xpdmVfcmVtdXhfZGFzaF9vaWxfd2l0aF9saXZlX3RvX3ZvZF9tYXAtYXVkaW9fb3V0cHV0X2Rhc2gubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJoK4162etecGFQIoAkMzLBdA1WPogxJumBgZZGFzaF9saXZlX21kX2ZyYWdfMl92aWRlbxEAdQBlqsEBAA&_nc_gid=dl3uKzavCzCzKjgHaFxOHA&_nc_zt=28&_nc_eui2=AeHoxVCMpb9ifQOcTW-5l1AwzrrF3Yiivk7OusXdiKK-To3dDmrqROj1--9AmLYzmIdNsJkZV2tsJwXNiCNN7qjC&_nc_ss=7b3a8&_nc_enc=U8-0KMT6FQbruERaIFl3AIt5NscAF3STZ-F2B-anLOGp9hRPBx15BvkyCKpO1oYrswXa6y4i-Y6xdt_En42naPv_4IXj9eOjhiAlK7AFE74ns7UJsmxSHMPTbC4&oh=00_AQUMNdLj55BD9ptxwBMz-1PTVUX7bQXDbd8zH_AM6fAkCQ&oe=6B0DE570",
-      "image_url": ""
+      "image_url": "",
+      "analysis_status": "failed"
     },
     {
       "ad_id": "2386664588772487",
