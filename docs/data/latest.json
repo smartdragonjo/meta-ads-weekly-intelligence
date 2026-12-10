@@ -1,10 +1,17 @@
 {
-  "scan_date": "2026-12-09",
-  "total_ads": 18,
-  "total_video_ads": 16,
-  "analyzed_video_ads": 16,
+  "scan_date": "2026-12-10",
+  "total_ads": 20,
+  "total_video_ads": 17,
+  "analyzed_video_ads": 14,
   "failed_video_ads": 0,
   "competitors": [
+    {
+      "name": "2X For Car Accessories",
+      "total_ads": 3,
+      "video_count": 3,
+      "image_count": 0,
+      "carousel_count": 0
+    },
     {
       "name": "الدلال لزينه واكسسوارات السيارات",
       "total_ads": 6,
@@ -21,20 +28,92 @@
     },
     {
       "name": "الربيع لكهرباء وزينة السيارات",
-      "total_ads": 3,
-      "video_count": 3,
+      "total_ads": 2,
+      "video_count": 1,
       "image_count": 0,
-      "carousel_count": 0
+      "carousel_count": 1
     },
     {
       "name": "غازي الزعبي لزينة و كهرباء السيارات",
       "total_ads": 6,
       "video_count": 5,
-      "image_count": 1,
-      "carousel_count": 0
+      "image_count": 0,
+      "carousel_count": 1
     }
   ],
   "ads": [
+    {
+      "ad_id": "2322688011906492",
+      "page_id": "100773029292617",
+      "page_name": "2X For Car Accessories",
+      "ad_body": "🔥🔥 مش شاشة سيارة… هاي نقلة تكنولوجية كاملة لسيارتك! 🔥🔥 أقوى شاشة ممكن تركّبها بسيارتك، كل التكنولوجيا اللي بتتمناها بمكان واحد! 🤯 🚀 Apple CarPlay 🚀 Android Auto 🚀 نظام Android كامل وتطبيقاتك كلها 🚀 تسجيل طريق DVR 🚀 كاميرا ريفرس 🚀 يوتيوب وخرائط وتطبيقات 🚀 ومميزات جبّارة بتخلي تجربة القيادة بمستوى ثاني! بدك يوتيوب؟ موجود! بدك خرائط؟ موجود! بدك تسجيل طريق؟ موجود! كل ميزة نفسك فيها رح تلاقيها بهاي الشاشة! 🔥 📍 معارض 2X 📞 0797146667 2X مش بس بنبيع إكسسوارات… إحنا بنغيّر تجربة سيارتك!",
+      "ad_title": "",
+      "start_date": "2026-11-19",
+      "is_active": "TRUE",
+      "format": "VIDEO",
+      "media_type": "video",
+      "platforms": "",
+      "cta": "",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2322688011906492",
+      "video_url": "https://video-otp1-1.xx.fbcdn.net/o1/v/t2/f2/m367/AQNfnFhNlFDI0IeMRnThDP5h3QGOApIUrTu0nLLLjeleRDDHXbhpfsa8zNbPUGLnoP5ovI512_C1TIYHp_Qm5yOal06S4MVLBjO0fpsyaQ.mp4?_nc_cat=110&_nc_sid=ef5aa3&_nc_ht=video-otp1-1.xx.fbcdn.net&_nc_ohc=igXGQM_HzeEQ7kNvwGBr-xt&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl8zNjBwIiwieHB2X2Fzc2V0X2lkIjoyNTk2MjY3Nzg3NTE3NTc2LCJhc3NldF9hZ2VfZGF5cyI6MjAsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjo5MSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=zfSgk_q9TgAbVF6URtvccw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4GhhRuEclLPZLKF7eRyZBepfBQsymCm7KiN2we5SNy_QdcKXsn1UjjctdMLht_3mqMWMpPlQIQWaSlvYCW-3UTDHQLXKeiHNzPQ8AtX9OKumdrphGfENYCQRhA&oh=00_AQVRtJRS4_HcGxtyAGl6FAwel3tt55r8Sfx3huLRPQ_1iQ&oe=6B201990",
+      "image_url": "",
+      "analysis_status": "success",
+      "video_analysis": {
+        "confidence": "normal",
+        "processing_method": "gemini_video",
+        "result_type": "video_understanding",
+        "summary": "### 2. الملخص الاستراتيجي\n* **استهداف الشريحة**: يركز الفيديو على أصحاب السيارات التي لا تدعم أنظمة \"أندرويد\" أو أصحاب السيارات الذين لا يرغبون في إجراء تعديلات (فك وتركيب) على الديكور الأصلي لسياراتهم، مما يجعل المنتج حلاً سهلاً وغير جراحي.\n* **القيمة التنافسية**: التسويق لا يعتمد فقط على \"الشاشة\"، بل على دمج عدة وظائف في منتج واحد (شاشة أندرويد + كاميرا داش كام أمامية وخلفية بدقة 4K + نظام كار بلاي وأندرويد أوتو)، مما يوفر تكلفة شراء عدة أجهزة منفصلة.\n* **العرض التفاعلي**: استخدم المقدم أسلوب \"التجربة المباشرة\" (Demonstration)، حيث استعرض واجهة المستخدم، وتعددية المهام (يوتيوب، خرائط، راديو)، ومرونة الكاميرا، مما عزز من مصداقية المنتج.\n* **الحث على الشراء (Call to Action)**: تضمن الفيديو موقعاً جغرافياً دقيقاً، ونداءً مباشراً للعملاء (\"اسألني عن الشاشة السحرية\")، مع التركيز على \"أفضل سعر بالمملكة\" كعامل جذب أساسي للمستهلك الباحث عن القيمة.",
+        "transcript": "التفريغ النصي\n\"يعني أنا من كثر الميزات مش راح ألحق أحكيلك الميزات كاملة تبعت الشاشة هاي، تعال شوف علي. الميزات اللي بالشاشة هاي بتاريخ حياتك ما شفت زيها، طبعاً هاي شاشة للي ما بركب عنده شاشة أندرويد أو مش حابب يفك الشاشة الأصلية اللي عنده ويركب الشاشة هاي. يعني أنا من كثر الميزات مش راح ألحق أحكيلك الميزات كاملة تبعت الشاشة هاي، تعال شوف علي. كاميرا تسجيل طريق، أول شيء بتيجي ايش؟ هاي بتسجل قدامك وعندك بتيجي معها برضو كاميرا بتيجي للريفيرس وبرضه للتسجيل 4K كاملة. تعال شوف علي، طبعاً بيجي فيها عندك هنا مدخل للخط ومدخل للميموري ومدخل للـ AUX. هاي ايش؟ عندك اثنين، عندك فيها الكار بلاي وعندك الأندرويد أوتو، وعندك الاتصال وعندك كل شيء، ادخل عليها من هان، تحكم الطارة تقدر تشغل تشغله عليها، الفيديو بتقدر تشغله عليها طبعاً شوف، فيديو، أي شيء بتقدر تشغل على الشاشة هاي تمام؟ وبيجي عليها طبعاً فلاشة منها وفيها، اليوتيوب عليها، البلاي ستور عليها، الكار بلاي عليها، جوجل كروم نزل عليها، الراديو موجود عليها، كل شيء أنت بتخيله موجود على الشاشة هاي بالاضافة للتسجيل الأمامي والتسجيل الخلفي، يعني أنت هاي الشاشة بتغنيك عن كل شيء بالسيارة، أنت لو معك سيارة مثلاً عادية أو ما عليها شاشة وما بدك تفك الشاشة الأصلية هاي، قرب علي، شوف شوف هاي التسجيل معلم تبعها، شوف هي التسجيل، هي التسجيل بتلف الكاميرا زي ما بدك، ترفعها بتنزلها بتوطيها بتعليها بتشقلبها زي ما بدك تمام؟ طبعاً هي متوفرة بأفضل سعر بالمملكة من داخل معرض تو إكس، بالمقابلين شارع القدس مقابل قاعة شذى وشارع الحرية مقابل ماكدونالدز عند إشارات الحفار، واسألني عن الشاشة السحرية راح أجاوبك بأفضل سعر بالمملكة، وأهلا وسهلا بالجميع.\"\n\n---"
+      }
+    },
+    {
+      "ad_id": "2412964066203999",
+      "page_id": "100773029292617",
+      "page_name": "2X For Car Accessories",
+      "ad_body": "🔥 الأمان يبدأ من التفاصيل مع داش كام بجودة تصوير عالية! وثّق كل لحظة على الطريق بأعلى وضوح، وخلّي كل مشوار موثّق قدّامك وبعدك 🚘✨ جودة عالية، تفاصيل أوضح، وراحة بال بكل رحلة 💯 📍 متوفرة الآن لدى معارض 2X 🔥 2X — الجودة اللي بتستحقها سيارتك! #2X #داش_كام #إكسسوارات_السيارات #عالم_السيارات",
+      "ad_title": "",
+      "start_date": "2026-11-19",
+      "is_active": "TRUE",
+      "format": "VIDEO",
+      "media_type": "video",
+      "platforms": "",
+      "cta": "",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2412964066203999",
+      "video_url": "https://video-otp1-1.xx.fbcdn.net/o1/v/t2/f2/m367/AQOSFpViol3LsVPKulQGTaJFVHA4iNV3d7xIC8fZR6difi6hUhINwjx5-hYBK-X5a9eSKOgpJecyHe72NqW5wll6etXG_dYRIGLTVEetMw.mp4?_nc_cat=100&_nc_sid=ef5aa3&_nc_ht=video-otp1-1.xx.fbcdn.net&_nc_ohc=rE-arIvX38MQ7kNvwFZcjbD&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl8zNjBwIiwieHB2X2Fzc2V0X2lkIjoxNDkwNTI0OTMzMDgxMjQwLCJhc3NldF9hZ2VfZGF5cyI6NDIsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjo2OCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=zfSgk_q9TgAbVF6URtvccw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2qQgxQ1JXLlSsXLd36_TJwVSWFGy7X_d9Bu5XN3kYMnvwQe2YXxsPO7MohUWjzx-En-iqzTBTyuT25kfkA3m1vIgi9U7vL6iAPUDRCOzKtp813JFx_5G4XEouY&oh=00_AQWkLsS69fMpj1w1I4iqYr2wKvQ-FRNxEeESltsvPtU8pA&oe=6B202952",
+      "image_url": "",
+      "analysis_status": "success",
+      "video_analysis": {
+        "confidence": "normal",
+        "processing_method": "gemini_video",
+        "result_type": "video_understanding",
+        "summary": "### 2. الملخص الاستراتيجي:\n\n* **التركيز على القيمة التنافسية:** يعتمد الفيديو استراتيجية \"التسعير العدواني\" كركيزة أساسية، من خلال تكرار وعد تقديم \"أفضل سعر في المملكة\" لجذب الانتباه.\n* **إثبات المفهوم (عرض حي):** يتم توظيف التجربة البصرية المباشرة للكاميرا داخل السيارة؛ لتعزيز مصداقية المنتج وتوضيح تفوق جودة التصوير (الأمامي والخلفي).\n* **إبراز المزايا التنافسية (USP):** التركيز على ميزتين تقنيتين هما: سعة التخزين الكبيرة (128 جيجا) وميزة \"وضع الحماية\" (التسجيل التلقائي عند الاقتراب من السيارة).\n* **تفعيل التفاعل الرقمي (Call to Action):** توجيه المستخدمين لترك تعليق (\"اكتب لي فيليبس\") لزيادة التفاعل مع الخوارزميات وتسهيل عملية المتابعة والمبيعات.\n* **تحديد المواقع الجغرافية:** تعزيز الثقة من خلال ذكر فروع المحل في مواقع حيوية ومعروفة، مما يعطي انطباعاً بالمؤسسية والانتشار.",
+        "transcript": "إليك تحليل الفيديو المطلوب:\n\n التفريغ النصي للفيديو:\n\n\"اكتب لي فيليبس وراح أعطيك أفضل سعر بتاريخ المملكة، السلام عليكم. أنت متخيل، متخيل إن الكاميرا الخلفية هيك وضوحها، تعال شوف، تعال تعال شوف شوف شوف شوف. خليك إيش تكون عارف إن هذي الكاميرا الخلفية لسة وما فرجتك الأمامية، هذي كاميرا داش كام فيليبس تسجيل أمامي خلفي، طلع شارع الحرية كله واضح معك، بس مجرد ما إنت حطيت الكاميرا الخلفية على القزاز، كل شارع الحرية واضح معك. وشوف لي الكاميرا الأمامية، تبارك الرحمن، بسم الله ما شاء الله. بتاخذ ميموري لغاية 128 جيجا، يعني هذي بتقعد بالضبط لا يقل عن أسبوع كامل تسجيل، بنحفظ فيها إيش، التسجيل. وفي حال أي واحد قرب على السيارة لحالها، بتاخذ ديم إنه صور اللي قرب على السيارة، حتى لو إنت نايم والسيارة طفيها وكل إشي لحالها بتشتغل وبتصور أي شخص بيقرب من السيارة، أو أي حركة بتصير جنب السيارة، لحالها بتشتغل وبتصور فيديو أو صورة للشخص اللي بيقرب على السيارة. بأقل سعر بالمملكة، موقعنا المقابل شارع القدس مقابل قاعة شذى، وشارع الحرية مقابل ماكدونالدز عند صالونات الحفاظ. اكتب لي فيليبس وراح أعطيك أفضل سعر بتاريخ المملكة، السلام عليكم.\""
+      }
+    },
+    {
+      "ad_id": "1127270476858623",
+      "page_id": "100773029292617",
+      "page_name": "2X For Car Accessories",
+      "ad_body": "🥶 دفاية سيارتك بطّلت تدفّي؟ لا تستنى البرد يفاجئك! 🔥 إذا دفاية سيارتك ضعيفة أو رادياتير الدفاية مسكّر، الحل عندنا في معارض 2X! 🚗 💥 بنفتحلك رادياتير الدفاية وبنغيّر ميّة سيارتك بـ 10 دنانير فقط! 🔥 دفّي سيارتك واستعد للشتاء بأقوى عرض! ⏳ العرض لفترة محدودة… الحق قبل ما ينتهي! 📞 0797146667 معارض 2X – راحتك إلنا، والعرض عليك!",
+      "ad_title": "",
+      "start_date": "2026-11-19",
+      "is_active": "TRUE",
+      "format": "VIDEO",
+      "media_type": "video",
+      "platforms": "",
+      "cta": "",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1127270476858623",
+      "video_url": "https://video-otp1-1.xx.fbcdn.net/o1/v/t2/f2/m367/AQPPg9vUysu_Rm27N3azF8TQLrLjNRaOLfDLwdeYAPbsM4NFG0TBBVm4iX_LD8f0Mp7VZnarpJoK3jhi5vC_J_RhUUvN5d5h85Z0ZXzhnA.mp4?_nc_cat=105&_nc_sid=ef5aa3&_nc_ht=video-otp1-1.xx.fbcdn.net&_nc_ohc=2jK9Fu8O--gQ7kNvwFVKmVB&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl8zNjBwIiwieHB2X2Fzc2V0X2lkIjoyMDI1NDcwMjk0ODA5NTAxLCJhc3NldF9hZ2VfZGF5cyI6MzAsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjo1MCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=zfSgk_q9TgAbVF6URtvccw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0Fhwrc3aA7G4T7VMUDzf_ZCAjC50miI7LVuNa9TwxndeU5cLhEgN3jtuJhc0QUXVU7DBMkW1W7mfIO40zilRzX2Doi8eS7EJvyB69Jwh4ZHvzvBUviUoLNnS7A&oh=00_AQVqQhCLYrbJW_mobFMJZVXBmQtRRjc8wHaf0lj6bRXcvg&oe=6B202245",
+      "image_url": "",
+      "analysis_status": "success",
+      "video_analysis": {
+        "confidence": "normal",
+        "processing_method": "gemini_video",
+        "result_type": "video_understanding",
+        "summary": "### 2. الملخص الاستراتيجي\n*   **المشكلة المطروحة:** ضعف كفاءة نظام التدفئة في السيارات نتيجة تراكم الأوساخ والترسبات في الدفاية.\n*   **الحل المقدم:** خدمة تنظيف شاملة لنظام التدفئة مع استبدال كامل لسائل التبريد.\n*   **عامل الجذب (العرض):** تقديم تخفيض سعري كبير (من 25 دينار إلى 10 دنانير) لمدة محدودة (أسبوعين).\n*   **إثبات الكفاءة (Proof):** استخدام التصوير المباشر للمياه المتسخة أثناء عملية التنظيف كدليل بصري ملموس على فاعلية الخدمة.\n*   **التسويق المحلي:** تحديد دقيق للمواقع الجغرافية للمركز، مما يسهل على العملاء المحليين الوصول للخدمة.\n*   **الأسلوب الإقناعي:** استخدام لغة حماسية مباشرة (\"بتصير زي النار\") لتعزيز القيمة المضافة للخدمة والنتيجة المرجوة للعميل.",
+        "transcript": "إليك تحليل محتوى الفيديو بناءً على طلبك:\n\n التفريغ النصي الكامل\n\"تعال شوف، هاي السيارة.. دتـ.. شوف شوف الوسخ.. قرب قرب، فرجيهم الوسخ، طلع طلع الوسخ اللي عم ينزل من هان، طلع.. طبعاً هاي دفاية السيارة مسكرة على الأخير، مسكرة.. أنا عامل لك عرض، نظف دفاية سيارتك، واغير لك مية سيارتك كاملة بس بـ 10 دنانير بدل 25 دينار.. من داخل معرض (تو إكس) بالمقابلين شارع القدس مقابل قاعة شذى، وشارع الحرية مقابل ماكدونالدز عند إشارة الحفار.. يعني الدفاية عندك مش شغالة 100%، الهوا مش جوة مش زي النار.. أنا، قرب علي.. أنا برجع لك إياها بالكراتين يا معلم، شوف هيك، شوف لي الوسخ اللي بيطلع منها يا معلم.. هاي الدفاية بترجع مليون بالمية شركة، يعني بتصير عندك جوة زي النار.. نظف دفاية سيارتك، العرض من هان لأسبوعين كاملين من داخل معرض (تو إكس)، بـ 10 دنانير بس.. بتشرفونا وأهلاً وسهلاً بالجميع.\"\n\n---"
+      }
+    },
     {
       "ad_id": "1865376814471933",
       "page_id": "100848435916915",
@@ -84,6 +163,22 @@
       }
     },
     {
+      "ad_id": "2468787010194937",
+      "page_id": "100848435916915",
+      "page_name": "الدلال لزينه واكسسوارات السيارات",
+      "ad_body": "الدلال لزينة و اكسسوارات السيارات\nكل ما يلزم سيارتك في مكان واحد 🚘\n\nفروعنا : شارع الجامعة الاردنية | شارع المدينة الرياضية\nتتوفر خدمة التوصيل لجميع المحافظات",
+      "ad_title": "الدلال لزينه واكسسوارات السيارات",
+      "start_date": "2026-11-22",
+      "is_active": "TRUE",
+      "format": "IMAGE",
+      "media_type": "image",
+      "platforms": "FACEBOOK | INSTAGRAM",
+      "cta": "زيارة الملف الشخصي",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2468787010194937",
+      "video_url": "",
+      "image_url": "https://scontent.famm12-1.fna.fbcdn.net/v/t39.35426-6/916240534_29818884374370348_4403958529021723986_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=aKO8c8y1-rwQ7kNvwHQ1EJM&_nc_oc=AdoTBLEJfFlhDJgQqQYXJf03u54ggLvYedb8RHLNqmIC2I1GTg_MFw1BabDIaSMHFWY&_nc_zt=14&_nc_ht=scontent.famm12-1.fna&_nc_gid=LmGJ6Bwl6MVJnSW9L4yc7g&_nc_ss=7b3a8&oh=00_AQWV9Elv6egTWOtLZAOLXXPXhYjesMRluY_4GpTEUdtC2A&oe=6B1C8E18"
+    },
+    {
       "ad_id": "1831496538095042",
       "page_id": "100848435916915",
       "page_name": "الدلال لزينه واكسسوارات السيارات",
@@ -106,22 +201,6 @@
         "summary": "### 2. ملخص استراتيجي:\n\n*   **استغلال \"الندرة\" و\"الثقة\":** اعتمد مقدم الفيديو على أسلوب \"التحدي\" (إذا بتلاقي أرخص تعال راجعني) لتعزيز ثقة المشاهد في السعر المقدم.\n*   **التركيز على القيمة (Value Proposition):** ركز الخطاب على الجمع بين \"أفضل سعر\" و\"أعلى جودة\"، مع تسليط الضوء على ميزة تقنية محددة (تصميم أمامي وخلفي متطابق).\n*   **استراتيجية التفاعل (Engagement):** استخدام \"دعوة للعمل\" (Call to Action) واضحة ومباشرة للمشاهدين بالتوجه لقسم التعليقات، مما يعزز خوارزميات الانتشار للفيديو.\n*   **التسويق الموضعي (Branding):** ظهر اسم المحل بوضوح في الخلفية في نهاية الفيديو، مما يربط العرض الترويجي بهوية تجارية محددة تجذب العميل للمكان.",
         "transcript": "إليك تحليل الفيديو المطلوب:\n\n التفريغ النصي للفيديو:\n\n\"يا معلم، أحلى سعر فيك يا مملكة كمان، قرب علي. إذا بتلاقي سعر فيك يا مملكة أقل من هذا السعر وبهذه الجودة، أهم إشي قرب علي، أمامي خلفي نفس الشكل، ماشي؟ تعال راجعني، معلم عامل عليه عرض سعر، انزل على التعليقات وشوف أحلى سعر راح أعطيك إياه. سلام.\""
       }
-    },
-    {
-      "ad_id": "2468787010194937",
-      "page_id": "100848435916915",
-      "page_name": "الدلال لزينه واكسسوارات السيارات",
-      "ad_body": "الدلال لزينة و اكسسوارات السيارات\nكل ما يلزم سيارتك في مكان واحد 🚘\n\nفروعنا : شارع الجامعة الاردنية | شارع المدينة الرياضية\nتتوفر خدمة التوصيل لجميع المحافظات",
-      "ad_title": "الدلال لزينه واكسسوارات السيارات",
-      "start_date": "2026-11-22",
-      "is_active": "TRUE",
-      "format": "IMAGE",
-      "media_type": "image",
-      "platforms": "FACEBOOK | INSTAGRAM",
-      "cta": "زيارة الملف الشخصي",
-      "ad_url": "https://www.facebook.com/ads/library/?id=2468787010194937",
-      "video_url": "",
-      "image_url": "https://scontent.famm12-1.fna.fbcdn.net/v/t39.35426-6/916240534_29818884374370348_4403958529021723986_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=aKO8c8y1-rwQ7kNvwHQ1EJM&_nc_oc=AdoTBLEJfFlhDJgQqQYXJf03u54ggLvYedb8RHLNqmIC2I1GTg_MFw1BabDIaSMHFWY&_nc_zt=14&_nc_ht=scontent.famm12-1.fna&_nc_gid=LmGJ6Bwl6MVJnSW9L4yc7g&_nc_ss=7b3a8&oh=00_AQWV9Elv6egTWOtLZAOLXXPXhYjesMRluY_4GpTEUdtC2A&oe=6B1C8E18"
     },
     {
       "ad_id": "1357695636343961",
@@ -172,54 +251,6 @@
       }
     },
     {
-      "ad_id": "1077881791920682",
-      "page_id": "100179971546459",
-      "page_name": "الربيع لكهرباء وزينة السيارات",
-      "ad_body": "صوت صافي وفيش بفيش وأداء وسعر مميز اكيد✅ سماعات الاترا سونيك الاول على مستوى الشرق الاوسط🔥",
-      "ad_title": "",
-      "start_date": "2026-11-14",
-      "is_active": "TRUE",
-      "format": "VIDEO",
-      "media_type": "video",
-      "platforms": "FACEBOOK | INSTAGRAM",
-      "cta": "اتصال الآن",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1077881791920682",
-      "video_url": "https://scontent.fadj1-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQMWNlWj_PVeH7wjzGtB-m95-p2Q65AlT98RLzOIr7vzQSlGa0WI-AP4Uv1a6F_ocIlDC1N2QIwc-DJ2G1i675KYW8X_cUDHUeXl66T8PqMXDg.mp4?_nc_cat=104&_nc_oc=AdoApQqRSlU1eM0RRSPMy_6HL3DX9yJzOXPh1AMy7Nev13LTBS4yDTWJf052hlNf3ns&_nc_sid=b66105&_nc_ht=scontent.fadj1-1.fna.fbcdn.net&_nc_ohc=ek72oMjuhh4Q7kNvwFtI7xi&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0NDk0NTg3NDY1NjYyNzQsImFzc2V0X2FnZV9kYXlzIjoyMywidmlfdXNlY2FzZV9pZCI6MTIzNzMsImR1cmF0aW9uX3MiOjQ1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=46637be136cab7c8&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC82M0Y2RkI3NDkwQjM0MzA5OUMwMTc1NzUxODdFRUY2Ml9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0I0NzcxQTQyMERCOTQ4QTFBNTU2NkM1QkUxNTlEODE2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaEmqWbzZGTBRUCKAJDMywXQEaiDEm6XjUYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=hZfII4mD0UxEWjEkHmgk_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxTQxj3pk5-KNCFVVQ6XNDDaTuf2G5s6DvjYacW7dtioDeHStyi7mJwJk6i6AXZYCliK47AVt5SSDnqqT-Q-pzdG04Rwg6vKNRgIv2fQgB8CFrRYdYJMOdHwuzU&oh=00_AQVeVZK6KnNxqcj23n_j_Gt8AOxBxluiARD1tVRb3-Es7w&oe=6B1C89A4",
-      "image_url": "",
-      "analysis_status": "success",
-      "video_analysis": {
-        "confidence": "normal",
-        "processing_method": "gemini_video",
-        "result_type": "video_understanding",
-        "summary": "### 2. الملخص الاستراتيجي\n* **استهداف القيمة المضافة:** يركز المحتوى على \"سهولة التركيب\" (فيش بفيش) كعامل جذب أساسي، مما يزيل حاجز الخوف لدى العميل من تعديلات السيارة المعقدة.\n* **إثبات المصداقية (Social Proof):** استخدام سيارة واقعية (هيونداي توسان) وعملية تركيب حية، مما يعزز الثقة في كفاءة الفنيين (\"معلمين مختصين\").\n* **استراتيجية الضمان:** تقديم \"كفالة\" على كافة المنتجات كأداة تسويقية قوية لتقليل مخاطر الشراء وضمان الجودة.\n* **النداء للعمل (CTA) واضح:** دعوة مباشرة ومبسطة للعميل (\"شغل سيارتك وتيجي تركب من عنا\") لزيارة الفرع المحدد (إربد).\n* **إبراز الميزة التنافسية:** الجمع بين \"السعر المميز\"، \"التعامل الراقي\"، و\"الضمان\" يخلق عرضاً متكاملاً يصعب منافسته في قطاع زينة السيارات.",
-        "transcript": "التفريغ النصي\n\"السماعة إذا ما ركبت عندك فيش بفيش زي هيك يا معلم، ما بدي الشغل، تعال ورجيهم كيف، ورجيني الفيش بفيش.\nفيش بفيش بسم الله ما شاء الله، وأفضل أداء صوت أخذناه هون على الهيونداي توسان مع سماعات الألترا سونيك 70 أر إم إس 140 واط.\nبسم الله ما شاء الله بالشكل الدائري، ركبوا معانا على أيدي معلمين مختصين على باب السيارة ستاندارد 100% غلق، بدك محلات الربيع فرع إربد، محطينك كفالة على أي نوع سماعة ألترا سونيك شو ما كان قياسها وشو ما كان سعرها، وأكيد راح تاخذ سعر كثير مميز وتعامل بيجنن من الشباب، وشو اللي عليك تعمله بس شغل سيارتك وتيجي تركب من عنا، ميت أهلا وسهلا بالكل، نشوفكم على خير في فرع إربد وسلام.\""
-      }
-    },
-    {
-      "ad_id": "2681154345638582",
-      "page_id": "100179971546459",
-      "page_name": "الربيع لكهرباء وزينة السيارات",
-      "ad_body": "قسم خاص بداخلية سيارتك 🙌🏻🥇..\n\n#الــربيع_وجــهتك_الأولــى\n#الافضل_على_مستوى_المملكة\n#سلسلة_عروض_الربيع",
-      "ad_title": "",
-      "start_date": "2026-11-25",
-      "is_active": "TRUE",
-      "format": "VIDEO",
-      "media_type": "video",
-      "platforms": "FACEBOOK | INSTAGRAM",
-      "cta": "اتصال الآن",
-      "ad_url": "https://www.facebook.com/ads/library/?id=2681154345638582",
-      "video_url": "https://scontent.famm12-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQPZ1R-ArlWcfaftdDHQR5sLIuOt7EJihF17bBLIjFJ0GXk462Gb2PKVsRAV9G8AFU46DYxgR451uorzKvKNh8raXBwGID5ara2MLCqag5C27Q.mp4?_nc_cat=103&_nc_oc=AdovoMw-W_qge-LCcPShX1hLUQDVEu_vuVdtZ_bcMndiMd09Nf7SaxfDKqvUTnK5nTo&_nc_sid=b66105&_nc_ht=scontent.famm12-1.fna.fbcdn.net&_nc_ohc=ELN1ixTyDw0Q7kNvwG-DJCQ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2OTYwODEyMzIxMDEwNzcsImFzc2V0X2FnZV9kYXlzIjoxMiwidmlfdXNlY2FzZV9pZCI6MTIzNzMsImR1cmF0aW9uX3MiOjYwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=cc2e5211d20a558a&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zNEE5OUIyMUQwNzY0ODMzODVCNzBDRkUzNzVFNEE3OF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzZGRTM2NzA3MUFDRDQwMUM5QUVEOEJGNzgyMjI1RkY3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaq-8v19aSDBhUCKAJDMywXQE4RBiTdLxsYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=hZfII4mD0UxEWjEkHmgk_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uwz0a02GsoFu5upF_WBhv8Ohzu63JO6jzR8KlyP4917R1nTO8TPsOF3xRauOJOuTo3oy3qeRCqpIgs25hsLIriYiTO7b2zDCo-8jL1qPlVYCAwhk4fUd9Dc5qaU&oh=00_AQVPP0Qe7LIqi4Zf7BxNEhMH2CR15G_wuMes78_R3QAXWQ&oe=6B1C8C55",
-      "image_url": "",
-      "analysis_status": "success",
-      "video_analysis": {
-        "confidence": "normal",
-        "processing_method": "gemini_video",
-        "result_type": "video_understanding",
-        "summary": "### 2. الملخص الاستراتيجي:\n\n* **القيمة الجوهرية (Value Proposition):** يركز المتجر على تقديم تشكيلة شاملة ومتنوعة من إكسسوارات السيارات الداخلية (فرش، أرضيات، غطاء تابلو، ومخدات ميموري فوم)، مع التأكيد على توافقها مع مختلف أنواع الموديلات (حديثة وقديمة).\n* **استراتيجية التسويق (Marketing Strategy):** يعتمد الفيديو على أسلوب \"الاستعراض البصري\" (Visual Showcasing) لإثبات وفرة التنوع وكبر حجم القسم، مما يولد ثقة لدى المشاهد بوجود طلبه بغض النظر عن نوع سيارته.\n* **استخدام \"الندرة\" و\"الحصرية\":** وصف المتجر بأنه \"أكبر قسم في المملكة\" يمنح المتابعين شعوراً بأنهم في الوجهة الأفضل والأكثر موثوقية في السوق المحلي.\n* **التوجيه (Call to Action):** توضيح دقيق لمواقع الفروع (خاصة الفرع الرئيسي) مع استخدام علامات مرجعية سهلة (مثل \"مقابل بنك الصفوة\" أو \"قرب مدارس إكسبورد\")، مما يسهل عملية الوصول للعميل.\n* **تحسين الأداء:** يُنصح بمجاراة هذا النوع من المحتوى من خلال تسليط الضوء على جودة الخامات (مقارنةً بالمنتجات المقلدة) وتقديم عروض سعرية أو خصومات خاصة لمتابعي منصات التواصل لزيادة معدل التحويل (Conversion Rate).",
-        "transcript": "إليك تحليل المحتوى بناءً على الهيكل المطلوب:\n\n التفريغ النصي للفيديو:\n\n\"اليوم بدي أفرّجيك أحلى مكان بالنسبة للشباب، وأحلى مكان بالأردن خاص للفرش. هاي بس لغرف السيارات، شوف بسم الله ما شاء الله، ألوان ما بتخلص، تشكيلة ما بتخلص، دقيقة! كل موديل وراه موديل، مش تفكر ألوان، طلع! أكبر قسم فرش فيكِ يا مملكة بألوانه، بموديلاته، الأشياء الخاصة لدواخل السيارات. شوف هون المخدات الميموري فوم، الفرش الأصلية بتولّدي، مش بنقولك كل شيء دواخل للسيارة، حتى الكبسات إذا خايف عليهم هذا هيكل على رسمة الجحش الوسطي اللي عندك. هون عندنا قسم الأرضيات بجميع الموديلات، شوف هون تشكيلة الطارات اللي ما بتخلص، أكبر قسم بالأردن الخاص لغطاء التابلو، حديث وقديم، شو ما كان نوع سيارتك موجود. وبننهي الفيديو من عند القسم الخاص للراحة النفسية الميموري فوم، المخدات للرقبة والمخدات للظهر، هذا القسم بالفرع الرئيسي، بعد فرع مدارس إكسبورد بـ 200 متر بشارع المدينة، بتشرّفنا بأي فرع بمدينتنا محطة إربد والحرية، لكن هذا الرئيسي مقابل بنك الصفوة. سلام.\""
-      }
-    },
-    {
       "ad_id": "4579026142381794",
       "page_id": "100179971546459",
       "page_name": "الربيع لكهرباء وزينة السيارات",
@@ -242,6 +273,22 @@
         "summary": "### 2.\n- **عرض منتج/خدمة:** تقديم ماكينات جديدة (لعام 2026) خاصة بتنظيف وفلترة رديتر السيارات والدفايات بكفاءة عالية وجهد أقل.\n- **إبراز المزايا والتوفير:** التركيز على السرعة، السهل، والتكلفة الاقتصادية مقارنة بالطرق التقليدية (فك التابلو وغيره).\n- **التسويق التجاري والموقع:** ذكر اسم المحل (\"الربيع لتزيين السيارات\") والفروع المتاحة (فرع الحرية، دوار الحويان، محطة إربد، شارع المدن) مع دعوة مباشرة للعملاء لزيارة المركز.",
         "transcript": "ليس هناك أية مشكلة، هذا هو الرد حصراً كما طلبت:\n\n\nوصل الجديد يا وحش، وهاي كمية الوسخ اللي قاعدة بتطلع من الرديتر تبع سيارتك لما تيجي عندي وتنظفه، وبنزل كل الوسخ هون على الفلتر وبتفلتر، راح تطلع من هون مية نظيفة.\nيعني بدل ما أفصل لك التابلو، وأقعد ثلاث ساعات وأربع ساعات وأنا أفتح لك رديتر سيارتك، بالماكينة هاي بأقل جهد، وبأقل وقت، وبأقل سعر كمان!\nهاي هي الماكينات لعام 2026 اللي بوفر لك إياها الربيع. إذا رديتر سيارتك مسكر جيب لي إياه هون بأقل وقت وبأقل سعر، راح أرجّع لك إياه وكالة.\nعنا هون نيسان ألتيما بتعاني من هاي المشاكل، بربيش طرادة وبربيش للدفاية، وكل الوسخ قاعد بيطلع هون زي ما أنت شايف وبتفلتر، وبعديها رح نضيف عليها مواد مخصصة، ماشي، عشان تكون أمور رديتر الدفاية تبع سيارتك تمام.\nمعلم هاي الماكينات وفرنالنا إياها فرع الحرية وقاعد بتوزع باقي الأفرع. بأحدث الماكينات الـ 2026، والوحيدون فقط اللي عنده منها، الربيع لتزيين السيارات.\nشغل سيارتك وتعال، صلح دفايتك بأقل الأسعار، سنة على الأسعار والحقها، دوار الحويان، فرع الحرية، محطة إربد، شارع المدن، سلام."
       }
+    },
+    {
+      "ad_id": "1171048025516537",
+      "page_id": "100179971546459",
+      "page_name": "الربيع لكهرباء وزينة السيارات",
+      "ad_body": "🔥 الخميس والجمعة مع الربيع العروض مولعة والأسعار بتحكي عن حالها! 💣 عروض نار على تشكيلة مميزة من زينة وإكسسوارات السيارات بأسعار مميزه ومنافسه! ⏳ يومي الخميس والجمعة الموافق 10-11 / 12 / 2026. 🚀 لا تفوّت العروض جهّز سيارتك الآن من الربيع, للاستفسار على الرقم 0793330044",
+      "ad_title": "",
+      "start_date": "2026-12-09",
+      "is_active": "TRUE",
+      "format": "CAROUSEL",
+      "media_type": "carousel",
+      "platforms": "",
+      "cta": "",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1171048025516537",
+      "video_url": "",
+      "image_url": ""
     },
     {
       "ad_id": "1890509321946035",
@@ -340,116 +387,92 @@
       }
     },
     {
-      "ad_id": "1830041411610587",
+      "ad_id": "1644268500192611",
       "page_id": "1067526050103605",
       "page_name": "غازي الزعبي لزينة و كهرباء السيارات",
-      "ad_body": "فقط 15 دينار و شامل التركيب🤯",
+      "ad_body": "جددنا الكمية شو بتستنى😎",
       "ad_title": "",
-      "start_date": "2026-12-05",
+      "start_date": "2026-12-09",
       "is_active": "TRUE",
       "format": "VIDEO",
       "media_type": "video",
-      "platforms": "INSTAGRAM",
-      "cta": "أرسِل رسالة",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1830041411610587",
-      "video_url": "https://scontent.famm12-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQMG3d49pOtJRoNpAO9IJf7VkuPokJkVrOpTsDkZyXXco1yXSDZw4VdsORcxXXTbX-4WlDr4FA887sqYMh0PQC6rAKL6ZdBu40Ckzp0y1MoRHA.mp4?_nc_cat=107&_nc_oc=Adr4PzDdxz7jFtmFwKCZnLy7v8P1hGDWPj8nY8mJHovEikrEt9tHmqaOcqi3ubjO52o&_nc_sid=b66105&_nc_ht=scontent.famm12-1.fna.fbcdn.net&_nc_ohc=BFMhYPu1_qMQ7kNvwGhOGas&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3MDg5OTczMTA1NzIzMDcsImFzc2V0X2FnZV9kYXlzIjoxLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MzIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=eecc510675535e6d&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9BQTg0MjAwNjU4NzY0NjAxOUU0MzIwMjg4NzE0NzY2Rl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzkxNUUyQzFGMkUzQzQ3NTNCM0NBMEU2RUIyQzYxNjAyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACamnPOZ3pSJBhUCKAJDMywXQEBd0vGp--cYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=OK-PHwDJLOzKblHV09Pw9A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UynQtjjdZRyVKg42JwaUAip6cLCIfQhEZY1QEzvAxbM77MDWKXihFgWAXUDXyoTytd2huNx6gPLqx27mQnKZ_s12VcDK6vpS3YiaqS6nfOIoVEPLjMFV5Hnwxq4&oh=00_AQUxo4MJHzFswH998MwVOcoUoK6QTJUL50sKU0HMNjw9hg&oe=6B1CB219",
+      "platforms": "",
+      "cta": "",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1644268500192611",
+      "video_url": "https://video-otp1-1.xx.fbcdn.net/o1/v/t2/f2/m367/AQMzZgWhLex0_0jREqio76q4ZqXY6VcmsDt_NWjVg6pKouEufVIbj0afMJuD795RtfsDL5FbmqvHWfp9GLBYSTuuOvR5z3eNR1Ktz8GNAQ.mp4?_nc_cat=109&_nc_sid=ef5aa3&_nc_ht=video-otp1-1.xx.fbcdn.net&_nc_ohc=R0z2SIHzfLwQ7kNvwHf_3GJ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl8zNjBwIiwieHB2X2Fzc2V0X2lkIjoxMTc3MDIzNDc4MzUwMTUzLCJhc3NldF9hZ2VfZGF5cyI6MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjExLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D%3D&ccb=17-1&_nc_gid=ICA3hVKwo6cxZnLvBzs0qg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyYYj6fNmLcl3ZMRTjlpTcql3nqnkW4jY0H-5W_qv9d2DV-vhNOFzpjzQAPAYNsk9TT5J48RVr0rf6HvtHJEoC1dcsfZxw73QbCzPXx50eiv6-OsvxaBDIDZVTA&oh=00_AQVKXaa8Bg_yCnwEVcnD8T8_6eMwzEqqBAzdOQ-jyocXoQ&oe=6B200CB9",
       "image_url": "",
       "analysis_status": "success",
       "video_analysis": {
-        "confidence": "normal",
+        "transcript": "حسناً، إليك التحليل وفقاً لهيكلك المطلوب:\n\n\nتفريغ نصي كامل ودقيق للكلام المسموع في الفيديو:\n\"جددنا الكمية من ليزر النشامى. أكثر من 65 واط فعلي. شامل التركيب فقط 7 دنانير، ما عدا قياس H4 وH13. والفرعين: فرع الشارع الحرية وفرع شارع الجامعة. سلام.\"",
+        "summary": "### 2.\nملخص استراتيجي ذكي ومكثف بأسلوب نقاط واضحة:\n- **إعلان تجاري لمنتج سيارات:** يعرض الفيديو منتج \"ليزر النشامى\" (مصابيح ليزر للسيارات بقوة 65 واط).\n- **عرض سعري ترويجي تنافسي:** السعر 7 دنانير فقط شامل التركيب (مع استثناء مقاسات معينة H4 وH13).\n- **تحديد مواقع الفروع:** يشير المتحدث بوضوح إلى فرعين متاحين للعملاء (شارع الحرية وشارع الجامعة) لتسهيل الوصول وزيادة المبيعات.",
         "processing_method": "gemini_video",
         "result_type": "video_understanding",
-        "summary": "### 2.\nملخص استراتيجي ذكي ومكثف بأسلوب نقاط واضحة:\n\n- **عرض ترويجي جذاب**: تقديم فرش سيارات رياضي أصلي شامل التركيب والهدايا (تلبست أحزمة وطارة) بسعر منافس جداً (15 دينار).\n- **جودة وتوافق عالي**: إبراز توافق المنتج 100% مع الكبشيات الأصلية وتوفر تشكيلة ألوان متنوعة (أزرق، أسود، سكني، بيج، أحمر).\n- **توضيح أماكن الفروع**: الإعلان الواضح عن مواقع المعارض (شارع الحرية دوار حمادة، وشارع الجامعة مقابل فندق فنار) لتسهيل وصول العملاء.",
-        "transcript": "تفريغ نصي كامل ودقيق للكلام المسموع في الفيديو:\n\nفقط ب15 دينار بتقدر تركب فرش السبورت الأصلي 100% بركب على الكبشيات الأصلية وزي ما بدك وزيادة ولا تنسى هدايا تلبست الأحزمة والطار جاهزة بلون الفرش بركب عندك 100% وفقط 15 دينار شامل التركيب تعال تعال أفرجيك الألوان عندك الأزرق والأسود بالكامل عندك السكني بالكامل وعندك البيج ولا تنسى الأحمر والأسود توفر التشكيل واسع من داخل معرض غازي الزعبي بالفرعين في الإشارع الحرية دوار حمادة 100 متر عييدك اليمين ولا تنسى فرعنا الثاني شارع الجامعة بعد جريدة الدستور مقابل فندق فنار سلام.\n\n---"
+        "confidence": "normal"
       }
     },
     {
-      "ad_id": "1971526150893227",
+      "ad_id": "1886218492525952",
       "page_id": "1067526050103605",
       "page_name": "غازي الزعبي لزينة و كهرباء السيارات",
-      "ad_body": "🔥 كل أسبوع عروض جديدة وأسعار أقوى!\n\nجهّز سيارتك واستفيد من عروض معارض غازي الزعبي على الإكسسوارات والتجهيزات 🚗😎\n\nاسحب وشوف العروض، واختار اللي بناسبك!\n\n📍 معرض رقم 1: شارع الحرية – بالقرب من دوار الحويان\n📍 معرض رقم 2: شارع الجامعة الأردنية – بعد جريدة الدستور\n📞 064206337 | 0782011180\n\n#عروض_أسبوعية #عروض #سيارات #اكسسوارات_سيارات #تخفيضات",
+      "ad_body": "أقوى سلسلة عروض 😎",
       "ad_title": "",
-      "start_date": "2026-12-06",
+      "start_date": "2026-12-09",
       "is_active": "TRUE",
-      "format": "MULTI_IMAGES",
-      "media_type": "image",
-      "platforms": "FACEBOOK | INSTAGRAM",
-      "cta": "إرسال رسالة",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1971526150893227",
+      "format": "VIDEO",
+      "media_type": "video",
+      "platforms": "",
+      "cta": "",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1886218492525952",
+      "video_url": "https://video-otp1-1.xx.fbcdn.net/o1/v/t2/f2/m367/AQM-yJvIud3OzmuJCPFdFPLvIxkukzDWK6v2ENxcFyXTaOwN7dhjQ7tWpeE7A8zZr2gBvIOq_oW0_9YbLQzNa5dQboQIInwmgUyUAhwljQ.mp4?_nc_cat=107&_nc_sid=ef5aa3&_nc_ht=video-otp1-1.xx.fbcdn.net&_nc_ohc=BrKqfk4u4l0Q7kNvwFx5YKG&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl8zNjBwIiwieHB2X2Fzc2V0X2lkIjo5NTYzNTg4MTA3NjM5NDYsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MzYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=ICA3hVKwo6cxZnLvBzs0qg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U_8SGIsx_-6yYzkKVJjQvqqiuyHcPPOwQ_kfkoc2Lf_URWT0ozrdeBFWRMinQEGKyuWFAXLCGKuvV6LU43erxPUV3HxIDBz8R9owRqwQyLylfg3m1pzza83lBnU&oh=00_AQWZa0bNdcP-8tXxgzlLlAg-hrcZeIkurWbShkTf8ik3ow&oe=6B200D7F",
+      "image_url": ""
+    },
+    {
+      "ad_id": "4532074900443129",
+      "page_id": "1067526050103605",
+      "page_name": "غازي الزعبي لزينة و كهرباء السيارات",
+      "ad_body": "🔥 عروض نهاية الأسبوع وصلت! من يوم الخميس 10/12 لغاية السبت 12/12/2026 😎 أسعار قوية وعروض بتستاهل، جهّز سيارتك والحق عرضك قبل ما تخلص! 📍 معرض رقم 1: شارع الحرية – بالقرب من دوار الحويان 📍 معرض رقم 2: شارع الجامعة الأردنية – بعد جريدة الدستور 📞 064206337 | 0782011180 #عروض #عروض_أسبوعية #سيارات #اكسسوارات_سيارات #تخفيضات",
+      "ad_title": "",
+      "start_date": "2026-12-09",
+      "is_active": "TRUE",
+      "format": "CAROUSEL",
+      "media_type": "carousel",
+      "platforms": "",
+      "cta": "",
+      "ad_url": "https://www.facebook.com/ads/library/?id=4532074900443129",
       "video_url": "",
-      "image_url": "https://scontent.fadj1-1.fna.fbcdn.net/v/t39.35426-6/934773157_1637170821788854_7828191514855985755_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=xwtzFKv2dI8Q7kNvwGX9REt&_nc_oc=Adpb52huCxSz1RbE_g2ULMHFpoPFvV-xmEyR48nDvhje8eRyG-ydVF37VDOppr4jgTo&_nc_zt=14&_nc_ht=scontent.fadj1-1.fna&_nc_gid=OK-PHwDJLOzKblHV09Pw9A&_nc_ss=7b3a8&oh=00_AQUhZF8NYa47wQbwR-MKgvNb6V6iP_dLcVG9AVaD0LPOlQ&oe=6B1C8A52 | https://scontent.famm2-3.fna.fbcdn.net/v/t39.35426-6/933884099_2229857014230946_1253472893532319382_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=iFLkRoQ3dAoQ7kNvwFuZTU8&_nc_oc=AdrOK0qqrUnKKrc67naE-OHUyEdKhm9mSpkvf3xJcq-N1AR6puA9seIoj_jNG93XM74&_nc_zt=14&_nc_ht=scontent.famm2-3.fna&_nc_gid=OK-PHwDJLOzKblHV09Pw9A&_nc_ss=7b3a8&oh=00_AQWXxsEmh8-tK8jJqpvJJdWHZUl7MHBCrUHWqyTMh1lwoA&oe=6B1CBA71 | https://scontent.fadj1-1.fna.fbcdn.net/v/t39.35426-6/932534983_3426207510897259_5457012185545463737_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=YsRg-zs0gasQ7kNvwH_J_iZ&_nc_oc=AdpGi5DCJ1X7kB0EVCyPc7B3wjcEoSx6Jmm4gOL2l6IUJH2rx0EpWsJwr8Fg-lhIiy0&_nc_zt=14&_nc_ht=scontent.fadj1-1.fna&_nc_gid=OK-PHwDJLOzKblHV09Pw9A&_nc_ss=7b3a8&oh=00_AQUsqhqNAsabdsu4FGZr1Hei3cJ2eBrYu90zZSVOrANXpQ&oe=6B1CA75F | https://scontent.famm2-3.fna.fbcdn.net/v/t39.35426-6/932534937_1147818161459756_9158287452666791440_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=GEoWhxlEQaAQ7kNvwHnykGR&_nc_oc=AdpgyU-Y-WOr34oN01JlGluHFw0lTOBRFoS_ByvEG-dzUrfFqn4sv984s1v-84MlsjI&_nc_zt=14&_nc_ht=scontent.famm2-3.fna&_nc_gid=OK-PHwDJLOzKblHV09Pw9A&_nc_ss=7b3a8&oh=00_AQUlmHT6hoY9NOC9-6YKdZv_Lf-UCjdtM0Y0XPNl_vZZNw&oe=6B1C9E42 | https://scontent.fadj1-1.fna.fbcdn.net/v/t39.35426-6/935659926_1473010787623566_3546022246897736291_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=0jcbxUPi3gwQ7kNvwE2QDxq&_nc_oc=AdoPRFbbWbpqR3fab1XMvDYSWflOFp4Lkdsyobv3I5XXWMuSMtvaC4T5zU6uqNT04eY&_nc_zt=14&_nc_ht=scontent.fadj1-1.fna&_nc_gid=OK-PHwDJLOzKblHV09Pw9A&_nc_ss=7b3a8&oh=00_AQVWlZ4jB1BfEUph36SHwaGQ6l9HDR6YlYqVE57AITj0cg&oe=6B1CBD64 | https://scontent.famm9-1.fna.fbcdn.net/v/t39.35426-6/932775527_1525464729435570_6655549043533911244_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=t-d0ux50wRUQ7kNvwGx2YV1&_nc_oc=AdrGAFRDjNze-blvDTlBHm0lTdw7xhIN9MaeUjfy0WBS5O8gMUsxtFtCY0P68W1LMNg&_nc_zt=14&_nc_ht=scontent.famm9-1.fna&_nc_gid=OK-PHwDJLOzKblHV09Pw9A&_nc_ss=7b3a8&oh=00_AQVlD-ZaLiYhLzhDzUug_LHXk0USOf_kfRoCvyp-FNqPGQ&oe=6B1C95CC | https://scontent.famm9-1.fna.fbcdn.net/v/t39.35426-6/932661236_1477128770448218_6708129147234195138_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=D4kSbuEddMkQ7kNvwFse0sE&_nc_oc=Adpl5eGr2qjAo8nIe6PZbgwGA6rHs2lD1w45KFLqLgi2HAIR_McKqp1ECRsWvvr_qac&_nc_zt=14&_nc_ht=scontent.famm9-1.fna&_nc_gid=OK-PHwDJLOzKblHV09Pw9A&_nc_ss=7b3a8&oh=00_AQVdWY5skRg59ZyHgDwdLCqhyZ-wxBQ2NRKmijVSJYjkPQ&oe=6B1CAA24"
+      "image_url": ""
     },
     {
-      "ad_id": "1792618608636703",
+      "ad_id": "2350626369123340",
       "page_id": "1067526050103605",
       "page_name": "غازي الزعبي لزينة و كهرباء السيارات",
-      "ad_body": "أقوى سلسلة عروض😎",
+      "ad_body": "فقط 18 دينار شامل اجور التركيب متخيل!!!🤯",
       "ad_title": "",
-      "start_date": "2026-12-05",
-      "is_active": "TRUE",
-      "format": "VIDEO",
-      "media_type": "video",
-      "platforms": "FACEBOOK | INSTAGRAM",
-      "cta": "إرسال رسالة",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1792618608636703",
-      "video_url": "https://scontent.fadj1-1.fna.fbcdn.net/o1/v/t2/f2/m367/AQNGnB-7XolTS-kkoA0rw8_zOCLkrtRC6peiXOgVr9FQ90TTUaLBIALyAjVgN_mZ9ARo0uUxx5jPGnko0sLqI9dLWmrCvJ8FkiKnmqKMxQ.mp4?_nc_cat=106&_nc_oc=Adq0SOquO_j4fm8A2ED5Gra1hQbeAsbrcxqPWN_rAlJuMczMhYDy4uxIWtB6lAGsFP8&_nc_sid=ef5aa3&_nc_ht=scontent.fadj1-1.fna.fbcdn.net&_nc_ohc=iN68CHk54v8Q7kNvwEnOku1&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxNDU0NzUwMTc5NjE4OTMxLCJhc3NldF9hZ2VfZGF5cyI6MSwidmlfdXNlY2FzZV9pZCI6MTIzNzQsImR1cmF0aW9uX3MiOjU3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=OK-PHwDJLOzKblHV09Pw9A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxeO1N67UqJPM0XUxVdX25EGuKZSMw6dHnSeIsxANWz123GkpPQe2Hl7MzyTX1UP5tJqJyLNBI3_rJsQ3APxX7GXcrvn4GYEvV85X0Z1Fk8TxEjhsF8q2Zzq9RY&oh=00_AQXJwFYCSi-bXo2uCmJ0agq312qjpcUHERxDEbkPBK9Y2Q&oe=6B1CB8D0",
-      "image_url": "",
-      "analysis_status": "success",
-      "video_analysis": {
-        "confidence": "normal",
-        "processing_method": "gemini_video",
-        "result_type": "video_understanding",
-        "summary": "### 2. الملخص الاستراتيجي\n\n* **استراتيجية جذب العملاء (Urgency & Speed):** استهلال الفيديو بعبارات تحفيزية سريعة مرتبطة بظرف جوي (المطر) لخلق شعور بالعجلة والإثارة لدفع المشاهد لمتابعة العروض.\n* **سياسة التسعير التنافسي (Price Anchoring):** عرض السلع بخصومات جذرية وكبيرة جداً وموضحة بالأرقام الصريحة (مثل: 7 دنانير، نصف دينار، أقل من 25 دينار) لمقارنة السعر القديم بالجديد وخلق قيمة مدركة عالية.\n* **تنوع المنتجات وشموليتها:** استعراض مجموعة واسعة من إكسسوارات وقطع غيار السيارات (ليدات، منافاخ، بطاريات، فرش، مساحات، مياه مقطرة) لتغطية احتياجات أكبر شريحة ممكنة من أصحاب السيارات.\n* **وضوح قنوات البيع ومواقع الفروع:** تأكيد اسم المعارض (غازي الزعبي) وتحديد مواقع الفروع بدقة (شارع الحرية، شارع الجامعة) لتسهيل وصول العملاء المستهدفين وتحويل المشاهدات إلى مبيعات فعلية.",
-        "transcript": "سأزودك بالتحليل المطلوب وفقاً للنموذج المحدد:\n\n التفريغ النصي\n\n00:00 - 00:05: سريع سريع قبل ما تنكبس مطر تعال أشرح لك عن أقوى سلسلة عروض راح تنزل على الصفحة وبالفرعين.\n00:05 - 00:14: وعشانك نشمي جبتلك عروض النشامى عندك ليدات النشامى بعطيك أكثر من 65 واط فعليات 7 دنانير شامل تركيب.\n00:14 - 00:22: العرض اللي بعده ولاني جبت لك سيرة عرض السبع دنانير عندك منفاخ الفوكس بس بسبع دنانير بدل من 15 دينار.\n00:22 - 00:30: العرض اللي بعده روح كان بيبيع خياب ب45 دينار وانا اليوم بقول لك أقل من 25 دينار بطارية الأنرجي اكس 55 أمبير للحبة الواحدة شو بدك أحسن من هيك.\n00:30 - 00:37: وفرش الاسبورت فقط 15 دينار بدل من 25 دينار طارة جاهزة وتلبيسة الأحزمة والألوان زي ما بدك وزيادة.\n00:37 - 00:47: وجيتك على عرض المساحات عندك مساحات المخصصة 3 دنانير بدل 7 و8 وعشرة وعندك المساحة القشاطة اللي بترقب على جميع أنواع السيارات بس بدينار واحد.\n00:47 - 00:51: بنروح على العرض اللي بعديه روح والمي مقطرة فقط بنصف دينار مي مقطرة ومركزة 100 بالمية.\n00:51 - 00:58: وكل هاي العروض واكثر متوفرة لدى معارض غازي الزعبي بالفرعين شارع الحرية وشارع الجامعة سلام.\n\n---"
-      }
-    },
-    {
-      "ad_id": "982030151397803",
-      "page_id": "1067526050103605",
-      "page_name": "غازي الزعبي لزينة و كهرباء السيارات",
-      "ad_body": "عروضنا مستمرة وضواو النشامى فقط 7 دانانير🤯",
-      "ad_title": "",
-      "start_date": "2026-12-08",
+      "start_date": "2026-12-09",
       "is_active": "TRUE",
       "format": "VIDEO",
       "media_type": "video",
       "platforms": "",
-      "cta": "Send message",
-      "ad_url": "https://www.facebook.com/ads/library/?id=982030151397803",
-      "video_url": "https://video.fadj1-1.fna.fbcdn.net/o1/v/t2/f2/m367/AQMvuqUvO5pC3vje7AFcRoWVw8iiI0uvnoFCulYO6irPdmzrE0TH9qdp7xadMPcrZBDuim5F4BSCMKvIK0ToCpIo-qLewy4838yKteARlQ.mp4?_nc_cat=109&_nc_oc=AdpZ6kuKz4D71FftNmZNoT8FHx_5fNvzdxkNDs8gzJjUlY_-wLJRUsbcVZ6sn2_KxUw&_nc_sid=ef5aa3&_nc_ht=video.fadj1-1.fna.fbcdn.net&_nc_ohc=hWCIdzhVzS0Q7kNvwGTucBY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl8zNjBwIiwieHB2X2Fzc2V0X2lkIjoxNjg1NjE1MTI5OTM1NzIwLCJhc3NldF9hZ2VfZGF5cyI6MCwidmlfdXNlY2FzZV9pZCI6MTIzNzQsImR1cmF0aW9uX3MiOjMzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=fy_QETBXAQa2RUS3_tJ06g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1piu0-xWkGcoArmjBTx_jlTX_9f2f7d23qbe6HMtQ3Xj77tMMhyPHRdGmE8Rlet4xRUGC_5h8Vq4XIqY8TeLoARGyJD7bi_LKY3miYsHi-LPFFYNrPQg_irW-I&oh=00_AQV1Z-ICRn7YP2YK4Z3I1qf6L-zg5iglbFlI6DqHHKU6jA&oe=6B1EC80D",
-      "image_url": "",
-      "analysis_status": "success",
-      "video_analysis": {
-        "confidence": "normal",
-        "processing_method": "gemini_video",
-        "result_type": "video_understanding",
-        "summary": "### 2.\n- **عرض تجاري قوي:** إعلان عن تخفيضات لفترة محدودة (خميس، جمعة، سبت).\n- **مميزات المنتج:** أضواء \"النشامى\"، 20,000 ليمون، أكثر من 65 واط مع مراوح تبريد ومقاومة للماء (ووتبروف).\n- **السعر والخدمة:** 7 دنانير فقط شامل التركيب (باستثناء مقاسات معينة بفرق رمزية).\n- **أماكن التوافر:** متوفر في فرعين (صويلح وشارع الجامعة).\n- **الهدف التسويقي:** جذب الزبائن بأسعار أقل من الجملة وحثهم على متابعة العروض أول بأول.",
-        "transcript": "وزم بفكر عروضي بتنتهي خميس جمعة سبت، فكرت غلطانة. لأنه هذا الجبل مش راح اخربه، أنت اللي راح تخربه. أضواء النشامى، 20,000 ليمون، أكثر من 65 واط مراوح تبريد فعلية، وبيركب عندك 100% ووتبروف، فقط سبع دنانير وراكب جاهز شامل التركيب ما عدا قياس الاتش 4 والاتش 13، فرقية رمزية وبنحكاش فيها. خليك متبع معي أول بأول لأني راح أبيعك أقل من سعر الجملة. شو بدك أحسن من هيك؟ كل هذا وأكثر طلع من الفرعين، فرع صويلح وفرع شارع الجامعة، وأضواء النشامى فقط 7 دنانير شامل التركيب. سلام."
-      }
+      "cta": "",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2350626369123340",
+      "video_url": "https://video-otp1-1.xx.fbcdn.net/o1/v/t2/f2/m367/AQPYGA2CRIMKK0-NsMAKvZe_OPd0SU_OTGu9svlpDB69l3JA3ij4CZmCjYvfFWMhx2h2r5u4nbkJVofX7mjH51uz1v8pFYncy65UJWVD4g.mp4?_nc_cat=109&_nc_sid=ef5aa3&_nc_ht=video-otp1-1.xx.fbcdn.net&_nc_ohc=14Axx6Y8_aIQ7kNvwHxBRnc&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl8zNjBwIiwieHB2X2Fzc2V0X2lkIjoxNDYzMDU3MTU5MTQwNTcyLCJhc3NldF9hZ2VfZGF5cyI6MCwidmlfdXNlY2FzZV9pZCI6MTIzNzQsImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D%3D&ccb=17-1&_nc_gid=ICA3hVKwo6cxZnLvBzs0qg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwHriYCPGV-dFMwe0yyvlYj4mEta2CZHIs1u6djgUE4kCd6YQ7eVJLqJoVcjw5Ao8QBxfTb6rLj7p-y9DHj1QSjkHSLg4ut4aX3TsfnfvdxlT7Ly1lKNFAYxlJg&oh=00_AQXh1K2eCjGxmoA2L9vZ77w_DprhjNaS_F2Vnpwgszxjew&oe=6B203531",
+      "image_url": ""
     },
     {
-      "ad_id": "1152839557363063",
+      "ad_id": "1517524200232839",
       "page_id": "1067526050103605",
       "page_name": "غازي الزعبي لزينة و كهرباء السيارات",
-      "ad_body": "فقط ب7 دنانير صرت قادر تمتلك منفاخ الفوكس😎",
+      "ad_body": "فقط لعشاق الصوتيات 🤯",
       "ad_title": "",
-      "start_date": "2026-12-08",
+      "start_date": "2026-12-09",
       "is_active": "TRUE",
       "format": "VIDEO",
       "media_type": "video",
       "platforms": "",
-      "cta": "Send message",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1152839557363063",
-      "video_url": "https://video.famm12-1.fna.fbcdn.net/o1/v/t2/f2/m367/AQPDp_m6FCwpQp2kye5-l6sTMveH6VG2TyosOvHvsTQlXsNJn1P16By_-SBN8fNnPKZkDiVlLposrxB9EEw0939mIMtuvaPY762ILIcnxg.mp4?_nc_cat=108&_nc_oc=AdpeLNDyVDx5sE1iBGnF2XEi0sGudHbQPGUDHdurAqZPwHhQPgbcLC0j2UfjQPxtV5I&_nc_sid=ef5aa3&_nc_ht=video.famm12-1.fna.fbcdn.net&_nc_ohc=ZgG4_IbG5j4Q7kNvwGbNlZp&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl8zNjBwIiwieHB2X2Fzc2V0X2lkIjoyNDAzMDkzNTEwNTA4MzI1LCJhc3NldF9hZ2VfZGF5cyI6MCwidmlfdXNlY2FzZV9pZCI6MTIzNzQsImR1cmF0aW9uX3MiOjI3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=fy_QETBXAQa2RUS3_tJ06g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0MXRcbLNCrSVe4uq13hBrU96PX4skR0M2fI0hn2fbndK1mEPm-B912GR1BitMlqrrxx1erZmRrZ_pHsRHKJ9AA23qNI6tZLXnQwY_yJSf76j9pYZRgMcXDYI9E&oh=00_AQUwapuCIs8ISrBi1Z5oL9f5BlXubH4QvcV4VOAETJ2fpA&oe=6B1EE902",
-      "image_url": "",
-      "analysis_status": "success",
-      "video_analysis": {
-        "confidence": "normal",
-        "processing_method": "gemini_video",
-        "result_type": "video_understanding",
-        "summary": "### 2. ملخص استراتيجي\n* **العرض الترويجي:** حرق أسعار (خصم 50%) على منفاخ إطارات \"فوكس\"، حيث تم تخفيض السعر من 15 إلى 7 دنانير، مما يخلق حاجة ملحة لدى العميل للشراء.\n* **إبراز القيمة:** التركيز على الميزات العملية (سرعة الإنجاز في 10 دقائق، سهولة التشغيل عبر ولاعة السيارة، وعمر افتراضي طويل) إضافة إلى ميزة إضافية (ساعة ديجيتال).\n* **إستراتيجية التوزيع:** تعزيز المصداقية والانتشار من خلال التنويه بوجود فرعين متاحين للمستهلك في مواقع حيوية.\n* **الأسلوب التسويقي:** استخدام خطاب مباشر وحماسي (تحدث بلسان البائع) يستهدف العملاء الباحثين عن توفير التكاليف والجودة في آن واحد، مع توفير توجيه جغرافي واضح لزيادة الزيارات الميدانية للمعرض.",
-        "transcript": "التفريغ النصي\n\"منفاخ الفوكس فقط سبع دنانير من داخل معرض غاز الزعبي، بينفخ عجل سيارتك على الأول 100% 10 دقائق، بيركب على فيش الولاعة وبيخدم معك العمر كامل. بدك أحسن من هيك؟ بتيجي عندك ساعة ديجيتال من هان، وهيك بتضوي وهيك بتطفي، وعلى الأول 100% وفقط سبع دنانير بدل من 15 دينار، وهذا العرض صار متوفر من داخل معرض غاز الزعبي وبالفرعين: فرع شارع الحرية دوار الحمايدة 100 متر إيدك اليمين، ولا تنسى فرعنا الثاني شارع الجامعة بعد جريدة الدستور مقابل فندق الفنار. سلام.\""
-      }
+      "cta": "",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1517524200232839",
+      "video_url": "https://video-otp1-1.xx.fbcdn.net/o1/v/t2/f2/m367/AQPb2wztjdKiC2YDZBMSP67kOlLb3lhtUc-nVV2ElNbLsJuwYJ1dF-enaKEvMnyvaSMDS9HcTJ99q1Bi14caUsch-UlwRP7K-6SY7TAgDw.mp4?_nc_cat=106&_nc_sid=ef5aa3&_nc_ht=video-otp1-1.xx.fbcdn.net&_nc_ohc=M7fqgLQbGQAQ7kNvwGAbU6r&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl8zNjBwIiwieHB2X2Fzc2V0X2lkIjo0NDY0MzQ5NDAwNTQyNDU2LCJhc3NldF9hZ2VfZGF5cyI6MCwidmlfdXNlY2FzZV9pZCI6MTIzNzQsImR1cmF0aW9uX3MiOjI0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D%3D&ccb=17-1&_nc_gid=ICA3hVKwo6cxZnLvBzs0qg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uxx19cNNIbsgRANf949B1d1YbFtz08--EtYCumIr-Z6TRtd_taApvxBRBMs7J9XjgBK_I1sRwHUatv1mYSmNCAscRkbxJcZPAc_Fr08xgjlkM7p0ZsThPQXGkxA&oh=00_AQXgQPSP6gkSV1D-KGAcOl-JmUREkp3RHEVfNCY18s_-Jw&oe=6B203A5C",
+      "image_url": ""
     }
   ]
 }
