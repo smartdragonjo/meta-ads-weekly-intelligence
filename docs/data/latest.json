@@ -2,7 +2,7 @@
   "scan_date": "2026-12-11",
   "total_ads": 56,
   "total_video_ads": 51,
-  "analyzed_video_ads": 24,
+  "analyzed_video_ads": 25,
   "failed_video_ads": 1,
   "competitors": [
     {
@@ -330,11 +330,11 @@
       "image_url": "",
       "analysis_status": "success",
       "video_analysis": {
-        "transcript": "أهلاً بك، تفضل تحليل الفيديو:\n\n\nالزلمه.\nعنده ايش الزمور فاصل؟\nوعنده اللهم صل على سيدنا محمد.\nعنده تحكم الطاره.\nفاصل.\nالزلمه بيقول لك التحكم فصل مرة واحدة.\nوالزمور فاصل مرة واحدة.\nطب احنا شو بدنا نسوي.\nبدنا نغير له ملف الطارة.\nقرب ملف الطارة اللي بيجي جوا اللي بتحكم بكل التفاصيل هاي.\nراح نغيرله اياه بأفضل سعر بالمملكة.\nيعني الزمور عندك فاصل الايرباق ضاوي احنا بنسويلك اياه بأقل سعر بالمملكة.\nما عليك غير تعلقلي بنوع سيارتك عشان أقول لك ملف الطارة طبعا إلها موجود ولا مش موجود.\nموقعنا اللي مقابل شارع القدس مقابل قاعة شذى.\nشارع الحرية مقابل ماكدونالدز عند إشارات الحفان.\nوراح اعطيك أفضل سعر بالمملكة عليه السلام.",
-        "summary": "### 2.\n- **عرض المشكلة وحلها:** يشرح صاحب الفيديو مشكلة شائعة في السيارات (فصل الزمور والتحكم في الطارة مع إضاءة وسادة الهواء) ويقدم الحل باستبدال ملف الطارة.\n- **التسويق وجذب العملاء:** يوجه دعوة للمشاهدين للتعليق بنوع سيارتهم لمعرفة توفر القطعة، مع تقديم وعد بأفضل سعر في المملكة.\n- **تحديد الموقع بدقة:** يعرض العنوان بالتفصيل وبشكل واضح (شارع القدس مقابل قاعة شذى، شارع الحرية مقابل ماكدونالدز عند إشارات الحفان) لتسهيل وصول العملاء.",
+        "confidence": "normal",
         "processing_method": "gemini_video",
         "result_type": "video_understanding",
-        "confidence": "normal"
+        "summary": "### 2.\n- **عرض المشكلة وحلها:** يشرح صاحب الفيديو مشكلة شائعة في السيارات (فصل الزمور والتحكم في الطارة مع إضاءة وسادة الهواء) ويقدم الحل باستبدال ملف الطارة.\n- **التسويق وجذب العملاء:** يوجه دعوة للمشاهدين للتعليق بنوع سيارتهم لمعرفة توفر القطعة، مع تقديم وعد بأفضل سعر في المملكة.\n- **تحديد الموقع بدقة:** يعرض العنوان بالتفصيل وبشكل واضح (شارع القدس مقابل قاعة شذى، شارع الحرية مقابل ماكدونالدز عند إشارات الحفان) لتسهيل وصول العملاء.",
+        "transcript": "أهلاً بك، تفضل تحليل الفيديو:\n\n\nالزلمه.\nعنده ايش الزمور فاصل؟\nوعنده اللهم صل على سيدنا محمد.\nعنده تحكم الطاره.\nفاصل.\nالزلمه بيقول لك التحكم فصل مرة واحدة.\nوالزمور فاصل مرة واحدة.\nطب احنا شو بدنا نسوي.\nبدنا نغير له ملف الطارة.\nقرب ملف الطارة اللي بيجي جوا اللي بتحكم بكل التفاصيل هاي.\nراح نغيرله اياه بأفضل سعر بالمملكة.\nيعني الزمور عندك فاصل الايرباق ضاوي احنا بنسويلك اياه بأقل سعر بالمملكة.\nما عليك غير تعلقلي بنوع سيارتك عشان أقول لك ملف الطارة طبعا إلها موجود ولا مش موجود.\nموقعنا اللي مقابل شارع القدس مقابل قاعة شذى.\nشارع الحرية مقابل ماكدونالدز عند إشارات الحفان.\nوراح اعطيك أفضل سعر بالمملكة عليه السلام."
       }
     },
     {
@@ -591,7 +591,15 @@
       "cta": "إرسال رسالة",
       "ad_url": "https://www.facebook.com/ads/library/?id=1172741681766607",
       "video_url": "https://scontent.famm9-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQMYMbOvFwX3-pvPzzR9cUwv-BOC2g8-jBSYA420xRYzzwj_kkR2VKAeXaHhQSyxWIYt3nJC0PDK4uxoGojQUbHyEk1-WwgrrKtJcD4_zle7Zg.mp4?_nc_cat=104&_nc_oc=AdoNnh8ui0Ey8x2s0kDvpBvCItqY1TBeMkzbKfqZPRcIvU1sDXJFY7hOt22c9KAtHbw&_nc_sid=b66105&_nc_ht=scontent.famm9-1.fna.fbcdn.net&_nc_ohc=uea__9EhAI0Q7kNvwE8dKA1&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI4NzE1OTcyNjI4MDc1NTcwLCJhc3NldF9hZ2VfZGF5cyI6MCwidmlfdXNlY2FzZV9pZCI6MTIzNzMsImR1cmF0aW9uX3MiOjI4LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=8b6ce0da29b7a026&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC85OTQzMDM2MDQ3NDE0MjU0OEJFMTIwNTQzQzZDNzU1NF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzhFODQ5NTkwNjhDNDQyNDlCM0QzQTk3QkMyREYwNEZEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbk0IK-zMGCZhUCKAJDMywXQDxMzMzMzM0YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=-BxCVyam84fBs_TH4ZHQsA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeEeeWobcBmdjveF5pkJuW-eoBbMgPRzEACgFsyA9HMQAEcP9z7OZp0_SMfrempCkYPk3aQox4HzHYgG2ekv7yBB&_nc_enc=UyqY9YHl-T9BefPCHOBPru8aOskzXiJBh5Y4EiisNQEffGXrAxDMS5gaSopjCOGbPpEMGKyoOhEgG1MsVXJ_vbATX1lFZJV2t3dx04vDY-dMsru3Ub5hSrVNoZk&oh=00_AQVngAE5L9c_bYfqY4jo6jjX3qk7BkBoYkXyEu444Niixg&oe=6B218C9C",
-      "image_url": ""
+      "image_url": "",
+      "analysis_status": "success",
+      "video_analysis": {
+        "transcript": "بكل سرور، إليك تحليل محتوى الفيديو بناءً على طلبك:\n\n\nزي ما بتشتري لحالك ملابس شتوية، فلازم تشتري لسيارتك ملابس شتوية، متوفر عندي في الدبل إم أقوى سعر راح يكون عليه، فرش القصة التركية اللي بيركب عندك شو ما تكون سيارتك، سواء بتشتغل عليها أو ما بتشتغل عليها، وحابب تحافظ على فرشها الأصلي، طبعا متوفر عندي هذا الفرش يركب عندك 100%، وراح يكون عليه سعر بدل ما كنت تشتريه بخمسة وعشرين دينار، راح يكون فقط من معارض دبل إم، فقط بـ 15 دينار، وهذا العرض راح يكون لفترة محدودة من معارضين دبل إم شارع الحرية مقابل الحورية مول ومقابل دوار الحويان، وأهلا وسهلا بالجميع بنستناكم.",
+        "summary": "### 2.\n- **نوع المحتوى:** إعلان تجاري ترويجي لمنتج (أغطية مقاعد سيارات شتوية).\n- **الهدف التسويقي:** جذب أصحاب السيارات لشراء أغطية مقاعد جديدة بأسعار مخفضة ولفترة محدودة.\n- **عناصر الجذب:** استخدام تشبيه ذكي (ملابس الشتاء للإنسان مقابل فرش السيارة)، تقديم عرض سعر قوي (خصم من 25 إلى 15 دينار)، وتحديد مواقع الفروع بدقة.\n- **الجمهور المستهدف:** سائقو السيارات وأصحاب المهام الشاقة (تاكسي أو توصيل) الذين يحتاجون لحماية مقاعد سياراتهم الأصلية.",
+        "processing_method": "gemini_video",
+        "result_type": "video_understanding",
+        "confidence": "normal"
+      }
     },
     {
       "ad_id": "1488141113463491",
