@@ -2,7 +2,7 @@
   "scan_date": "2026-12-11",
   "total_ads": 56,
   "total_video_ads": 51,
-  "analyzed_video_ads": 34,
+  "analyzed_video_ads": 35,
   "failed_video_ads": 1,
   "competitors": [
     {
@@ -810,11 +810,11 @@
       "image_url": "",
       "analysis_status": "success",
       "video_analysis": {
-        "transcript": "أهلاً بك، إليك تحليل محتوى الفيديو وفق الهيكل المطلوب:\n\n\nتنظيف الكاتاليزور ومنظومة الاحتراق عن طريق الحقن مواد سنفينكو بترجع لك عزم السيارة أقوى من أول وإذا كان في عندك مصروف بنزين كله راح يختفي بنظف الكاتاليزور ومنظومة الاحتراق وعن طريق الحقن ما بندار بالمتور مرة واحدة عشان ما يعمل فيه أي مشاكل متوفر بالفرعين قبال دوار الحويان وقبال الحرية مول MM اسألنا عن سعره بالتعليقات وأهلاً وسهلاً فيكم.\n\n---",
-        "summary": "### 2.\n- **المنتج المعروض:** مجموعة تنظيف نظام الاحتراق والكاتاليزور (Senfinco Petrol Intake System Cleaner - 9921).\n- **فوائد المنتج:**\n  - استعادة عزم وقوة السيارة.\n  - تقليل وتقليل استهلاك الوقود المرتفع.\n  - تنظيف آمن دون الإضرار بالمحرك عن طريق الحقن المتدرج.\n- **مواقع التواجد:** فرعان (قبال دوار الحويان وقبال الحرية مول MM).\n- **طريقة التواصل:** السؤال عن السعر والتفاصيل عبر التعليقات.",
+        "confidence": "normal",
         "processing_method": "gemini_video",
         "result_type": "video_understanding",
-        "confidence": "normal"
+        "summary": "### 2.\n- **المنتج المعروض:** مجموعة تنظيف نظام الاحتراق والكاتاليزور (Senfinco Petrol Intake System Cleaner - 9921).\n- **فوائد المنتج:**\n  - استعادة عزم وقوة السيارة.\n  - تقليل وتقليل استهلاك الوقود المرتفع.\n  - تنظيف آمن دون الإضرار بالمحرك عن طريق الحقن المتدرج.\n- **مواقع التواجد:** فرعان (قبال دوار الحويان وقبال الحرية مول MM).\n- **طريقة التواصل:** السؤال عن السعر والتفاصيل عبر التعليقات.",
+        "transcript": "أهلاً بك، إليك تحليل محتوى الفيديو وفق الهيكل المطلوب:\n\n\nتنظيف الكاتاليزور ومنظومة الاحتراق عن طريق الحقن مواد سنفينكو بترجع لك عزم السيارة أقوى من أول وإذا كان في عندك مصروف بنزين كله راح يختفي بنظف الكاتاليزور ومنظومة الاحتراق وعن طريق الحقن ما بندار بالمتور مرة واحدة عشان ما يعمل فيه أي مشاكل متوفر بالفرعين قبال دوار الحويان وقبال الحرية مول MM اسألنا عن سعره بالتعليقات وأهلاً وسهلاً فيكم.\n\n---"
       }
     },
     {
@@ -831,7 +831,15 @@
       "cta": "إرسال رسالة",
       "ad_url": "https://www.facebook.com/ads/library/?id=1098648616537958",
       "video_url": "https://scontent.famm12-1.fna.fbcdn.net/o1/v/t2/f2/m367/AQPB6HqUyx-cBxMpFtpgvmzNOoE5tQHm6miDL0hY485hy3gbA2b7JP1p884FdRi1DQHJ6N37tqettNu40qocUwop0v49tpMzd9dpxTwG8w.mp4?_nc_cat=105&_nc_oc=Adp_m7PH6-ZpKPQHnzEJbx6nb9qn_T7jI8z3nyQBqSVudGb9dLaNcaPohfjsQWZeEqU&_nc_sid=ef5aa3&_nc_ht=scontent.famm12-1.fna.fbcdn.net&_nc_ohc=YsmcxPMZpsMQ7kNvwH1s07J&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxNzEwOTAxNjY3NDk2NjY5LCJhc3NldF9hZ2VfZGF5cyI6MywidmlfdXNlY2FzZV9pZCI6MTIzNzQsImR1cmF0aW9uX3MiOjI4LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=-BxCVyam84fBs_TH4ZHQsA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeFuP8tcpXrpqIe6mMpDgzrQQ9n7R2fLwutD2ftHZ8vC6yeR2oCEQ65G2rA6FQKcLw45n1sAzFF4afBLg7hpN465&_nc_enc=U5jEvaSsN7sNMTMKOhreLWDiWaoZ-LiuLJcJI9ZnszBfKhVAfFnnhKslEPijAUusynbIi9InX6rPYxo3K3kB_0fDcftaVgppd6rlxONXXZkTRy_V9NAC2jLRGf4&oh=00_AQWKMGPOb7MJ_7HThdTgiHCMREyWfeo5bBk3cUh9-gSHkw&oe=6B218769",
-      "image_url": ""
+      "image_url": "",
+      "analysis_status": "success",
+      "video_analysis": {
+        "transcript": "تفريغ نصي كامل ودقيق للكلام المسموع في الفيديو:\n\nالعدسة H4 Y6، طلع بسم الله ما شاء الله راح أركبها هون على هاي السيارة الألفانتي، طبعا كلنا عارفين إنه سلك الألفانتي H4، وتطلع كيف راح أركبه قرب تعال، طلع معلم فيش بفيش كلياته يعني هي فيش اللمبة وهيني بزرع له إياه أصلي ومليار بالمية، ضوء أصفر ضعيف لضوء أبيض و H4 وعدسة، لو إنت مهتم بس إسألني عن سعر هاي العدسة بالتعليقات، وأهلاً وسهلاً فيكم، واليوم إحنا بنحكي معكم من فرع دوار الحويان.",
+        "summary": "### 2.\nملخص استراتيجي ذكي ومكثف بأسلوب نقاط واضحة:\n\n- **عرض المنتج:** تقديم عدسة السيارة H4 Y6 كحل بديل ومطور.\n- **طريقة التركيب:** إبراز سهولة التثبيت (فيش بفيش) والقطع الأصلية المستخدمة.\n- **المقارنة البصرية:** توضيح الفرق بين الإضاءة الصفراء القديمة والإضاءة البيضاء الجديدة القوية.\n- **التفاعل التسويقي:** دعوة المتابعين للاستفسار عن السعر عبر التعليقات وزيارة فرع دوار الحويان.",
+        "processing_method": "gemini_video",
+        "result_type": "video_understanding",
+        "confidence": "normal"
+      }
     },
     {
       "ad_id": "1521136763228007",
