@@ -2,7 +2,7 @@
   "scan_date": "2026-12-11",
   "total_ads": 56,
   "total_video_ads": 51,
-  "analyzed_video_ads": 35,
+  "analyzed_video_ads": 36,
   "failed_video_ads": 1,
   "competitors": [
     {
@@ -834,11 +834,11 @@
       "image_url": "",
       "analysis_status": "success",
       "video_analysis": {
-        "transcript": "تفريغ نصي كامل ودقيق للكلام المسموع في الفيديو:\n\nالعدسة H4 Y6، طلع بسم الله ما شاء الله راح أركبها هون على هاي السيارة الألفانتي، طبعا كلنا عارفين إنه سلك الألفانتي H4، وتطلع كيف راح أركبه قرب تعال، طلع معلم فيش بفيش كلياته يعني هي فيش اللمبة وهيني بزرع له إياه أصلي ومليار بالمية، ضوء أصفر ضعيف لضوء أبيض و H4 وعدسة، لو إنت مهتم بس إسألني عن سعر هاي العدسة بالتعليقات، وأهلاً وسهلاً فيكم، واليوم إحنا بنحكي معكم من فرع دوار الحويان.",
-        "summary": "### 2.\nملخص استراتيجي ذكي ومكثف بأسلوب نقاط واضحة:\n\n- **عرض المنتج:** تقديم عدسة السيارة H4 Y6 كحل بديل ومطور.\n- **طريقة التركيب:** إبراز سهولة التثبيت (فيش بفيش) والقطع الأصلية المستخدمة.\n- **المقارنة البصرية:** توضيح الفرق بين الإضاءة الصفراء القديمة والإضاءة البيضاء الجديدة القوية.\n- **التفاعل التسويقي:** دعوة المتابعين للاستفسار عن السعر عبر التعليقات وزيارة فرع دوار الحويان.",
+        "confidence": "normal",
         "processing_method": "gemini_video",
         "result_type": "video_understanding",
-        "confidence": "normal"
+        "summary": "### 2.\nملخص استراتيجي ذكي ومكثف بأسلوب نقاط واضحة:\n\n- **عرض المنتج:** تقديم عدسة السيارة H4 Y6 كحل بديل ومطور.\n- **طريقة التركيب:** إبراز سهولة التثبيت (فيش بفيش) والقطع الأصلية المستخدمة.\n- **المقارنة البصرية:** توضيح الفرق بين الإضاءة الصفراء القديمة والإضاءة البيضاء الجديدة القوية.\n- **التفاعل التسويقي:** دعوة المتابعين للاستفسار عن السعر عبر التعليقات وزيارة فرع دوار الحويان.",
+        "transcript": "تفريغ نصي كامل ودقيق للكلام المسموع في الفيديو:\n\nالعدسة H4 Y6، طلع بسم الله ما شاء الله راح أركبها هون على هاي السيارة الألفانتي، طبعا كلنا عارفين إنه سلك الألفانتي H4، وتطلع كيف راح أركبه قرب تعال، طلع معلم فيش بفيش كلياته يعني هي فيش اللمبة وهيني بزرع له إياه أصلي ومليار بالمية، ضوء أصفر ضعيف لضوء أبيض و H4 وعدسة، لو إنت مهتم بس إسألني عن سعر هاي العدسة بالتعليقات، وأهلاً وسهلاً فيكم، واليوم إحنا بنحكي معكم من فرع دوار الحويان."
       }
     },
     {
@@ -855,7 +855,15 @@
       "cta": "إرسال رسالة",
       "ad_url": "https://www.facebook.com/ads/library/?id=1521136763228007",
       "video_url": "https://scontent.famm12-1.fna.fbcdn.net/o1/v/t2/f2/m367/AQO2bpTVyspR58gWxS0cBvJZuXF_tsqglHdSuDi8qq8aqXbCLC8kiIbrCWZpPp7DfMXL8UWv4ikIC7PgKW3EsPg5uu_QIP6BEcWKWQt-3w.mp4?_nc_cat=100&_nc_oc=Adp6PYjgXGrmEVPbpDzm2ILmDkWxWuOabhsdI0wUc6dP5GxIH8RI5hI7cWh7th_g2C8&_nc_sid=ef5aa3&_nc_ht=scontent.famm12-1.fna.fbcdn.net&_nc_ohc=P9o6PJ7_-2QQ7kNvwFoHbQm&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxOTYwNDc4ODg1MTE2MDgxLCJhc3NldF9hZ2VfZGF5cyI6NCwidmlfdXNlY2FzZV9pZCI6MTIzNzQsImR1cmF0aW9uX3MiOjMwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=-BxCVyam84fBs_TH4ZHQsA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeFtHL7N-JmMMzeJ35Dg0nEE4A0yQrumERrgDTJCu6YRGt-2uP3fTm2ujvnf5MONCIkcFCqhAKPrw6Q5mCPt7cnn&_nc_enc=U41CsY8JQzyYRtlqHamaZHp-lH-YYNrVB1IZXFudYFqYRmrNR9i7iwvgm9lXTYQgfSz7Rva3TQD5fwv5DxfnmVOa6X0Qva4GsYFprT07bexb2rLjqyDMBMUp6KA&oh=00_AQUCsd6k_S_3_HwICSiW4BnQi9sdtUvkKR9BJIxVDRHoAQ&oe=6B2171C2",
-      "image_url": ""
+      "image_url": "",
+      "analysis_status": "success",
+      "video_analysis": {
+        "transcript": "بكل سرور، إليك تحليل محتوى الفيديو بناءً على طلبك:\n\n\nأهم اشي لفصل الشتاء هوايات الشبابيك المطرية المخصصة بنوع السيارة، تعل قرب شوف كيف ركبت 100% عنده ودبل فيس أصلي شو ما يصير فيها مستحيل الهواي أنها تفلت رح تاخذها مخصصة لنوع سيارتك، موجود عندي الأسود السادة موجود كمان أسود بخط نقل، اسأل عن السعر بالتفكات بالاضافة أنه في خدمة توصيل لكافة أنحاء المملكة مفيدة كثير هاي بفصل الشتاء، وكمان بتعطيك منظر حلو لسيارتك موجود منها بالفرعين قبال دبي الحويان وقبال الحرية مول، سلام.",
+        "summary": "### 2.\n- **عرض منتج موسمي:** تسليط الضوء على هويات الشبابيك المطرية الخاصة بالسيارات لفصل الشتاء كمنتج أساسي ومفيد.\n- **إبراز جودة المنتج ومميزاته:** التركيز على دقة التركيب (100%)، الملاءمة لنوع السيارة، والدبل فيس الأصلي لضمان الثبات.\n- **تنوع الخيارات:** توفر أشكال متعددة (أسود سادة وأسود بخط نقل).\n- **خدمات القيمة المضافة:** تقديم خدمة التوصيل لمختلف أنحاء المملكة مع ذكر الفروع المتاحة (دبي الحويان والحرية مول) لتسهيل الوصول للعملاء.",
+        "processing_method": "gemini_video",
+        "result_type": "video_understanding",
+        "confidence": "normal"
+      }
     },
     {
       "ad_id": "2455910035220258",
