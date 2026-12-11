@@ -2,7 +2,7 @@
   "scan_date": "2026-12-11",
   "total_ads": 56,
   "total_video_ads": 51,
-  "analyzed_video_ads": 31,
+  "analyzed_video_ads": 32,
   "failed_video_ads": 1,
   "competitors": [
     {
@@ -738,11 +738,11 @@
       "image_url": "",
       "analysis_status": "success",
       "video_analysis": {
-        "transcript": "هاي المشكله موجوده عند الكل 🤦‍♂️ \nطلع معاي هاي المشكله ضو سيارتك معرق كل سيارات المملكة هاي بتعاني من هاي المشكلة ليش \nعظمات الضو من جوا او كباشي الضو من جوا مكسرات واحنا بفصل الشتاء فراح يفوت مي كثير على ضو سيارتك \nفبتجينا عمارة الدبل تستغل عرض اللمبات الطقم الواحد فقط ب 8 دنانير معلم مراوح تبريد اصلي مليار بالمية \nوهاي اللمبة بتحداك \nبدل ما انت تعرق ضو سيارتك وتفوت عليه مي وينحرقو اللمبات \nفقط ب 8 دنانير تشترى لمبات اصلي مليار بالمية \nهذول هم اللمبات اللي عليهم عرض لما اعملك عرض بعمل لك على منتج تستفيد منه \nفقط ب 8 دنانير الخميس الجمعة السبت دوار الحويان والحرية مول \nفعلي سلام 65w",
-        "summary": "### 2.\n- **مشكلة الفيديو:** تعريق مصابيح السيارات ودخول الماء بسبب كسر العظام الداخلية، وتزداد سوءاً في فصل الشتاء.\n- **الحل المقترح:** استخدام لمبات LED جديدة مقاومة ومزودة بمراوح تبريد.\n- **العرض الترويجي:** طقم لمبات أصلي بسعر مخفض (8 دنانير فقط)، بقوة 65 واط.\n- **مكان وزمان العرض:** أيام الخميس، الجمعة، والسبت في دوار الحويان والحرية مول.\n- **هدف الفيديو:** جذب أصحاب السيارات لحل مشكلة شائعة بمنتج رخيص وعالي الجودة.",
+        "confidence": "normal",
         "processing_method": "gemini_video",
         "result_type": "video_understanding",
-        "confidence": "normal"
+        "summary": "### 2.\n- **مشكلة الفيديو:** تعريق مصابيح السيارات ودخول الماء بسبب كسر العظام الداخلية، وتزداد سوءاً في فصل الشتاء.\n- **الحل المقترح:** استخدام لمبات LED جديدة مقاومة ومزودة بمراوح تبريد.\n- **العرض الترويجي:** طقم لمبات أصلي بسعر مخفض (8 دنانير فقط)، بقوة 65 واط.\n- **مكان وزمان العرض:** أيام الخميس، الجمعة، والسبت في دوار الحويان والحرية مول.\n- **هدف الفيديو:** جذب أصحاب السيارات لحل مشكلة شائعة بمنتج رخيص وعالي الجودة.",
+        "transcript": "هاي المشكله موجوده عند الكل 🤦‍♂️ \nطلع معاي هاي المشكله ضو سيارتك معرق كل سيارات المملكة هاي بتعاني من هاي المشكلة ليش \nعظمات الضو من جوا او كباشي الضو من جوا مكسرات واحنا بفصل الشتاء فراح يفوت مي كثير على ضو سيارتك \nفبتجينا عمارة الدبل تستغل عرض اللمبات الطقم الواحد فقط ب 8 دنانير معلم مراوح تبريد اصلي مليار بالمية \nوهاي اللمبة بتحداك \nبدل ما انت تعرق ضو سيارتك وتفوت عليه مي وينحرقو اللمبات \nفقط ب 8 دنانير تشترى لمبات اصلي مليار بالمية \nهذول هم اللمبات اللي عليهم عرض لما اعملك عرض بعمل لك على منتج تستفيد منه \nفقط ب 8 دنانير الخميس الجمعة السبت دوار الحويان والحرية مول \nفعلي سلام 65w"
       }
     },
     {
@@ -759,7 +759,15 @@
       "cta": "إرسال رسالة",
       "ad_url": "https://www.facebook.com/ads/library/?id=2363684731055247",
       "video_url": "https://scontent.famm9-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQNrFI0PFV2BmsxM91ZqfRm1xP8ckrrFyppKA1N0i9pCqkMAV9CxMzOkA8BqxGapxal21Fb1N7kk2GQB4ZzpK35uPcZIcEWoX9bcc5vnW7s4Pg.mp4?_nc_cat=106&_nc_oc=AdrckniHJ45frMAWtLNzegX4oF9Lot1DF9p8_KyRu26Pc4PtQ3shYCtX0xG2TzTwLP0&_nc_sid=b66105&_nc_ht=scontent.famm9-1.fna.fbcdn.net&_nc_ohc=tN34pnjmzzIQ7kNvwHn44gc&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjM1NzY0NTM3NzU4NDg3ODUsImFzc2V0X2FnZV9kYXlzIjozLCJ2aV91c2VjYXNlX2lkIjoxMjM3MywiZHVyYXRpb25fcyI6NjQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=75640b10ddd922ba&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC84ODQ1Nzk5QjhBNkU0RTYzOEEyRjJENzFBNkY1Q0YwQV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzQ2NEI0QjYxOTc5MzQ2RTRBMjlDRDMxQTREQzc4Q0UzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACai1euNgbHaDBUCKAJDMywXQFAGVgQYk3UYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=-BxCVyam84fBs_TH4ZHQsA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeFmeKDe-blux8_IhfcNhxALO7Ny2sMzmhM7s3LawzOaExrU1XEmHpgCHcPX679AxWxrRUvNaF_fnakvYBVdYUM-&_nc_enc=U7o4Na6W7BDsEybSzO4lR9bZK6PZvj3PLPT4Pk_o4zK5bXcIgxFwFkYn0kKlUjZDntnGQfNf7Hjikp1AsHt2BqQ-EUzQVmTPyAMegJVaE-AP3p7Suus8ujX9bWE&oh=00_AQXFDgHM6M6eKb21CUs8HHtEPYO-0YAx0i9j3WHrK-Bdsg&oe=6B217516",
-      "image_url": ""
+      "image_url": "",
+      "analysis_status": "success",
+      "video_analysis": {
+        "transcript": "أهم خطوة لازم تعملها بسيارتك قبل ما تدخل في أيام الشتاء أنك تجرب تشغيل الدفاية. لازم تعمل لها تست وتتاكد إذا كانت شغالة 100 بالمية، أو ممكن يكون في عندك خراب في بعض فتحات التكييف. ممكن البعض منهم يكون مسكر وممكن ما تكون تعطيك الهواء الساخن اللي أنت بدك إياه في الشتاء. احنا بنفتح لك المواسير طبعا مش على الطريقة التقليدية، لا، احنا بنفتح لك إياها على حسب الأصول بالجهاز المخصص هاي العملية. الطريقة التقليدية احنا ما بنحكي عنها بالعكس احنا أول ناس كنا بنشتغل فيها، ولكن اليوم توفر الجهاز اللي راح يحل لك المشكلة بشكل كامل يعني احنا بنضل لك المي بشكل صحيح وبنفس الوقت بدرجة حرارة معينة بما يتناسب مع المواسير بحيث إنه ما يصير في عندك هريان ما يصير في عندك أي تخزيق ولا أي ضرر على مواسير التدفئة لحتى نتاكد تماما أنه ما في عندك أوساخ راح تضلها موجودة في مجرى المواسير ولا تقلق تكلفتها مش عالية أبدًا. إذا حبيت نشتغل هاي الخدمة لسيارتك، كل ما عليك تزودنا بنوع السيارة في التعليقات واحنا بنحكي لك التكلفة كاملة. وأهلا وسهلا فيكم.",
+        "summary": "### 2.\n- **التوصية الرئيسية**: فحص نظام التدفئة في السيارة قبل فصل الشتاء للتأكد من كفاءته.\n- **الأعطال المحتملة**: انسداد فتحات التكييف أو عدم توفر هواء ساخن بكفاءة.\n- **التقنية الحديثة**: استخدام جهاز متخصص لفتح وغسل مواسير التدفئة بماء بدرجة حرارة مناسبة لتجنب التلف أو الهريان.\n- **المميزات**: حماية المواسير من التخزيق، تنظيف الأوساخ بدقة، وتكلفة منخفضة.\n- **طريقة التواصل**: طلب تقدير التكلفة عبر كتابة نوع السيارة في التعليقات.",
+        "processing_method": "gemini_video",
+        "result_type": "video_understanding",
+        "confidence": "normal"
+      }
     },
     {
       "ad_id": "2152541078684320",
