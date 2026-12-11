@@ -2,7 +2,7 @@
   "scan_date": "2026-12-11",
   "total_ads": 56,
   "total_video_ads": 51,
-  "analyzed_video_ads": 26,
+  "analyzed_video_ads": 27,
   "failed_video_ads": 1,
   "competitors": [
     {
@@ -618,11 +618,11 @@
       "image_url": "",
       "analysis_status": "success",
       "video_analysis": {
-        "transcript": "أهلاً بك! إليك تحليل الفيديو وفق الهيكل المطلوب:\n\n تفريغ نصي كامل ودقيق للكلام المسموع في الفيديو:\n\"شريت سيارة جديدة ولازم تتركب لها طارة خياطة، تخيل إنه أنا من معارض MM وفرت لك أوفر مميز، بدك الخط الأحمر أو الخط الأسود أو البيج أو ايش ما كان لون السيارة راح يكون متوفر لها لون طارة خياطة مميز. لو عندك تدفئة طارة تخيل أنها بتيجي مبزرة عشان تخرج لك الحرارة من الطارة، وراح نركب لك ياها وتخيل إنه العرض مش طارة خياطة لحال، لا، أنت راح تاخذ طارة خياطة شامل التركيب، اسألني عن سعرها بالكومنتات حتى أزودك بباقي التفاصيل، سلام.\"\n\n---",
-        "summary": "### 2. ملخص استراتيجي ذكي ومكثف بأسلوب نقاط واضحة:\n* **استهداف العملاء بذكاء:** يستهدف الفيديو أصحاب السيارات الجديدة المهتمين بتخصيص سياراتهم وحمايتها (تركيب طارة خياطة).\n* **إبراز ميزة تنافسية (USP):** توفير خيارات ألوان متعددة تناسب أي لون سيارة، مع مراعاة الميزات التقنية مثل \"تدفئة الطارة\" والتهوية عبر طارة مبزرة.\n* **عرض قيمة مغري (Bundle/Offer):** تقديم خدمة متكاملة تشمل الطارة مع التركيب كعرض شامل.\n* **دعوة للتفاعل (CTA):** توجيه المشاهدين لكتابة تعليقات للحصول على السعر والتفاصيل، مما يرفع تفاعل الفيديو وانتشاره.",
+        "confidence": "normal",
         "processing_method": "gemini_video",
         "result_type": "video_understanding",
-        "confidence": "normal"
+        "summary": "### 2. ملخص استراتيجي ذكي ومكثف بأسلوب نقاط واضحة:\n* **استهداف العملاء بذكاء:** يستهدف الفيديو أصحاب السيارات الجديدة المهتمين بتخصيص سياراتهم وحمايتها (تركيب طارة خياطة).\n* **إبراز ميزة تنافسية (USP):** توفير خيارات ألوان متعددة تناسب أي لون سيارة، مع مراعاة الميزات التقنية مثل \"تدفئة الطارة\" والتهوية عبر طارة مبزرة.\n* **عرض قيمة مغري (Bundle/Offer):** تقديم خدمة متكاملة تشمل الطارة مع التركيب كعرض شامل.\n* **دعوة للتفاعل (CTA):** توجيه المشاهدين لكتابة تعليقات للحصول على السعر والتفاصيل، مما يرفع تفاعل الفيديو وانتشاره.",
+        "transcript": "أهلاً بك! إليك تحليل الفيديو وفق الهيكل المطلوب:\n\n تفريغ نصي كامل ودقيق للكلام المسموع في الفيديو:\n\"شريت سيارة جديدة ولازم تتركب لها طارة خياطة، تخيل إنه أنا من معارض MM وفرت لك أوفر مميز، بدك الخط الأحمر أو الخط الأسود أو البيج أو ايش ما كان لون السيارة راح يكون متوفر لها لون طارة خياطة مميز. لو عندك تدفئة طارة تخيل أنها بتيجي مبزرة عشان تخرج لك الحرارة من الطارة، وراح نركب لك ياها وتخيل إنه العرض مش طارة خياطة لحال، لا، أنت راح تاخذ طارة خياطة شامل التركيب، اسألني عن سعرها بالكومنتات حتى أزودك بباقي التفاصيل، سلام.\"\n\n---"
       }
     },
     {
@@ -639,7 +639,15 @@
       "cta": "إرسال رسالة",
       "ad_url": "https://www.facebook.com/ads/library/?id=1732489761633862",
       "video_url": "https://scontent.fadj1-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQNJTErdh2uIECCNenB6v8TzLCegou3Co43LqW7-MaLMjLSuI9WEqDSvofJ7zCXzqyBhULOtVycCuSjg9cyyHO4wGPO_R8nTOq2nUw2qUZBE8g.mp4?_nc_cat=100&_nc_oc=Adply7YPjLEsFAfYf77CWc4Rpz-rXwnyYxBtJG2PabtxV9SdgGOOeDp6ZwxyP-Wrw-0&_nc_sid=b66105&_nc_ht=scontent.fadj1-1.fna.fbcdn.net&_nc_ohc=FL6TDJ2gLhUQ7kNvwE75aUI&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI2MTI3MjI4MzkyMTIwOTYsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMjM3MywiZHVyYXRpb25fcyI6MzYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=f59ca2c89ca677ba&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zRUMzQjVGMjAxMTc0QjVCQTU5RUI2RTVFMDE5QkYxQ19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzU4NkRGNTQyRURGMzRGQjM4RUI3RThBRTIwRUY5M0Q0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaAwdKLvpCkCRUCKAJDMywXQEJmZmZmZmYYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=-BxCVyam84fBs_TH4ZHQsA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeFw-6mMlsVkQXjsoXWVOt9fSXMqMTRZnDBJcyoxNFmcMOOygAhbYtILN32tWCw9MNlVelWAeWedSKD9b4vyM6SA&_nc_enc=U8mG34U530SRC3BAJb-ziOypyGQkGlaTjyh9nHxrBuYDjxxxCIbYQOK1fXD2y8BLYNfaqF0KGUBdatfYwjAo6cOhe-jpo0MzGuzXUs9re1VIDWG65-X9e-Vvwog&oh=00_AQUGzFmO0VBpzowkE9Zgqcx_PVvYJeAYSxOPqI_3m6h6Gw&oe=6B218CF0",
-      "image_url": ""
+      "image_url": "",
+      "analysis_status": "success",
+      "video_analysis": {
+        "transcript": "ناوي تلحق ولا تروح علي زي كل مره وما بدي نوع سيارتك بتعليقات لانه اليوم العرض شامل اجور التركيب معلم ركز معي لنهايه الفيديو وانت الكسبان مش انا ألياف المساطر الضوئية الفل والررنج راح تركب عندك تابلوه كب هولدرات تحت الاربع مقاعد وعلى الاربع بطاين 20 دينار شامل اجور التركيب يعني بدل ما تشترك الطقم 30 دينار وغير شامل اجور التركيب اليوم خميس وجمعة وسبت من الدبل أم بفرعين دوار الحويان والحرية مول فقط ب 20 دينار وراكب جاهز على سيارتك وشو ما يكون نوعية سيارتك ما راح اخذ منك لا زايد ولا ناقص اهلا وسهلا فيكم وشرفونا بالفرعين دوار الحويان والحرية مول بنستقبلكم من اول سيارة لاخر سيارة سلام",
+        "summary": "### 2.\n- **عرض ترويجي شامل:** إعلان عن عرض خاص يغطي تركيب \"ألياف المساطر الضوئية\" (فل وررنج) تشمل التابلو، حاملات الأكواب، ومقاعد السيارة وبطانات الأبواب.\n- **تحديد السعر:** سعر العرض 20 ديناراً شامل أجور التركيب، بدلاً من السعر المعتاد 30 ديناراً بدون تركيب.\n- **مدة العرض ومكانه:** العرض ساري خلال أيام (الخميس، الجمعة، والسبت) في فرعي (دوار الحويان والحرية مول).\n- **سياسة الشفافية والسعر الثابت:** التأكيد على ثبات السعر بغض النظر عن نوع السيارة (لا زيادة ولا نقصان).\n- **دعوة للعملاء:** الترحيب بالجميع في الفرعين طوال فترة الدوام.",
+        "processing_method": "gemini_video",
+        "result_type": "video_understanding",
+        "confidence": "normal"
+      }
     },
     {
       "ad_id": "1198999449730520",
