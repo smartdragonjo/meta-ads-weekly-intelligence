@@ -2,7 +2,7 @@
   "scan_date": "2026-12-11",
   "total_ads": 56,
   "total_video_ads": 51,
-  "analyzed_video_ads": 30,
+  "analyzed_video_ads": 31,
   "failed_video_ads": 1,
   "competitors": [
     {
@@ -714,11 +714,11 @@
       "image_url": "",
       "analysis_status": "success",
       "video_analysis": {
-        "transcript": "أهلاً بك، إليك النتيجة بناءً على طلبك:\n\n\nبـ 20 ليرة راكبة جاهزة عند الدبل إم بالفرعين.\nابتداءً من اليوم 10-12-2026.\nطقم الألياف الضوئية الفل بكج الفل كلر.\nفقط بـ 20 دينار شامل أجور التركيب.\nداخل الدبل إم بالفرعين.\nتطلع من دوار الحويان، دبل إم على يدك اليمين على طول.\nالفرع الثاني قبال الحرية مول.\nلفترة محدودة، لا تفوت العرض استغله، 20 ليرة راكب جاهز. سلام.",
-        "summary": "### 2.\n- **نوع المحتوى:** إعلان تجاري ترويجي لخدمات سيارات (تركيب إضاءة ألياف ضوئية).\n- **الهدف التسويقي:** الجذب السريع للزبائن عبر عرض سعر منافس ومحدد لفترة محدودة.\n- **عناصر القوة:**\n  - عرض سعر واضح ومغرٍ (20 دينار فقط شامل التركيب).\n  - تحديد مواقع الفروع بدقة وبشكل يسهل الوصول إليه.\n  - تحديد مدة أو تاريخ بدء العرض لخلق شعور بالاستعجال (FOMO).\n- **الجمهور المستهدف:** أصحاب السيارات المهتمين بتعديل وإضاءة سياراتهم بأسعار اقتصادية.",
+        "confidence": "normal",
         "processing_method": "gemini_video",
         "result_type": "video_understanding",
-        "confidence": "normal"
+        "summary": "### 2.\n- **نوع المحتوى:** إعلان تجاري ترويجي لخدمات سيارات (تركيب إضاءة ألياف ضوئية).\n- **الهدف التسويقي:** الجذب السريع للزبائن عبر عرض سعر منافس ومحدد لفترة محدودة.\n- **عناصر القوة:**\n  - عرض سعر واضح ومغرٍ (20 دينار فقط شامل التركيب).\n  - تحديد مواقع الفروع بدقة وبشكل يسهل الوصول إليه.\n  - تحديد مدة أو تاريخ بدء العرض لخلق شعور بالاستعجال (FOMO).\n- **الجمهور المستهدف:** أصحاب السيارات المهتمين بتعديل وإضاءة سياراتهم بأسعار اقتصادية.",
+        "transcript": "أهلاً بك، إليك النتيجة بناءً على طلبك:\n\n\nبـ 20 ليرة راكبة جاهزة عند الدبل إم بالفرعين.\nابتداءً من اليوم 10-12-2026.\nطقم الألياف الضوئية الفل بكج الفل كلر.\nفقط بـ 20 دينار شامل أجور التركيب.\nداخل الدبل إم بالفرعين.\nتطلع من دوار الحويان، دبل إم على يدك اليمين على طول.\nالفرع الثاني قبال الحرية مول.\nلفترة محدودة، لا تفوت العرض استغله، 20 ليرة راكب جاهز. سلام."
       }
     },
     {
@@ -735,7 +735,15 @@
       "cta": "إرسال رسالة",
       "ad_url": "https://www.facebook.com/ads/library/?id=1176844098046029",
       "video_url": "https://scontent.famm12-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQOhJL5sP_wxAdAZj7jybulonuBD2lBgiYS4J7IM2YpMqX8nuDZ9ORNpjL2wjFksOdjDlIW0OedSYNwt8ihANSHlaoDWyWZLZUHIitVcQzDqhg.mp4?_nc_cat=106&_nc_oc=AdoCVIVKA9Dlw5-pXbwy8rsKCIdEfGea9osS5x_qkwE91d5qAWg3nxwlmxdFJ5OgzTo&_nc_sid=b66105&_nc_ht=scontent.famm12-1.fna.fbcdn.net&_nc_ohc=_5LYnPoAdLIQ7kNvwHXScIr&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0NjY4ODU3NDIyODk3ODQsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMjM3MywiZHVyYXRpb25fcyI6MzcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=904808b69291999e&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wOUY0NERERTI3ODc0NjE1QkNENjNEOEIzRkQ4OERGRV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzQyQUZBQUU0ODg2MTQ2NDg5RTNDOUM3NzkyREYwODVGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbwjcO5_oebBRUCKAJDMywXQELmZmZmZmYYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=-BxCVyam84fBs_TH4ZHQsA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeElgw6a2vAYh_qSlYDG0aYNAw7e4lUxSP8DDt7iVTFI_xW4VgrxcufEjo62DzpmP6fGfnWDI2hAw_RIpQckcsSr&_nc_enc=U3Qj54Ql0ZZHUFZY8eSH52dIeVnftExQqo2vzRHe3MsuZ8bmTD9b4n2I8JPYilTjGZJBGw3zueB4MuVkUjygDtC3LjuJMjIUTYu-aeDkeCSVkXOBCrfumTC4BNA&oh=00_AQVEip4ypL8D-tkn0aQZHz2UM3aaKncC6KbncKegS-UwIQ&oe=6B21761E",
-      "image_url": ""
+      "image_url": "",
+      "analysis_status": "success",
+      "video_analysis": {
+        "transcript": "هاي المشكله موجوده عند الكل 🤦‍♂️ \nطلع معاي هاي المشكله ضو سيارتك معرق كل سيارات المملكة هاي بتعاني من هاي المشكلة ليش \nعظمات الضو من جوا او كباشي الضو من جوا مكسرات واحنا بفصل الشتاء فراح يفوت مي كثير على ضو سيارتك \nفبتجينا عمارة الدبل تستغل عرض اللمبات الطقم الواحد فقط ب 8 دنانير معلم مراوح تبريد اصلي مليار بالمية \nوهاي اللمبة بتحداك \nبدل ما انت تعرق ضو سيارتك وتفوت عليه مي وينحرقو اللمبات \nفقط ب 8 دنانير تشترى لمبات اصلي مليار بالمية \nهذول هم اللمبات اللي عليهم عرض لما اعملك عرض بعمل لك على منتج تستفيد منه \nفقط ب 8 دنانير الخميس الجمعة السبت دوار الحويان والحرية مول \nفعلي سلام 65w",
+        "summary": "### 2.\n- **مشكلة الفيديو:** تعريق مصابيح السيارات ودخول الماء بسبب كسر العظام الداخلية، وتزداد سوءاً في فصل الشتاء.\n- **الحل المقترح:** استخدام لمبات LED جديدة مقاومة ومزودة بمراوح تبريد.\n- **العرض الترويجي:** طقم لمبات أصلي بسعر مخفض (8 دنانير فقط)، بقوة 65 واط.\n- **مكان وزمان العرض:** أيام الخميس، الجمعة، والسبت في دوار الحويان والحرية مول.\n- **هدف الفيديو:** جذب أصحاب السيارات لحل مشكلة شائعة بمنتج رخيص وعالي الجودة.",
+        "processing_method": "gemini_video",
+        "result_type": "video_understanding",
+        "confidence": "normal"
+      }
     },
     {
       "ad_id": "2363684731055247",
