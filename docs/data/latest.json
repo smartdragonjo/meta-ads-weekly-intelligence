@@ -2,7 +2,7 @@
   "scan_date": "2026-12-11",
   "total_ads": 56,
   "total_video_ads": 51,
-  "analyzed_video_ads": 25,
+  "analyzed_video_ads": 26,
   "failed_video_ads": 1,
   "competitors": [
     {
@@ -594,11 +594,11 @@
       "image_url": "",
       "analysis_status": "success",
       "video_analysis": {
-        "transcript": "بكل سرور، إليك تحليل محتوى الفيديو بناءً على طلبك:\n\n\nزي ما بتشتري لحالك ملابس شتوية، فلازم تشتري لسيارتك ملابس شتوية، متوفر عندي في الدبل إم أقوى سعر راح يكون عليه، فرش القصة التركية اللي بيركب عندك شو ما تكون سيارتك، سواء بتشتغل عليها أو ما بتشتغل عليها، وحابب تحافظ على فرشها الأصلي، طبعا متوفر عندي هذا الفرش يركب عندك 100%، وراح يكون عليه سعر بدل ما كنت تشتريه بخمسة وعشرين دينار، راح يكون فقط من معارض دبل إم، فقط بـ 15 دينار، وهذا العرض راح يكون لفترة محدودة من معارضين دبل إم شارع الحرية مقابل الحورية مول ومقابل دوار الحويان، وأهلا وسهلا بالجميع بنستناكم.",
-        "summary": "### 2.\n- **نوع المحتوى:** إعلان تجاري ترويجي لمنتج (أغطية مقاعد سيارات شتوية).\n- **الهدف التسويقي:** جذب أصحاب السيارات لشراء أغطية مقاعد جديدة بأسعار مخفضة ولفترة محدودة.\n- **عناصر الجذب:** استخدام تشبيه ذكي (ملابس الشتاء للإنسان مقابل فرش السيارة)، تقديم عرض سعر قوي (خصم من 25 إلى 15 دينار)، وتحديد مواقع الفروع بدقة.\n- **الجمهور المستهدف:** سائقو السيارات وأصحاب المهام الشاقة (تاكسي أو توصيل) الذين يحتاجون لحماية مقاعد سياراتهم الأصلية.",
+        "confidence": "normal",
         "processing_method": "gemini_video",
         "result_type": "video_understanding",
-        "confidence": "normal"
+        "summary": "### 2.\n- **نوع المحتوى:** إعلان تجاري ترويجي لمنتج (أغطية مقاعد سيارات شتوية).\n- **الهدف التسويقي:** جذب أصحاب السيارات لشراء أغطية مقاعد جديدة بأسعار مخفضة ولفترة محدودة.\n- **عناصر الجذب:** استخدام تشبيه ذكي (ملابس الشتاء للإنسان مقابل فرش السيارة)، تقديم عرض سعر قوي (خصم من 25 إلى 15 دينار)، وتحديد مواقع الفروع بدقة.\n- **الجمهور المستهدف:** سائقو السيارات وأصحاب المهام الشاقة (تاكسي أو توصيل) الذين يحتاجون لحماية مقاعد سياراتهم الأصلية.",
+        "transcript": "بكل سرور، إليك تحليل محتوى الفيديو بناءً على طلبك:\n\n\nزي ما بتشتري لحالك ملابس شتوية، فلازم تشتري لسيارتك ملابس شتوية، متوفر عندي في الدبل إم أقوى سعر راح يكون عليه، فرش القصة التركية اللي بيركب عندك شو ما تكون سيارتك، سواء بتشتغل عليها أو ما بتشتغل عليها، وحابب تحافظ على فرشها الأصلي، طبعا متوفر عندي هذا الفرش يركب عندك 100%، وراح يكون عليه سعر بدل ما كنت تشتريه بخمسة وعشرين دينار، راح يكون فقط من معارض دبل إم، فقط بـ 15 دينار، وهذا العرض راح يكون لفترة محدودة من معارضين دبل إم شارع الحرية مقابل الحورية مول ومقابل دوار الحويان، وأهلا وسهلا بالجميع بنستناكم."
       }
     },
     {
@@ -615,7 +615,15 @@
       "cta": "إرسال رسالة",
       "ad_url": "https://www.facebook.com/ads/library/?id=1488141113463491",
       "video_url": "https://scontent.famm9-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQPOlcf8ozdRXfGIlvL2QuDBUBX-_99CMoQSuXyX6Ov_irGWrqOQNpOuod67Hsu_UjPJWvvakzaXgBtnRf5Ac43nruCP2FEyXmzx9YcjJENEAg.mp4?_nc_cat=102&_nc_oc=AdrD3z5mo3IGwA0sZSJygr2CLd-WxTJBxfQYus6Om9w7dxYDxRzefiIw01S1TCW2SkM&_nc_sid=b66105&_nc_ht=scontent.famm9-1.fna.fbcdn.net&_nc_ohc=IN-QB0G4_pMQ7kNvwGbtZ1g&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4MTE0OTIxNjY4MjQ0MTAsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMjM3MywiZHVyYXRpb25fcyI6MzMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=f4781220c4fa4553&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9FNEVDNkRFRUE2N0E0MkFFOEIzQUIzMUI3ODA2RUU2MV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0UyODRFQzY1MTNFRDRDRjM4QzlBRURFMzM4QTJFMzEyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa0x--x3OK3BhUCKAJDMywXQECzMzMzMzMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=-BxCVyam84fBs_TH4ZHQsA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeFk_qRkqGBEnfSauSTvEJzTP4by-qZvKYI_hvL6pm8pgsdhzrYatqLZxYQR-6n_hHGvamTqg-XcZmcw4zE-vGGZ&_nc_enc=U-fav10KOZ7xE0qQUPBDLDLtzWgT4_GK5xf2651wYujGn5eS5TaOXGpERlwE8mP-LGdGaA55LheN7C0jtqtRClxOJpv9z9SQlLxCvEAN8gVl0PtustDjH_oFa3Q&oh=00_AQUrrp-8Q3EQvEPoxFzPXnK0hZYKYaJ-JXSIJzMAb3MSDQ&oe=6B218F02",
-      "image_url": ""
+      "image_url": "",
+      "analysis_status": "success",
+      "video_analysis": {
+        "transcript": "أهلاً بك! إليك تحليل الفيديو وفق الهيكل المطلوب:\n\n تفريغ نصي كامل ودقيق للكلام المسموع في الفيديو:\n\"شريت سيارة جديدة ولازم تتركب لها طارة خياطة، تخيل إنه أنا من معارض MM وفرت لك أوفر مميز، بدك الخط الأحمر أو الخط الأسود أو البيج أو ايش ما كان لون السيارة راح يكون متوفر لها لون طارة خياطة مميز. لو عندك تدفئة طارة تخيل أنها بتيجي مبزرة عشان تخرج لك الحرارة من الطارة، وراح نركب لك ياها وتخيل إنه العرض مش طارة خياطة لحال، لا، أنت راح تاخذ طارة خياطة شامل التركيب، اسألني عن سعرها بالكومنتات حتى أزودك بباقي التفاصيل، سلام.\"\n\n---",
+        "summary": "### 2. ملخص استراتيجي ذكي ومكثف بأسلوب نقاط واضحة:\n* **استهداف العملاء بذكاء:** يستهدف الفيديو أصحاب السيارات الجديدة المهتمين بتخصيص سياراتهم وحمايتها (تركيب طارة خياطة).\n* **إبراز ميزة تنافسية (USP):** توفير خيارات ألوان متعددة تناسب أي لون سيارة، مع مراعاة الميزات التقنية مثل \"تدفئة الطارة\" والتهوية عبر طارة مبزرة.\n* **عرض قيمة مغري (Bundle/Offer):** تقديم خدمة متكاملة تشمل الطارة مع التركيب كعرض شامل.\n* **دعوة للتفاعل (CTA):** توجيه المشاهدين لكتابة تعليقات للحصول على السعر والتفاصيل، مما يرفع تفاعل الفيديو وانتشاره.",
+        "processing_method": "gemini_video",
+        "result_type": "video_understanding",
+        "confidence": "normal"
+      }
     },
     {
       "ad_id": "1732489761633862",
