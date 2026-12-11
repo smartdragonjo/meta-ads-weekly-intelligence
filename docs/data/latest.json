@@ -2,7 +2,7 @@
   "scan_date": "2026-12-11",
   "total_ads": 56,
   "total_video_ads": 51,
-  "analyzed_video_ads": 22,
+  "analyzed_video_ads": 23,
   "failed_video_ads": 1,
   "competitors": [
     {
@@ -282,11 +282,11 @@
       "image_url": "",
       "analysis_status": "success",
       "video_analysis": {
-        "transcript": "بالتأكيد، هذا هو تحليل الفيديو:\n\n\nلا يوجد أي كلام مسموع في الفيديو، إنه مقطع مرئي موسيقي لتعديل سيارة بدون تعليق صوتي.",
-        "summary": "### 2.\n- **الهدف التسويقي:** الترويج لخدمات تعديل وترقية سيارات (مثل تركيب أغطية مقاعد حمراء، إضاءة محيطية LED داخلية، وتغيير الديكورات).\n- **نوع المحتوى:** فيديو قصير قبل وبعد التعديل (Before & After) جذاب بصرياً وموجه لمحبي تعديل السيارات.\n- **طريقة العرض:** استخدام لقطات سريعة ومونتاج متزامن مع الإيقاع لزيادة تفاعل المشاهدين وإبراز جودة العمل.\n- **العلامة التجارية:** ظهور شعار \"2K\" في النهاية مع لقطات لمنتجاتهم المختلفة.",
+        "confidence": "normal",
         "processing_method": "gemini_video",
         "result_type": "video_understanding",
-        "confidence": "normal"
+        "summary": "### 2.\n- **الهدف التسويقي:** الترويج لخدمات تعديل وترقية سيارات (مثل تركيب أغطية مقاعد حمراء، إضاءة محيطية LED داخلية، وتغيير الديكورات).\n- **نوع المحتوى:** فيديو قصير قبل وبعد التعديل (Before & After) جذاب بصرياً وموجه لمحبي تعديل السيارات.\n- **طريقة العرض:** استخدام لقطات سريعة ومونتاج متزامن مع الإيقاع لزيادة تفاعل المشاهدين وإبراز جودة العمل.\n- **العلامة التجارية:** ظهور شعار \"2K\" في النهاية مع لقطات لمنتجاتهم المختلفة.",
+        "transcript": "بالتأكيد، هذا هو تحليل الفيديو:\n\n\nلا يوجد أي كلام مسموع في الفيديو، إنه مقطع مرئي موسيقي لتعديل سيارة بدون تعليق صوتي."
       }
     },
     {
@@ -303,7 +303,15 @@
       "cta": "أرسِل رسالة",
       "ad_url": "https://www.facebook.com/ads/library/?id=1194411376254536",
       "video_url": "https://scontent.fadj1-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQPRbnSg7AKv-2MoK8bS_6vG0GWrNxS1cF2y_cekSIxFtfuBRpcbajK6taYP9bLcHMfm8_YZ4A0alHB2vUWQeoWgjcmY0sADRBeO6vKM7asSFg.mp4?_nc_cat=103&_nc_oc=AdqdHoRmezarYmWv1a9EYP1033ecwZlZD59p7_OhHlJWEVvhBs6XB6rjIYAiCub_BaI&_nc_sid=b66105&_nc_ht=scontent.fadj1-1.fna.fbcdn.net&_nc_ohc=ZpKLiXsrXxMQ7kNvwFHwtJ_&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExNzE1MjA1OTg2NTYxMzEsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NTksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=f47d58bd8e0b817&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xRTlENThFNkE3Rjg0REQyQjM4M0VCN0MxODA4QUVBRF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0UxMjlFREI3RUYwMTQxNzg4NkQ1RDdEMkQ4MDNFOEEyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaGkorSvN-UBBUCKAJDMywXQE2bZFocrAgYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=Lv9LbKNmg26zlvB1OitD7w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeEDTRQrvx9PPVKaJOSfO_B09nu5tupjy232e7m26mPLbdGM4JFMzsU2Oejl0ESMWBpYwDljCOdsMw4F9JdCnypq&_nc_enc=UwG1Fdo7NO4PRLjUO10wp4SU0LvHzKnz7CnLprFv2EXxMSH_JPJE5ybYhkpOw4v_OVUZr6nqLWvHJbjqrOqGu2OGu5DzsV4Qhft2x4maCRxryJRaLMAgaNcrzTc&oh=00_AQUzD3GmwPxmP4Lowksm_qRRsaQmX6t_z_reLNtG2dw2hA&oe=6B219CD9",
-      "image_url": ""
+      "image_url": "",
+      "analysis_status": "success",
+      "video_analysis": {
+        "transcript": "أهلاً بك. بصفتي محللاً للمحتوى التنافسي في قطاع صيانة السيارات، إليك التحليل المطلوب للفيديو:\n\n التفريغ النصي للفيديو:\n\n\"هاي السيارة زي ما انتو شايفين هاي السيارة لاندكروز، طبعاً اللاندكروز هاي عندها الدفاي ما بطلع حامي نهائياً، رح نعمل على تنظيف الدورة كاملة تنظيف دورة الدفاي، رح نفك البراييش كاملة ونعمل على تنظيف دورة الدفاي بس هسا بنفرجيكم كمية الوسخ اللي راح تطلع من رديتر الدفاي، شوف يعني لو انت رديتر الدفاي بغض النظر السيارة حديثة أو قديمة أو انه عمرها بسيط راح ننظف الرديتر كامل ونغيرله المي بالكامل.\"\n\n---",
+        "summary": "### 2. ملخص استراتيجي:\n\n* **تحديد نقاط الألم:** ركز الفيديو على مشكلة فنية محددة ومزعجة (تعطل نظام التدفئة في سيارات اللاندكروز)، مما يضمن استهداف جمهور يبحث عن حل لمشكلة قائمة وليس مجرد صيانة عامة.\n* **إثبات المصداقية (العملي):** استعراض \"كمية الوسخ\" الناتجة عن التنظيف يُعد دليلاً مرئياً قوياً (Before & After) يعزز من ثقة العميل في ضرورة الخدمة وفاعلية المركز في تقديمها.\n* **الشفافية في الإجراءات:** توضيح أن الخدمة تشمل \"الدورة كاملة\" و\"تغيير المياه بالكامل\" يرفع من قيمة الخدمة المقدمة أمام المنافسين الذين قد يقدمون حلولاً سطحية.\n* **استراتيجية جذب العميل:** الفيديو يعتمد على التعليم (توعية العميل بأن العمر الافتراضي للسيارة لا يحميها من تراكم الأوساخ)، مما يخلق حاجة ملحة لدى صاحب السيارة لصيانة وقائية فورية.\n* **ملاحظة فنية:** إضافة موسيقى خلفية صاخبة قد لا تخدم \"الجانب التقني\" للمقطع؛ إذ يفضل دائماً إبقاء صوت الفني واضحاً أو إضافة توضيحات نصية لتعزيز الاحترافية.",
+        "processing_method": "gemini_video",
+        "result_type": "video_understanding",
+        "confidence": "normal"
+      }
     },
     {
       "ad_id": "2572045609952342",
