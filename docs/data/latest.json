@@ -2,7 +2,7 @@
   "scan_date": "2026-12-12",
   "total_ads": 52,
   "total_video_ads": 47,
-  "analyzed_video_ads": 31,
+  "analyzed_video_ads": 32,
   "failed_video_ads": 0,
   "competitors": [
     {
@@ -802,11 +802,11 @@
       "image_url": "",
       "analysis_status": "success",
       "video_analysis": {
-        "transcript": "إليك تحليل محتوى الفيديو بناءً على طلبك:\n\n التفريغ النصي للفيديو:\n\n\"وهيني جبتلك البازوكا الدبل اللي متوفرة صارت في معارض دبل إم، وباللون الأحمر بأكتر من لون. شوف معي بسم الله ما شاء الله، 8800 وات. رجعت انقطعت ورجعت جددتلك إياها من معارض دبل إم. مع التشكيلة الجديدة، تشكيلة الصوتيات الجديدة، رجعت جددتلك هاي البازوكا، الأكثر طلباً والأكثر مبيعاً في معارض دبل إم. تويترين بالإضافة كمان عبارة عن صبين، كل صب منهم 10 إنش. أهلاً وسهلاً فيكم، اسألني عن سيارتك بالتعليقات، بشبلك إياها وبتقنيك عن سيستم. وأهلاً وسهلاً بالجميع.\"\n\n---",
-        "summary": "### 2. الملخص الاستراتيجي:\n\n*   **الهدف التسويقي:** الترويج لتوفر منتج \"البازوكا الدبل\" (سماعات سيارات) في معارض \"دبل إم\" بعد انقطاع، مع التركيز على ميزاتها التقنية.\n*   **نقاط القوة في المحتوى:**\n    *   **التأكيد على الندرة:** استخدام عبارات مثل \"رجعت انقطعت ورجعت جددتلك إياها\" يخلق شعوراً بالاستعجال لدى العميل.\n    *   **إثبات اجتماعي:** الإشارة إلى أن المنتج هو \"الأكثر طلباً ومبيعاً\" يعزز ثقة المشتري.\n    *   **استعراض المواصفات:** ذكر القوة (8800 وات) والمكونات (تويترين + صبين 10 إنش) يبرر كفاءة المنتج.\n*   **استراتيجية التفاعل (Call to Action):** دعوة الجمهور للتعليق بنوع السيارة للحصول على استشارة شخصية، مما يرفع معدل التفاعل (Engagement) ويحول الفيديو من مجرد إعلان إلى أداة لخدمة العملاء وزيادة المبيعات المباشرة.",
+        "confidence": "normal",
         "processing_method": "gemini_video",
         "result_type": "video_understanding",
-        "confidence": "normal"
+        "summary": "### 2. الملخص الاستراتيجي:\n\n*   **الهدف التسويقي:** الترويج لتوفر منتج \"البازوكا الدبل\" (سماعات سيارات) في معارض \"دبل إم\" بعد انقطاع، مع التركيز على ميزاتها التقنية.\n*   **نقاط القوة في المحتوى:**\n    *   **التأكيد على الندرة:** استخدام عبارات مثل \"رجعت انقطعت ورجعت جددتلك إياها\" يخلق شعوراً بالاستعجال لدى العميل.\n    *   **إثبات اجتماعي:** الإشارة إلى أن المنتج هو \"الأكثر طلباً ومبيعاً\" يعزز ثقة المشتري.\n    *   **استعراض المواصفات:** ذكر القوة (8800 وات) والمكونات (تويترين + صبين 10 إنش) يبرر كفاءة المنتج.\n*   **استراتيجية التفاعل (Call to Action):** دعوة الجمهور للتعليق بنوع السيارة للحصول على استشارة شخصية، مما يرفع معدل التفاعل (Engagement) ويحول الفيديو من مجرد إعلان إلى أداة لخدمة العملاء وزيادة المبيعات المباشرة.",
+        "transcript": "إليك تحليل محتوى الفيديو بناءً على طلبك:\n\n التفريغ النصي للفيديو:\n\n\"وهيني جبتلك البازوكا الدبل اللي متوفرة صارت في معارض دبل إم، وباللون الأحمر بأكتر من لون. شوف معي بسم الله ما شاء الله، 8800 وات. رجعت انقطعت ورجعت جددتلك إياها من معارض دبل إم. مع التشكيلة الجديدة، تشكيلة الصوتيات الجديدة، رجعت جددتلك هاي البازوكا، الأكثر طلباً والأكثر مبيعاً في معارض دبل إم. تويترين بالإضافة كمان عبارة عن صبين، كل صب منهم 10 إنش. أهلاً وسهلاً فيكم، اسألني عن سيارتك بالتعليقات، بشبلك إياها وبتقنيك عن سيستم. وأهلاً وسهلاً بالجميع.\"\n\n---"
       }
     },
     {
@@ -823,7 +823,15 @@
       "cta": "إرسال رسالة",
       "ad_url": "https://www.facebook.com/ads/library/?id=1778420333226387",
       "video_url": "https://scontent.famm9-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQNZqVVmjq0-nzzvOCwmXeZVDsbjM_c-stDHAdsllm4az3nBVRFcvHUzcNMu5B5hwoMiI4Nif3YP4uVHMiRx8sZuAow1CUgwCSEWIjfeoYySdw.mp4?_nc_cat=103&_nc_oc=AdoccCnTKKvO9IWd-oq-HJGxCsGrAYLOTQFxs-DVMlHyX5aPDkSVE9IiyPx4s63SgXo&_nc_sid=b66105&_nc_ht=scontent.famm9-1.fna.fbcdn.net&_nc_ohc=7zHbiON5QpIQ7kNvwGiCqyT&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyNzQxNDAyMzM1MDUxNTgsImFzc2V0X2FnZV9kYXlzIjo1LCJ2aV91c2VjYXNlX2lkIjoxMjM3MywiZHVyYXRpb25fcyI6MTksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=8b09d7242cb119c5&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC85MDE5RTQ4OURGMUQ0RDNGQUNFM0IyMkZBNTJBMzZCRV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzhCNTg5MEU3REFGRjRDQzBCRUJENzYzNkFCMUJGMDY2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaM5syMsZSKCBUCKAJDMywXQDOZmZmZmZoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=x_safY2JFkOCQElDis43sw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeGimWdPNqYPYXOfHWOQc3tPxTBRIjuuV1LFMFEiO65XUrNbkGjJKiTy7zq21aD7y_vMNNfawA3WuCdrx9jGpbiD&_nc_enc=U3ZpS-PZcQ-DDthvl9aQNdgDPmRoXFLWzfgihC0tlRf35lS6F4ymOMHUI3IgKr194SLcODD1klRdbgi3sxd-Uwv-VMNHWKDWM4fBYJ9_-PKOGEefMG_yxF2WpCw&oh=00_AQVJIXsrAbp4auiYZ387I9uiEh5OY2Nnit2hfKH1fAawIg&oe=6B22EA69",
-      "image_url": ""
+      "image_url": "",
+      "analysis_status": "success",
+      "video_analysis": {
+        "transcript": "إليك تحليل محتوى الفيديو بناءً على طلبك:\n\n التفريغ النصي:\n\"اليوم وفرت لك المنتج المناسب اللي راح يشيل لك كل الضباب اللي عندك بالسيارة. استعماله كتير سهل وما بياخذ معك وقت، وزي ما أنت شايف بالفيديو بضبط للزجاج الأمامي، وبضبط للمري، وبرضه بضبط للزجاج الجانبي، وحتى أي مكان فيه زجاج، وحتى للبيت. ومتوفر عندي خدمة توصيل لجميع أنحاء المملكة. إذا عجبك هذا المنتج اسألني عنه بالتعليقات وأهلاً وسهلاً بالجميع.\"",
+        "summary": "### 2. الملخص الاستراتيجي:\n*   **الهدف التسويقي:** الترويج لمنتج \"Rain-X\" المضاد للضباب مع التركيز على سهولة الاستخدام وتعدد الاستعمالات (سيارات، مرايا، أسطح زجاجية منزلية).\n*   **استراتيجية الإقناع:** الاعتماد على \"الإثبات المرئي\" (Demonstration) من خلال عرض تجربة حية على الزجاج الأمامي للسيارة توضح فاعلية المنتج في إزالة الضباب بسرعة فائقة.\n*   **نقاط القوة:**\n    *   **تحديد المشكلة:** استهداف مباشر لمشكلة شائعة ومزعجة للسائقين (تكون الضباب على الزجاج).\n    *   **شمولية الاستخدام:** التوسع في عرض فوائد المنتج ليتجاوز حدود السيارة.\n    *   **الدعوة لاتخاذ إجراء (CTA):** توجيه المشاهد للتعليق لطلب المنتج، مما يعزز التفاعل مع المنشور ويرفع من فرص البيع.\n    *   **الخدمات اللوجستية:** الإشارة إلى توفر خدمة التوصيل لتعزيز ثقة العميل وتسهيل عملية الشراء.",
+        "processing_method": "gemini_video",
+        "result_type": "video_understanding",
+        "confidence": "normal"
+      }
     },
     {
       "ad_id": "1428434266040011",
