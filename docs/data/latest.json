@@ -2,7 +2,7 @@
   "scan_date": "2026-12-12",
   "total_ads": 52,
   "total_video_ads": 47,
-  "analyzed_video_ads": 43,
+  "analyzed_video_ads": 44,
   "failed_video_ads": 0,
   "competitors": [
     {
@@ -1090,11 +1090,11 @@
       "image_url": "",
       "analysis_status": "success",
       "video_analysis": {
-        "transcript": "إليك تحليل الفيديو المطلوب:\n\n التفريغ النصي:\n\"لك شو بقدر أقولك إن السيارة صارت جاهزة 100%، ركبنا عليها الشمع باللون الأسود وركبنا عليها السقفية باللون الأسود، وبالإضافة عملنا السبويلر زي ما أنت شايف باللون الأسود، وبالإضافة عملنا المري باللون الأسود. خلت السيارة بليفل تاني. وإذا حابب تعمل سقف سيارتك وشمع سيارتك ومرايا سيارتك نفس الشيء، كل اللي عليك تحكي لي شو نوعها بالتعليقات لأقول لك باقي التفاصيل، واحكي لي شو نوع سيارتك، خليني افرجيك كيف بيطلع شكلها، وأهلاً وسهلاً بالجميع.\"",
-        "summary": "### 2. ملخص استراتيجي:\n* **استراتيجية \"التخصيص والتحويل\":** ركز الفيديو على عرض التعديلات الجمالية (تغليف باللون الأسود) كأداة لتحويل مظهر السيارة إلى \"مستوى آخر\"، مما يخاطب رغبة أصحاب السيارات في التميز.\n* **استراتيجية التفاعل المباشر (Call to Action):** استخدم صانع المحتوى التفاعل بذكاء؛ حيث لم يطلب فقط التعليق، بل جعل من ذكر \"نوع السيارة\" مدخلاً لفتح نقاش بيعي، مما يزيد من معدلات المشاركة (Engagement) ويجذب عملاء محتملين.\n* **أنسنة المحتوى:** الظهور الشخصي لصانع المحتوى والتحدث بلهجة عامية قريبة من المتابع يكسر الجمود، ويضيف طابع الثقة والمصداقية للخدمات المقدمة في الورشة.\n* **الإظهار البصري (Before & After):** يعتمد نجاح هذا النوع من الفيديوهات على المقارنة بين الحالة الأصلية للسيارة والنتيجة النهائية، مما يجعل القيمة المضافة واضحة ومغرية للمشاهد.",
+        "confidence": "normal",
         "processing_method": "gemini_video",
         "result_type": "video_understanding",
-        "confidence": "normal"
+        "summary": "### 2. ملخص استراتيجي:\n* **استراتيجية \"التخصيص والتحويل\":** ركز الفيديو على عرض التعديلات الجمالية (تغليف باللون الأسود) كأداة لتحويل مظهر السيارة إلى \"مستوى آخر\"، مما يخاطب رغبة أصحاب السيارات في التميز.\n* **استراتيجية التفاعل المباشر (Call to Action):** استخدم صانع المحتوى التفاعل بذكاء؛ حيث لم يطلب فقط التعليق، بل جعل من ذكر \"نوع السيارة\" مدخلاً لفتح نقاش بيعي، مما يزيد من معدلات المشاركة (Engagement) ويجذب عملاء محتملين.\n* **أنسنة المحتوى:** الظهور الشخصي لصانع المحتوى والتحدث بلهجة عامية قريبة من المتابع يكسر الجمود، ويضيف طابع الثقة والمصداقية للخدمات المقدمة في الورشة.\n* **الإظهار البصري (Before & After):** يعتمد نجاح هذا النوع من الفيديوهات على المقارنة بين الحالة الأصلية للسيارة والنتيجة النهائية، مما يجعل القيمة المضافة واضحة ومغرية للمشاهد.",
+        "transcript": "إليك تحليل الفيديو المطلوب:\n\n التفريغ النصي:\n\"لك شو بقدر أقولك إن السيارة صارت جاهزة 100%، ركبنا عليها الشمع باللون الأسود وركبنا عليها السقفية باللون الأسود، وبالإضافة عملنا السبويلر زي ما أنت شايف باللون الأسود، وبالإضافة عملنا المري باللون الأسود. خلت السيارة بليفل تاني. وإذا حابب تعمل سقف سيارتك وشمع سيارتك ومرايا سيارتك نفس الشيء، كل اللي عليك تحكي لي شو نوعها بالتعليقات لأقول لك باقي التفاصيل، واحكي لي شو نوع سيارتك، خليني افرجيك كيف بيطلع شكلها، وأهلاً وسهلاً بالجميع.\""
       }
     },
     {
@@ -1111,7 +1111,15 @@
       "cta": "إرسال رسالة",
       "ad_url": "https://www.facebook.com/ads/library/?id=1709262770773983",
       "video_url": "https://scontent.famm9-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQP8OWQkFLR99R-yDycDl7DNpTUMys3M_xxZhQ8b_sgLL3SvGzK7Zz9KDnaUcMOqMFFul8bswCVcatjNA5L8i5vWDl8_46YKVZo-2UVcx-Snqw.mp4?_nc_cat=101&_nc_oc=Adp_Z1iBeiOPN6lLTpib5rEMPK6W8uVJSodg9walSk-kKUP-mi08Jh3T6S_dVrLf6GA&_nc_sid=b66105&_nc_ht=scontent.famm9-1.fna.fbcdn.net&_nc_ohc=2pZihWgXk1sQ7kNvwEYYm1c&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIzMzIyMjE4ODc2Mjc3NDQsImFzc2V0X2FnZV9kYXlzIjozLCJ2aV91c2VjYXNlX2lkIjoxMjM3MywiZHVyYXRpb25fcyI6MjYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=7ed18154eddb2ec6&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CRjE4RjEyNjc2Q0U0RDNCODQ0MjA3OTlDQjJERTE2MV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50Lzk1RjY2QzkxQjBEMjQ3RTM5RjMwNzgyNkM2QzZFQTc3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbAh7KSl8mkCBUCKAJDMywXQDoQ5WBBiTcYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=x_safY2JFkOCQElDis43sw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeGF8xEVuOU2N1imSLpJqY9EFYg7yV-jcpoViDvJX6Nymt7K98FHkwjplHFWP4Z-gl5XbSeTgpdbP3nETSMOZFxm&_nc_enc=U_ojmEP0XiRAmTcPAvMR1VodjtY2uBczrVnmqMEfHgNjjwU2GWSQjMF_fU8-wfsPAIfhterrGgNtOAM7TX_DLVUVxDn47WySdQZzfke7L5rMZg14vjn8gsZH_c0&oh=00_AQXuWyoKQlGTWkYE96KiGW4OaE0YDZQuKKka1vgDbjwAyA&oe=6B230BE3",
-      "image_url": ""
+      "image_url": "",
+      "analysis_status": "success",
+      "video_analysis": {
+        "transcript": "إليك تحليل محتوى الفيديو بناءً على طلبك:\n\n التفريغ النصي الكامل:\n\"لازم كل فترة تشيك على مية الأنتيفريز (مانع التجمد) بسيارتك، ممكن إنها تنقص زي ما أنت شايف بالفيديو. حتى لو كانت السيارة جديدة وما فيها تهريب، هاد إشي طبيعي بالإنفيرتر لأنه بيحمى ومية التبريد هي اللي بتبرده. وحتى لو كانت عندك ممتازة وفول وصارلها خمس سنوات، لازم تغيرها لأنها بتفقد خصائصها. متوفر عندي من شركة موتول (Motul) وعليهم سعر كتير مميز، سواء بدك اللون الزهري أو اللون الأزرق، وفي عندي جميع الألوان، ومتوفر عندي خدمة توصيل لجميع أنحاء المملكة. بنستناكم بالفروع، وأهلًا وسهلًا بالجميع.\"\n\n---",
+        "summary": "### 2. الملخص الاستراتيجي:\n*   **الهدف التسويقي:** الترويج لمبردات المحرك (Antifreeze) من علامة \"موتول\" التجارية عبر التوعية بضرورة الصيانة الدورية.\n*   **خطة المحتوى:**\n    *   **تحديد المشكلة:** استغلال \"تخوف\" العميل من نقص مياه التبريد كحافز لاتخاذ إجراء.\n    *   **تفنيد الشبهات:** توضيح أن نقص المياه ظاهرة طبيعية في محركات \"الإنفيرتر\" (Inverter) لتثقيف العميل وزيادة المصداقية.\n    *   **بناء الحاجة:** الربط بين \"العمر الافتراضي للسائل\" (5 سنوات) وضرورة الاستبدال الوقائي، حتى لو لم يوجد تسريب.\n    *   **الحل والقيمة المضافة:** تقديم المنتج كحل فعال مع توفير ميزة \"الأسعار المميزة\"، \"تنوع الخيارات (ألوان)\"، و\"خدمة التوصيل الشاملة\".\n*   **أسلوب الطرح:** أسلوب مباشر وعملي يعتمد على \"المشاهدة الميدانية\" (تصوير المحرك مباشرة) لتعزيز الثقة.",
+        "processing_method": "gemini_video",
+        "result_type": "video_understanding",
+        "confidence": "normal"
+      }
     },
     {
       "ad_id": "1030724982752531",
