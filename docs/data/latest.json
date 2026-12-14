@@ -2,7 +2,7 @@
   "scan_date": "2026-12-14",
   "total_ads": 15,
   "total_video_ads": 12,
-  "analyzed_video_ads": 8,
+  "analyzed_video_ads": 9,
   "failed_video_ads": 2,
   "competitors": [
     {
@@ -219,7 +219,15 @@
       "cta": "إرسال رسالة",
       "ad_url": "https://www.facebook.com/ads/library/?id=2425906921502957",
       "video_url": "https://scontent.famm2-3.fna.fbcdn.net/o1/v/t2/f2/m366/AQNYZ4CKSa6MPh7DEL4c8D3ZankWHA8otu9EDqeYDsQTwMfLUCV_tU2WbMNCNQ87vJL0140TnjYPSllZOORUFhlrTsaXfFgfnTYE8Mcn1y2uHg.mp4?_nc_cat=109&_nc_oc=AdrZniYTrcTT5i28yJLpHL3bquAY-VO4OV08EPZyxqmFUycrEVYqSVWiXL2VDF_FQuc&_nc_sid=b66105&_nc_ht=scontent.famm2-3.fna.fbcdn.net&_nc_ohc=hM9kZc_fIEMQ7kNvwFAk3nI&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjk5ODcyNTE5NjMzNjYwMywiYXNzZXRfYWdlX2RheXMiOjIsInZpX3VzZWNhc2VfaWQiOjEyMzczLCJkdXJhdGlvbl9zIjo0NCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=b942f61b3f2adb8c&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wNUM4RDkwQTFERkE0NDk3QUQwMEVEMTI2MThEREUwNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0RBMDYyODVBNTYwNTQ1NjFBQkJBRDk2QzFCNzZCNTI0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa2t_LIupXGAxUCKAJDMywXQEZiDEm6XjUYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=riZv5dh1kB5KogC-acbO3A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeFMVFN1aYbBIdMM2KDEvxe9KKszh1a_5BsoqzOHVr_kG-JuqhzElyFhjyyLaXmIa-6o1MEq543GURZR3GwaAjXt&_nc_enc=U1LfK5iW0wemElvDUqFp8-XskmVfMR3OTVCUQJFUswGaaQLH6ehALEYhB8m31gGVJs5UhDf30e-OYCVMVBZXbQqU4VeDdJTn1abKK2CFVxUcIK8nBO9y7v474Y4&oh=00_AQWMR0l6URSHy-Y8Apo81QPvOMucIjTzomXWhEmc4kAX2w&oe=6B2566D3",
-      "image_url": ""
+      "image_url": "",
+      "analysis_status": "success",
+      "video_analysis": {
+        "transcript": "أقسم بالله مش ملاحقين تركيب شاشة الـ T100، شاشة \"القصة\" اللي بتيجي معك دبل مراوح تبريد فعلية، وتعال شوف السلاسة تبعتها، بسم الله ما شاء الله، ما راح تعلق معك نهائياً. وهي مراوح التبريد، شوف بعينك يا مشاهد راح تكون شغالة، بتعطيك أفضل أداء للـ CPU، لأنه الـ CPU تبعها كتير جبار، وعلى فريم مخصص كالعادة وفيش بفيش، وإشي مرتب ومواصفات كتير عالمية، اسألني عنها في التعليقات. وما نسيتك من خاصية الأندرويد أوتو والكار بلاي والكاميرا الخلفية لـ \"بيرس\" بدقة 1080 ميجابيكسل، راح تعطيك وضوح كتير مرتب. كل هاد وأكثر داخل فرعنا فرع مدارس \"إكسفورد\"، وهذا الحكي كله متوفر بجميع فروعنا، موقعنا بعبدون المشاغل، 500 متر إيدك اليمين، مبنى مدارس إكسفورد، وما ننسى باقي فروعنا، مدينة، محطة، إربد، حرية، سلام.",
+        "summary": "### 2.\n**ملخص استراتيجي لمحتوى الفيديو:**\n\n* **استغلال \"الطلب المرتفع\" (Social Proof):** افتتح الفيديو بعبارة \"مش ملاحقين تركيب\"، مما يعزز من قيمة المنتج كخيار شائع وموثوق لدى الزبائن.\n* **التركيز على الميزة التنافسية (USP):** سلط الضوء بوضوح على \"مراوح التبريد الفعلية\"، وهو حل تقني يمس مشكلة حقيقية (سخونة الأجهزة اللوحية وبطئها)، مما يرفع من جودة القيمة المقترحة.\n* **عرض الأداء العملي (Demo):** الانتقال السريع من عرض الجهاز كقطعة إلى استعراض واجهته وسلاسته داخل السيارة، ثم استعراض ميزات الربط (أندرويد أوتو/كار بلاي) والكاميرا الخلفية، مما يبني ثقة لدى المشاهد.\n* **وضوح \"دعوة للعمل\" (Call to Action):** لم يكتفِ بالتسويق، بل قدم توجيهاً جغرافياً دقيقاً للفروع، مما يسهل على العميل اتخاذ قرار الزيارة والشراء فوراً.\n* **نبرة البيع:** استخدام أسلوب \"الحماس الصادق\" (Casual/Enthusiastic) الذي يكسر الحاجز بين المعلن والمشاهد، مما يساعد في تحويل المشاهدة إلى مبيعات.",
+        "processing_method": "gemini_video",
+        "result_type": "video_understanding",
+        "confidence": "normal"
+      }
     },
     {
       "ad_id": "1890509321946035",
