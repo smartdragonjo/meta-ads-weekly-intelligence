@@ -1,15 +1,22 @@
 {
-  "scan_date": "2026-12-14",
-  "total_ads": 15,
-  "total_video_ads": 12,
-  "analyzed_video_ads": 10,
-  "failed_video_ads": 2,
+  "scan_date": "2026-12-15",
+  "total_ads": 28,
+  "total_video_ads": 23,
+  "analyzed_video_ads": 16,
+  "failed_video_ads": 1,
   "competitors": [
     {
       "name": "2x for car accessories",
       "total_ads": 7,
       "video_count": 7,
       "image_count": 0,
+      "carousel_count": 0
+    },
+    {
+      "name": "الدلال لزينه واكسسوارات السيارات",
+      "total_ads": 6,
+      "video_count": 5,
+      "image_count": 1,
       "carousel_count": 0
     },
     {
@@ -21,16 +28,16 @@
     },
     {
       "name": "الربيع لكهرباء وزينة السيارات",
-      "total_ads": 2,
-      "video_count": 1,
+      "total_ads": 5,
+      "video_count": 4,
       "image_count": 1,
       "carousel_count": 0
     },
     {
       "name": "غازي الزعبي لزينة و كهرباء السيارات",
-      "total_ads": 3,
-      "video_count": 1,
-      "image_count": 1,
+      "total_ads": 7,
+      "video_count": 4,
+      "image_count": 2,
       "carousel_count": 1
     }
   ],
@@ -48,7 +55,7 @@
       "platforms": "FACEBOOK | INSTAGRAM",
       "cta": "إرسال رسالة",
       "ad_url": "https://www.facebook.com/ads/library/?id=2322688011906492",
-      "video_url": "https://scontent.famm2-3.fna.fbcdn.net/o1/v/t2/f2/m367/AQNBQA4xxkgZjWA87CgMAxIEUaYcaIsgsvttB8wHN5HS4YL0dwhS5aXiUq1G4Kz2-tT60X6RrdrURGfyak55TUu6O0-wfOC7URJpBIhVVg.mp4?_nc_cat=100&_nc_oc=AdplIogPD1gN_ZC4pC2HTWa4i42r3vQVhIMMP_-AEiSSFj_PaXRlbN_bCQM_GcnGAXo&_nc_sid=ef5aa3&_nc_ht=scontent.famm2-3.fna.fbcdn.net&_nc_ohc=MC1b-X3ETiUQ7kNvwEBJgLY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoyNTk2MjY3Nzg3NTE3NTc2LCJhc3NldF9hZ2VfZGF5cyI6MjQsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjo5MSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=KvR5QZbZcjKormZUjDdGjg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeESeOTinXUDRd-zWG60lh77A4OMmwdJAzwDg4ybB0kDPDd96ToejEWApcHTccka1UjVylSWxSInXdos9KSSYZRm&_nc_enc=U1TMlTSRqAOX7wxSOKsJoeD2utQDq-8SDV7KGBkauINp3twamoYKAQ61nw2Zsqfw56vMX_ZPA3CRt2KJSYpc6a-T1rcSlIlEkEWUEhjUVgvbG7MM67Qqxrq7WNY&oh=00_AQULkwkAcbOcJweXhLgielcOeDKXFwvZy0Nj_FEH-C5wag&oe=6B258072",
+      "video_url": "https://scontent.famm2-3.fna.fbcdn.net/o1/v/t2/f2/m367/AQNBQA4xxkgZjWA87CgMAxIEUaYcaIsgsvttB8wHN5HS4YL0dwhS5aXiUq1G4Kz2-tT60X6RrdrURGfyak55TUu6O0-wfOC7URJpBIhVVg.mp4?_nc_cat=100&_nc_oc=AdplIogPD1gN_ZC4pC2HTWa4i42r3vQVhIMMP_-AEiSSFj_PaXRlbN_bCQM_GcnGAXo&_nc_sid=ef5aa3&_nc_ht=scontent.famm2-3.fna.fbcdn.net&_nc_ohc=MC1b-X3ETiUQ7kNvwEBJgLY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoyNTk2MjY3Nzg3NTE3NTc2LCJhc3NldF9hZ2VfZGF5cyI6MjUsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjo5MSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=xQSKxgK9VjUzG-l80SgqCA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeESeOTinXUDRd-zWG60lh77A4OMmwdJAzwDg4ybB0kDPDd96ToejEWApcHTccka1UjVylSWxSInXdos9KSSYZRm&_nc_enc=U5tdFmtkU99qiAtvWhLzN1iPvPMcwm06q_0J_ggd-i7EjBsMT1_4j1-prXMKL_fqyzysjQqc2BN70k0gcK3p_MGA1rwKUrGgrX5Nbv0pJYyW1feHKQSFEgXuYbI&oh=00_AQUbMuEijGQ64PUZq4IgIVVqz97zAB6nP2m3J9jkQ9U5sA&oe=6B270A32",
       "image_url": "",
       "analysis_status": "success",
       "video_analysis": {
@@ -72,7 +79,7 @@
       "platforms": "FACEBOOK | INSTAGRAM",
       "cta": "إرسال رسالة",
       "ad_url": "https://www.facebook.com/ads/library/?id=1500641415505619",
-      "video_url": "https://scontent.fadj1-1.fna.fbcdn.net/o1/v/t2/f2/m367/AQPkpCIAbexAxHrLjMcCkuFfd3jWytJEzQXegm9s_2xsaBybN4FtwZzWQS8tmwCzIsve2e6A7WWNN3-6RfpdXzbfT9NAMXMMmomEVEoEow.mp4?_nc_cat=110&_nc_oc=AdqXCzkL_dsOwQD1KtGLtU0y-AKcYr1d75k9SlviIPflT9xyKep_6_0lk-6vPB8qxJ4&_nc_sid=ef5aa3&_nc_ht=scontent.fadj1-1.fna.fbcdn.net&_nc_ohc=rtYY6K_L7gEQ7kNvwGtXF6Z&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoyOTg5MjY2NTgwMzcwMzQ2OCwiYXNzZXRfYWdlX2RheXMiOjksInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjo0OSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=KvR5QZbZcjKormZUjDdGjg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeEK137tH5xev8TPnDzQxwS6MRUPZ5j5mkIxFQ9nmPmaQp9h3KY5CecPzxslnPJMNWTPH14d8yGnUDjpMazPGj8W&_nc_enc=U2cfOaxdGjNfNcJrT6xY11IuG5WCpIKSvlMiX7Z65uos11IQOZ-v6EWJJtLrAfYxw-IXyKRvFZa2OCHvOFeuj-EfCqR7ovMgd_XJSI91j_cbbyqbF2Y8e2V2IxM&oh=00_AQWw1BNYK9hIP98ZgAMb93_iNZXHWhxEUvTx8W_R85Z6iA&oe=6B2562A4",
+      "video_url": "https://scontent.fadj1-1.fna.fbcdn.net/o1/v/t2/f2/m367/AQPkpCIAbexAxHrLjMcCkuFfd3jWytJEzQXegm9s_2xsaBybN4FtwZzWQS8tmwCzIsve2e6A7WWNN3-6RfpdXzbfT9NAMXMMmomEVEoEow.mp4?_nc_cat=110&_nc_oc=AdqXCzkL_dsOwQD1KtGLtU0y-AKcYr1d75k9SlviIPflT9xyKep_6_0lk-6vPB8qxJ4&_nc_sid=ef5aa3&_nc_ht=scontent.fadj1-1.fna.fbcdn.net&_nc_ohc=rtYY6K_L7gEQ7kNvwGtXF6Z&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoyOTg5MjY2NTgwMzcwMzQ2OCwiYXNzZXRfYWdlX2RheXMiOjExLCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6NDksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=xQSKxgK9VjUzG-l80SgqCA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeEK137tH5xev8TPnDzQxwS6MRUPZ5j5mkIxFQ9nmPmaQp9h3KY5CecPzxslnPJMNWTPH14d8yGnUDjpMazPGj8W&_nc_enc=UzyFkzeiYwGqBaUOiMTPYGTKFf02ymjwEhxcb2kSmjN0nDakCuli2JFsXl_ESigvGy9hJRmuZE1tq7pitSv-5fZ5X5LOJJUy58dy0fdDuhLqhAk35q_X80_Y9Ws&oh=00_AQVsZe4pVj7EZlVlPha7mJMlskGAgMr9GsU7W7HIcN45uA&oe=6B2724A4",
       "image_url": "",
       "analysis_status": "success",
       "video_analysis": {
@@ -96,7 +103,7 @@
       "platforms": "FACEBOOK | INSTAGRAM",
       "cta": "إرسال رسالة",
       "ad_url": "https://www.facebook.com/ads/library/?id=2572045609952342",
-      "video_url": "https://scontent.famm12-1.fna.fbcdn.net/o1/v/t2/f2/m367/AQPddhCLAhGtcuzBWkh4Ko7H-zEPXzD1epbecIs7UaYdD0kQT_zkswgfuwGfuxxEuip_MPWXmSNVCfFw8vnhhG8-D6dHeTY4k0k3ARlOIg.mp4?_nc_cat=104&_nc_oc=Adrsmqe0MAkBFYS6aSd4HS0_2xVmRL-Vv6dJwjGT34jKsQk1oTIkVaDIdFmYN3f_St0&_nc_sid=ef5aa3&_nc_ht=scontent.famm12-1.fna.fbcdn.net&_nc_ohc=pGfpskqRLBIQ7kNvwFh015p&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxMTM5MTMzNjM1NjM1NzE1LCJhc3NldF9hZ2VfZGF5cyI6MjgsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjo0MiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=KvR5QZbZcjKormZUjDdGjg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeFAB315CqWCHiOvwhD81kR3HDBK5YBPU3gcMErlgE9TeDSJqMqcv9RTWyGtQRHp6EiPpexXrX8Uh1n8IxSajIBx&_nc_enc=U5P1J9OQrMYuZcF-aEy-E4G4_UlixK9uxKWS2QGv1LO0BwfcgqN4XtvS0XTVg1es9yeuOdLrvRJiyhLRXEqqB7xDNU87uP7-6o2sZig9znrhMQjBgOT3BM8sEKQ&oh=00_AQVh4yb1zv9gG9vwUADoh_7eBTXE-icamrH2JPSGRk79kw&oe=6B255CA2",
+      "video_url": "https://scontent.famm12-1.fna.fbcdn.net/o1/v/t2/f2/m367/AQPddhCLAhGtcuzBWkh4Ko7H-zEPXzD1epbecIs7UaYdD0kQT_zkswgfuwGfuxxEuip_MPWXmSNVCfFw8vnhhG8-D6dHeTY4k0k3ARlOIg.mp4?_nc_cat=104&_nc_oc=Adrsmqe0MAkBFYS6aSd4HS0_2xVmRL-Vv6dJwjGT34jKsQk1oTIkVaDIdFmYN3f_St0&_nc_sid=ef5aa3&_nc_ht=scontent.famm12-1.fna.fbcdn.net&_nc_ohc=pGfpskqRLBIQ7kNvwFh015p&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxMTM5MTMzNjM1NjM1NzE1LCJhc3NldF9hZ2VfZGF5cyI6MjksInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjo0MiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=xQSKxgK9VjUzG-l80SgqCA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeFAB315CqWCHiOvwhD81kR3HDBK5YBPU3gcMErlgE9TeDSJqMqcv9RTWyGtQRHp6EiPpexXrX8Uh1n8IxSajIBx&_nc_enc=UxpejzU33dyaIf7PWiFl6WKd4t6gvG4tjg5t9cl-eP_b2iA7MakBZCpKPHGZ-UwqaMBxDFcXLeHVZf-qqCxwpjm-8a74deji4xIrO2bKNt7gfU0fNL1vZEJ2tx8&oh=00_AQUh_mvPFsr8NnqK9kZx64BifupZmqXkrfm0FrXxTSxeEA&oe=6B271EA2",
       "image_url": "",
       "analysis_status": "success",
       "video_analysis": {
@@ -120,7 +127,7 @@
       "platforms": "FACEBOOK | INSTAGRAM",
       "cta": "إرسال رسالة",
       "ad_url": "https://www.facebook.com/ads/library/?id=1206475701735401",
-      "video_url": "https://scontent.fadj1-1.fna.fbcdn.net/o1/v/t2/f2/m367/AQP8X2EFc_TKAAQhUqd4j6rFEm745EbOXQ4S1F0-ext7EhRiNS8DJQUzbyCj41i0kZojju_rQ0RiiVFFinCm-suurMHJ8Cs6Wj2vu1A8ZA.mp4?_nc_cat=105&_nc_oc=AdpVQM9y9Pa43t_uJ121NaQ0l2FFJxWa9Oma9InTiQfzv22dF_MxIlfaBDV8DYS08x4&_nc_sid=ef5aa3&_nc_ht=scontent.fadj1-1.fna.fbcdn.net&_nc_ohc=kid0HDt-s_4Q7kNvwHMCPuN&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxMTIzMTY2ODQzNjYyNzcwLCJhc3NldF9hZ2VfZGF5cyI6MTYsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjo2NywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=KvR5QZbZcjKormZUjDdGjg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeHfOIqJdlnyFKajIx4u-wEzEQKRQZhGqj0RApFBmEaqPfsTUfhRdvv7-te-ROu7MiO_-70FUcmC94wbY6z_K-7Z&_nc_enc=UwBo2mzQYBoJ4tEVEoJTnqjzinF4iz-PJFwtpu6XsQin_z0B5rJUfAiirwZ4NUHHujgGCYVvvjz4VSpp-RU5Jf7kyVRaPvZd6SQqaVu3_tvIUe0xX3fVFNrWJjY&oh=00_AQVLP1t0KAy-4HPQ250kc7Kgh6Ql070BEW6VZRwwCWCFIQ&oe=6B25604D",
+      "video_url": "https://scontent.fadj1-1.fna.fbcdn.net/o1/v/t2/f2/m367/AQP8X2EFc_TKAAQhUqd4j6rFEm745EbOXQ4S1F0-ext7EhRiNS8DJQUzbyCj41i0kZojju_rQ0RiiVFFinCm-suurMHJ8Cs6Wj2vu1A8ZA.mp4?_nc_cat=105&_nc_oc=AdpVQM9y9Pa43t_uJ121NaQ0l2FFJxWa9Oma9InTiQfzv22dF_MxIlfaBDV8DYS08x4&_nc_sid=ef5aa3&_nc_ht=scontent.fadj1-1.fna.fbcdn.net&_nc_ohc=kid0HDt-s_4Q7kNvwHMCPuN&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxMTIzMTY2ODQzNjYyNzcwLCJhc3NldF9hZ2VfZGF5cyI6MTcsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjo2NywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=xQSKxgK9VjUzG-l80SgqCA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeHfOIqJdlnyFKajIx4u-wEzEQKRQZhGqj0RApFBmEaqPfsTUfhRdvv7-te-ROu7MiO_-70FUcmC94wbY6z_K-7Z&_nc_enc=U3C-VzWyVG-Dc0vruEMqBxJVi5aACFLtCbBaIZoqzdkvdT-Jn2_lAQXQo_VZmYqTTARyiLkNZlmdhWIOhnpdaKv1b_atdQHT3gUMyjuIFngG3ZOYMBRI4l6Z1RE&oh=00_AQV-fznbuUCHSNYs94AXJiv2iv8TYp6osZJVU-lGFCef-w&oe=6B27224D",
       "image_url": "",
       "analysis_status": "success",
       "video_analysis": {
@@ -144,7 +151,7 @@
       "platforms": "INSTAGRAM",
       "cta": "أرسِل رسالة",
       "ad_url": "https://www.facebook.com/ads/library/?id=1677799534364133",
-      "video_url": "https://scontent.fadj1-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQN-oZxBrce5llzrCZKBBL8cBZ_GrnPkxh3v3FmwUgX97YG2c85JMufVmlv3VHLc95fiUyLT1uxutrkA1LJ2-q9uFW_Vlmu32EVzx5UXpM1Vsg.mp4?_nc_cat=111&_nc_oc=AdrdFUGzmExyDWEjrZjiEjHi7wTOaEtRhu_DgwCGsOsaZwoiC-tj8ViEs1hyJ_tGz94&_nc_sid=b66105&_nc_ht=scontent.fadj1-1.fna.fbcdn.net&_nc_ohc=66kEqNjALAwQ7kNvwHLUzAl&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI2MjYzNzMwNzQ1NTA4NDksImFzc2V0X2FnZV9kYXlzIjozLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NzQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=7f430aeb4867031a&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9GNUNCNkYyMkVBMDU0OUIyOTQ3QzkwOUE2MDdDNDgwMV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzI1QjlDODIyNTcyMTRCQjRCQjdDOUU1QTJDQUI3OTI1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaCgcCihKuqCRUCKAJDMywXQFKAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=KvR5QZbZcjKormZUjDdGjg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeHEuwswde3fEHFj9Xp-PaiLUtAMRl0b1uVS0AxGXRvW5Y2Zbn6M3dzYMoqRLshUdm0k0HraY6MLh41KgDNMkId4&_nc_enc=U-jnC3jrqietKDkcOLO5zN1tS1mVr-fkQYT9yQXXD1HhsTE08Twx2wv6-5e0nNyqmh8XtwmFThI8bgrmrBcZaq4kV_vEztknjai02zPYkcFs9jloEuQa6QiYujA&oh=00_AQXYYX2LjjYH87nBuJAq5oUMod70l5PH06NdQuTrUtRfqA&oe=6B255D09",
+      "video_url": "https://scontent.fadj1-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQN-oZxBrce5llzrCZKBBL8cBZ_GrnPkxh3v3FmwUgX97YG2c85JMufVmlv3VHLc95fiUyLT1uxutrkA1LJ2-q9uFW_Vlmu32EVzx5UXpM1Vsg.mp4?_nc_cat=111&_nc_oc=AdrgWjP_JLJnLyog1f_dVw-TNSTEYTk6G5Me-kBLlpNcEvgGzSuzicafYH0xBpmZioQ&_nc_sid=b66105&_nc_ht=scontent.fadj1-1.fna.fbcdn.net&_nc_ohc=hT1RnsfgCjsQ7kNvwFgl_Eo&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI2MjYzNzMwNzQ1NTA4NDksImFzc2V0X2FnZV9kYXlzIjo1LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NzQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=7f430aeb4867031a&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9GNUNCNkYyMkVBMDU0OUIyOTQ3QzkwOUE2MDdDNDgwMV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzI1QjlDODIyNTcyMTRCQjRCQjdDOUU1QTJDQUI3OTI1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaCgcCihKuqCRUCKAJDMywXQFKAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=xQSKxgK9VjUzG-l80SgqCA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeHEuwswde3fEHFj9Xp-PaiLUtAMRl0b1uVS0AxGXRvW5Y2Zbn6M3dzYMoqRLshUdm0k0HraY6MLh41KgDNMkId4&_nc_enc=U90daYmivptNmikKLRvkb1wvyiflpfZUM257JBaFEyNUOL2bXRLGKvqjIe2i2hiv_iB7_EDdx4mmA2JggM1I776C5GpfC9zKJAhW3OaX-ulaAMidGXINQQH9aD0&oh=00_AQXf9kKQ5zaWu5EWHIXIzVPjYT0nOVWRzuyMyF0ITCfLNg&oe=6B271F09",
       "image_url": "",
       "analysis_status": "success",
       "video_analysis": {
@@ -168,9 +175,16 @@
       "platforms": "FACEBOOK | INSTAGRAM",
       "cta": "إرسال رسالة",
       "ad_url": "https://www.facebook.com/ads/library/?id=1198914522651895",
-      "video_url": "https://scontent.famm12-1.fna.fbcdn.net/o1/v/t2/f2/m367/AQMuqs1-kg3pAQFLfS_zb1x0LVSM5L42Z8nkHquU3JGr490qR4zwb4yXUkeefDEHs2rxnU5EjVZb0uGSfmZY33MarfAMLv_UkdVqaGKqPg.mp4?_nc_cat=111&_nc_oc=AdqfZYz5_dt_RlOOqQF-NQ9rAVJPu4MxN05Tjlpq3V3MxhTac2Y2PhSxKPEKH8getj8&_nc_sid=ef5aa3&_nc_ht=scontent.famm12-1.fna.fbcdn.net&_nc_ohc=Dua_2FgoyAUQ7kNvwE2k2VQ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoyMDI1NDcwMjk0ODA5NTAxLCJhc3NldF9hZ2VfZGF5cyI6MzQsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjo1MCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=KvR5QZbZcjKormZUjDdGjg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeHbJOCmiWdom08auAWy-IBRe8RxyVxx58d7xHHJXHHnxyhBWhM4DFhF1HAWV82iGxt6O0sIF7FbhBx19LHl3dQa&_nc_enc=U24ZT2oOM5TQWd2RaIYYg2OTf4S-u_ao3Y2v-OZ6XVFi8RDmc7Gd-G2ZX_5x_kOEcrxmCrsvHGxWWp-ngf7p6Otay_cLh3AO4-sbLhyL0azSu6uFcSNDB6Ymzho&oh=00_AQXdGRecvZsd-pbUYCJkUj2WiLs2IqSlBN-Kh04QdRLl1w&oe=6B2571FB",
+      "video_url": "https://scontent.famm12-1.fna.fbcdn.net/o1/v/t2/f2/m367/AQMuqs1-kg3pAQFLfS_zb1x0LVSM5L42Z8nkHquU3JGr490qR4zwb4yXUkeefDEHs2rxnU5EjVZb0uGSfmZY33MarfAMLv_UkdVqaGKqPg.mp4?_nc_cat=111&_nc_oc=AdrvX2Btwl5nerQTAUaVTRxj0w-QTsTuyFpQm23_EzaU-NicCFsM2xNx0Gj_Y75G-Ys&_nc_sid=ef5aa3&_nc_ht=scontent.famm12-1.fna.fbcdn.net&_nc_ohc=3JmuNZuYxgwQ7kNvwED3EAT&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoyMDI1NDcwMjk0ODA5NTAxLCJhc3NldF9hZ2VfZGF5cyI6MzUsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjo1MCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=xQSKxgK9VjUzG-l80SgqCA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeHbJOCmiWdom08auAWy-IBRe8RxyVxx58d7xHHJXHHnxyhBWhM4DFhF1HAWV82iGxt6O0sIF7FbhBx19LHl3dQa&_nc_enc=U42bD4guuOqNIjpIBmm6jOr9SthrKudH9mod0ufGD2OFovqaw_lWM0QgoGSFeTMBj5GjOaHnJv8ICzP0oXGmP5NLbreUroIPyUQ0S9rSDLnZdRbC5Z1RGKo40NU&oh=00_AQWprqY5NFe_7tPqXs4FCQb0grYetNwhJlZgpOmySmEUkA&oe=6B2733FB",
       "image_url": "",
-      "analysis_status": "failed"
+      "analysis_status": "success",
+      "video_analysis": {
+        "transcript": "التفريغ النصي\n\"تعال شوف هاي السيارة، بدك تشوف شو فيها وسخ، قرب قرب، فرجيهم الوسخ، طلع طلع الوسخ اللي عم ينزل منها، طلع. طبعاً هاي دفاية السيارة مسكرة على الآخر، مسكرة. أنا عامل لك عرض، نظف دفاية سيارتك وبغير لك مي سيارتك كاملة بس بـ 10 دنانير بدل 25 دينار، من داخل معرض تو اكس (2X)، بالمقابلين شارع القدس مقابل قاعة شذى، وشارع الحرية مقابل ماكدونالدز عند شارع الحفار، يعني الدفاية عندك مش شغالة 100%، الهواء مش جوا مش زي النار، أنا قرب علي، أنا برجعلك اياها بالكراتين يا معلم. شوف هيك، شوف الوسخ اللي بيطلع منها يا معلم، هاي الدفاية بترجع مليون بالمية شركة، يعني بتصير عندك جوا زي النار. نظف دفاية سيارتك العرض من هان لأسبوعين كاملين من داخل معرض تو اكس، بـ 10 دنانير بس وبنتشرف فينا، وأهلاً وسهلاً بالجميع.\"",
+        "summary": "### 2. الملخص الاستراتيجي\n* **العرض الترويجي:** يقدم المحل خصمًا كبيرًا على خدمة تنظيف دفاية السيارة وتغيير مياه التبريد (10 دنانير بدلاً من 25 دينار).\n* **إثبات الفاعلية (Social Proof):** استخدام التصوير المباشر لخروج الأوساخ من الدفاية لإقناع العميل بضرورة الخدمة.\n* **استهداف نقاط الألم (Pain Points):** التركيز على مشكلة \"ضعف التدفئة\" في الشتاء، وهي مشكلة تؤرق قائدي السيارات، وتقديم حل سريع وفعال.\n* **الحث على اتخاذ إجراء (CTA):** تحديد مدة زمنية للعرض (أسبوعين) لخلق حالة من الاستعجال، مع توضيح مواقع الفروع بدقة.",
+        "processing_method": "gemini_video",
+        "result_type": "video_understanding",
+        "confidence": "normal"
+      }
     },
     {
       "ad_id": "1194327536891036",
@@ -185,9 +199,145 @@
       "platforms": "FACEBOOK | INSTAGRAM",
       "cta": "إرسال رسالة",
       "ad_url": "https://www.facebook.com/ads/library/?id=1194327536891036",
-      "video_url": "https://scontent.famm9-1.fna.fbcdn.net/o1/v/t2/f2/m367/AQOKWjqQ5h4BfN74DIpB_aWt9IeClCrkGKMzQQSlk3_CK8UXoXHZ2_MLyswxDK5NeRZbQr03ZNUwacx9PYVcC9DYcL6HtaTos_5BBKniLw.mp4?_nc_cat=107&_nc_oc=Adr1lHWivBH7oNnFGDz0gPvtl1QCRah4OKJC2tUg-yUkpefY3dVa7nC7SSBg8l-BU1E&_nc_sid=ef5aa3&_nc_ht=scontent.famm9-1.fna.fbcdn.net&_nc_ohc=-qMlt2mx1sUQ7kNvwFRKgq_&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxNDkwNTI0OTMzMDgxMjQwLCJhc3NldF9hZ2VfZGF5cyI6NDYsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjo2OCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=KvR5QZbZcjKormZUjDdGjg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeGrbE4upRHweq5k67stBL5CIDg6heEt0xggODqF4S3TGHcotP57XXZTfGVUp0jQCH9-AO1eXdBliT3yuxN-nMBj&_nc_enc=Uyb24_wbgfS0N6k_XzWSyxBNPc4c0WLG3bFjhIG77Zg2FYvfpgJaFSBo2KduhCHgSj397NJ7A1XHwr7RSFfR9fRsy1Z3Gfn-V3_-UPKR8cy8F64xW9VFcJ6uT1w&oh=00_AQVpJ4z8qzbgPMr2RExpr2ASsQLGE2TE_T6Ug935_AdoqA&oe=6B256623",
+      "video_url": "https://scontent.famm9-1.fna.fbcdn.net/o1/v/t2/f2/m367/AQOKWjqQ5h4BfN74DIpB_aWt9IeClCrkGKMzQQSlk3_CK8UXoXHZ2_MLyswxDK5NeRZbQr03ZNUwacx9PYVcC9DYcL6HtaTos_5BBKniLw.mp4?_nc_cat=107&_nc_oc=Adr1lHWivBH7oNnFGDz0gPvtl1QCRah4OKJC2tUg-yUkpefY3dVa7nC7SSBg8l-BU1E&_nc_sid=ef5aa3&_nc_ht=scontent.famm9-1.fna.fbcdn.net&_nc_ohc=-qMlt2mx1sUQ7kNvwFRKgq_&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxNDkwNTI0OTMzMDgxMjQwLCJhc3NldF9hZ2VfZGF5cyI6NDgsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjo2OCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=xQSKxgK9VjUzG-l80SgqCA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeGrbE4upRHweq5k67stBL5CIDg6heEt0xggODqF4S3TGHcotP57XXZTfGVUp0jQCH9-AO1eXdBliT3yuxN-nMBj&_nc_enc=U7j9K1Bysx4YNkX1cK-Qa6b-8apjaitkocM2dmr739pYdaxWzyTNnCKAg4b1x6h5XTxOJTQgCcFc0ZupywA7-EJvxVm6T6x8JqNAWRzMi5mKWwOi8fAzKSD5PG8&oh=00_AQVO30J5g6MQyvJbSG_hwT4h6s66bMPJeIe7gt774JAnvg&oe=6B272823",
       "image_url": "",
       "analysis_status": "failed"
+    },
+    {
+      "ad_id": "1865376814471933",
+      "page_id": "100848435916915",
+      "page_name": "الدلال لزينه واكسسوارات السيارات",
+      "ad_body": "#الدلال_لزينه_واكسسوارات_السيارات #الدلال",
+      "ad_title": "",
+      "start_date": "2026-11-22",
+      "is_active": "TRUE",
+      "format": "VIDEO",
+      "media_type": "video",
+      "platforms": "FACEBOOK | INSTAGRAM",
+      "cta": "إرسال رسالة",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1865376814471933",
+      "video_url": "https://scontent.famm2-3.fna.fbcdn.net/o1/v/t2/f2/m366/AQO0Lfu5iEJdeby7kPcnyVEvFc3ldhmoakQinn1NYfHGti2RpGRX3xjzOp7YPQ2RfMc9wUkWRHBb7I8QT_LOqidtytSfQgF2EBJBnQwMbRyStw.mp4?_nc_cat=103&_nc_oc=Ado4Ox2QtK7y28mdEm4pZMEueDMjSw9ZQSVGTS4unR8X-dstrcnlq0lMK9ow0DgUAL4&_nc_sid=b66105&_nc_ht=scontent.famm2-3.fna.fbcdn.net&_nc_ohc=iqj2Rl-zEhUQ7kNvwFeEFZ7&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwNTIyNjQ0Njc0NzY5NTksImFzc2V0X2FnZV9kYXlzIjoyNDgsInZpX3VzZWNhc2VfaWQiOjEyMzczLCJkdXJhdGlvbl9zIjo3NSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=79cb82619b6ed162&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC82MTQ4NTk1MjE4RTk5QkUwMkMzRTQ0RjQ2MzU2NzQ4MV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzYxNDFFQTYyRTk2RDZFODQxRjVGQjUyMTNGMTAzRDkyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa-x9mc7cHeAxUCKAJDMywXQFLxBiTdLxsYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=KRRqw_0R-qSeD_uJhoGXGw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeGwoC_T_imUNZ5IM-l68mqQH9yW6nQzaB4f3JbqdDNoHh-o7-0QJ15ZpyWmGp2vFZa6eaBADVYZSYCai4xkTmg9&_nc_enc=UwlaV9hZXDrgQWJVGMq3Jft7HWg2vKC597air9YRiKQE5dP_hVETGbhogl3wLXYGvmeWRiREig_kiTDNh_3jJXnQHMiVn4ibJscwvSM8xC9ycdsqDuxuyk6j4S0&oh=00_AQXEegwy5pyEFWdL9Pfm9ferxRidcZURaNDVdFRinuN-qw&oe=6B27270D",
+      "image_url": "",
+      "analysis_status": "success",
+      "video_analysis": {
+        "confidence": "normal",
+        "processing_method": "gemini_video",
+        "result_type": "video_understanding",
+        "summary": "### 2.\n- **عرض المنتجات:** تم عرض مجموعة من إكسسوارات السيارات، مثل المثلثات ومشتت الهواء (ديستروير) للشفرات ومرايا السيارات.\n- **ترويج وتفاعل:** ركز المضيف على جودة المنتجات (أصلية 100% ومكفولة) وتوفيرها لجميع أنواع السيارات.\n- **خدمات إضافية:** تم تسليط الضوء على خدمة تظليل السيارات ذات العزل المضمون بنسبة 100%.\n- **دعوة لاتخاذ إجراء:** تحفيز المتابعين على التعليق بنوع السيارة للاستفسار عن الأسعار والعروض المتاحة.",
+        "transcript": "تفضل تفريغ الفيديو مع ملخصه الاستراتيجي:\n\n\n00:00 - 00:01: دول المثلثات.\n00:01 - 00:07: اللي بركبوا إيش؟ لجميع أنواع السيارات موجود.\n00:07 - 00:09: اسألني إيش مكان نوع سيارتك.\n00:09 - 00:14: اقرب علي. عن المثلثات، عن الشفر، عن.\n00:14 - 00:18: طبعا اسمع عشان يكون الكلام عبيّن.\n00:18 - 00:23: الدبل فيس تبعي الـ 3M قرب علي.\n00:23 - 00:27: أصلاً دي أجيمهم بس أنا أفرجيك كل إشي أصلي 100%.\n00:27 - 00:33: حتى الكرت تبع الفتحة ماشي موجود لها وقرب علي يا معلم.\n00:33 - 00:37: هاي الشفر المخصص الثلاث قطع المخصص.\n00:37 - 00:43: قرب علي. يلا تعالى يا سند. امسك معي. طلع علي.\n00:43 - 00:47: هاي الديستروير الأصلية إلها. طبعا عامل عليها عرض سعر.\n00:47 - 00:54: طبعا. ولا تنسى موضوع التظليل. قرب علي. طبعا التظليل عنا.\n00:54 - 01:02: العيادي ما شاء الله شباب محترمين إيديهم بتلف بحرير. تظليل 100% معلم.\n01:02 - 01:15: وأهم إشي العزل 100% ومكفول 100%. ظلّك تابعني بكل إجديد. أهلاً وسهلاً فيكم. واسألني على إيش ما بدك."
+      }
+    },
+    {
+      "ad_id": "1449860780076423",
+      "page_id": "100848435916915",
+      "page_name": "الدلال لزينه واكسسوارات السيارات",
+      "ad_body": "#الدلال_لزينه_واكسسوارات_السيارات #الدلال",
+      "ad_title": "",
+      "start_date": "2026-11-22",
+      "is_active": "TRUE",
+      "format": "VIDEO",
+      "media_type": "video",
+      "platforms": "FACEBOOK | INSTAGRAM",
+      "cta": "إرسال رسالة",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1449860780076423",
+      "video_url": "https://scontent.famm12-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQP62wRCbP59dZ8Fk9nO16MNjBLUECm7oUGMawaz7FPhtkH-BOuZGin8-NyN2C7ksvG3ciXvxDBgOV-3iNmcBrMo6Z7W2Bok111a91daj58QaA.mp4?_nc_cat=105&_nc_oc=AdpqyxnS8OSJB7PiBWSt8BZm_NcahqUnPPjKvLx-5RIaqAzDIVS6eXg1AbkMK7jR82E&_nc_sid=b66105&_nc_ht=scontent.famm12-1.fna.fbcdn.net&_nc_ohc=uRcUW3vUftEQ7kNvwEnaMZF&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEyMDg3MjcxMTQzMTEwNjcsImFzc2V0X2FnZV9kYXlzIjozMDEsInZpX3VzZWNhc2VfaWQiOjEyMzczLCJkdXJhdGlvbl9zIjo0NiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=1e3fb8da72249613&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wMzRGNDUyOUZBMTg3NTk4REQ5RTM3Q0Y0NUZFQkNCM19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzBGNEI1OEVENjMyQjIyNTBCNDc5QTJDRkE0ODVGREI0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa2lrvkltWlBBUCKAJDMywXQEcZmZmZmZoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=KRRqw_0R-qSeD_uJhoGXGw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeH40IM-nG3QEcF5t63uC_bTv5lNeEwmub-_mU14TCa5v1yHwl5MmJeKJVNOycYttklsgDJwX4ioHRm-rAr9qeAh&_nc_enc=UyFwg3PSCBLP_sTOHjc30toE95dqwfXBObH30RqTBs6jWzq7nprxC2gjN6of9L-ZnbAnwxrACRfBK3B_2Pn602e3uqVjgdT2-Z48WGiimBiioWwUEdspye2Gx2k&oh=00_AQWPy-mAleIM6v_K9fOHk5WIZ0NWiKjQ9DCU7uQopbiCNA&oe=6B27171B",
+      "image_url": "",
+      "analysis_status": "success",
+      "video_analysis": {
+        "confidence": "normal",
+        "processing_method": "gemini_video",
+        "result_type": "video_understanding",
+        "summary": "### 2.\n- **عرض تحولي:** استعراض عملية تجديد تابلوه سيارة مرسيدس 123 من الداخل.\n- **تفاعل العملاء:** مشاركة رأي الزبون الإيجابي والمفاجئ بجودة العمل.\n- **رسالة تسويقية:** تقديم خدمات تجديد السيارات التعبة في فروع شارع الجامعة وشارع المدينة بأسعار تنافسية.",
+        "transcript": "00:00 - 00:01 طبعا يا جماعة ركز لي على 123\n00:01 - 00:05 طبعا هاي اللي بيعرفها، هاي بيسموها شو؟ المرسيدس شو يا عماد؟\n00:05 - 00:07 اللفة\n00:07 - 00:09 اللفة\n00:09 - 00:10 نجدد له\n00:10 - 00:15 الإيش؟ التابلو كامل، خلينا نحكي مع الزبون، ونحكي له عن الشغل قبل وبعد\n00:15 - 00:17 وهو بيعطيك النتيجة\n00:19 - 00:20 تعال\n00:20 - 00:22 عظيم، كيف الشغل؟\n00:22 - 00:26 عاشت إيديك، والله شيء حلو، ولا كنت بتوقع\n00:26 - 00:30 إنه أشوفه بهل طريقة هاي، طبعا يا معلم شوفه من هون كمان\n00:30 - 00:32 اقرب علي، اقل سعر في المملكة\n00:32 - 00:36 ايش ما كانت نوع سيارتك من جوة تعبانة، جيب لي اياها\n00:36 - 00:41 على شارع الجامعة او شارع المدينة، وإلى اللي يرضيك، ضلك تابعنا بكل جديد، أهلا وسهلا فيكم."
+      }
+    },
+    {
+      "ad_id": "2468787010194937",
+      "page_id": "100848435916915",
+      "page_name": "الدلال لزينه واكسسوارات السيارات",
+      "ad_body": "الدلال لزينة و اكسسوارات السيارات\nكل ما يلزم سيارتك في مكان واحد 🚘\n\nفروعنا : شارع الجامعة الاردنية | شارع المدينة الرياضية\nتتوفر خدمة التوصيل لجميع المحافظات",
+      "ad_title": "الدلال لزينه واكسسوارات السيارات",
+      "start_date": "2026-11-22",
+      "is_active": "TRUE",
+      "format": "IMAGE",
+      "media_type": "image",
+      "platforms": "FACEBOOK | INSTAGRAM",
+      "cta": "زيارة الملف الشخصي",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2468787010194937",
+      "video_url": "",
+      "image_url": "https://scontent.famm12-1.fna.fbcdn.net/v/t39.35426-6/916240534_29818884374370348_4403958529021723986_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_eui2=AeGqiIVi87Z3fplnu9MxDHdDhXjj9v4wec6FeOP2_jB5zi0waKpaP3A2jGjuFypHN-SdFKEj-OE2SDtmyhHmqbNk&_nc_ohc=sgXX-yolcwoQ7kNvwFa5os_&_nc_oc=AdpOoh0vpgsaHlky8K3V6MpxjX5NkYme-BeCsL39w3HkHq8aiodRF2WSqbHVHcv8_a8&_nc_zt=14&_nc_ht=scontent.famm12-1.fna&_nc_gid=KRRqw_0R-qSeD_uJhoGXGw&_nc_ss=7b3a8&oh=00_AQXf-BKQutIGtzNPVbyS6IFR7zwC6AT_R8T1TQP7VYEVvw&oe=6B271A18"
+    },
+    {
+      "ad_id": "1831496538095042",
+      "page_id": "100848435916915",
+      "page_name": "الدلال لزينه واكسسوارات السيارات",
+      "ad_body": "#الدلال_لزينه_واكسسوارات_السيارات #الدلال",
+      "ad_title": "",
+      "start_date": "2026-11-04",
+      "is_active": "TRUE",
+      "format": "VIDEO",
+      "media_type": "video",
+      "platforms": "FACEBOOK | INSTAGRAM | WHATSAPP",
+      "cta": "إرسال رسالة",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1831496538095042",
+      "video_url": "https://scontent.famm9-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQNNO2czHamcrmGJfr0LwAh2d98l8Zxeo5jvHoxTPn5E3fiGkFyBoPCcqsNxCC_f6Six0zLV-GXuGwRNBoSFzndsJhxvuvEv_aZOn-ALYLw1TA.mp4?_nc_cat=103&_nc_oc=AdrPXFM0s2Qt7I2kolMNn0PQfqQ7zRl5tw4aIKyZcvSOMtGLWBFfpNKctgYcVcSzFZA&_nc_sid=b66105&_nc_ht=scontent.famm9-1.fna.fbcdn.net&_nc_ohc=sMTixE5qMEQQ7kNvwH1cI1y&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI1Mzc3MzMzNTA4NTcxMzg0LCJhc3NldF9hZ2VfZGF5cyI6MzgzLCJ2aV91c2VjYXNlX2lkIjoxMjM3MywiZHVyYXRpb25fcyI6MjQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=cdf22553aa2bf7a1&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zNDRCOTIyMDUxNEM2Qjc3Mzg1RENCMzgxRkMwMjk4Q19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0FENEUzQTdGNzE2NkNBQUE3QjZCRjQzNTJCMTBENzkzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbwg4DSnKOUWhUCKAJDMywXQDjMzMzMzM0YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=KRRqw_0R-qSeD_uJhoGXGw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeGLEC3lACOdsAPEq3plG5qtvu0VD-nzAp2-7RUP6fMCnan5auhez8ckv45c-nxz-Zfy92WLKPnSUq2QZ9UlWThV&_nc_enc=U3igsvN7JSuYv4-nu-NA-9TQq46Y4WM1pJv6Y6W4pnEmUuuqaGwXkgrbyVfJB98-kjUxBZ572fAr2RqmcumlP5WbTCOpbc0aoA4bm2m7Tsjht8olWaIhNL8zbFY&oh=00_AQX461zo6VrQMwiOTrt2XG9NKu2lsVRL85ifZp0ayRjpFw&oe=6B270885",
+      "image_url": "",
+      "analysis_status": "success",
+      "video_analysis": {
+        "confidence": "normal",
+        "processing_method": "gemini_video",
+        "result_type": "video_understanding",
+        "summary": "### 2. ملخص استراتيجي:\n\n*   **استغلال \"الندرة\" و\"الثقة\":** اعتمد مقدم الفيديو على أسلوب \"التحدي\" (إذا بتلاقي أرخص تعال راجعني) لتعزيز ثقة المشاهد في السعر المقدم.\n*   **التركيز على القيمة (Value Proposition):** ركز الخطاب على الجمع بين \"أفضل سعر\" و\"أعلى جودة\"، مع تسليط الضوء على ميزة تقنية محددة (تصميم أمامي وخلفي متطابق).\n*   **استراتيجية التفاعل (Engagement):** استخدام \"دعوة للعمل\" (Call to Action) واضحة ومباشرة للمشاهدين بالتوجه لقسم التعليقات، مما يعزز خوارزميات الانتشار للفيديو.\n*   **التسويق الموضعي (Branding):** ظهر اسم المحل بوضوح في الخلفية في نهاية الفيديو، مما يربط العرض الترويجي بهوية تجارية محددة تجذب العميل للمكان.",
+        "transcript": "إليك تحليل الفيديو المطلوب:\n\n التفريغ النصي للفيديو:\n\n\"يا معلم، أحلى سعر فيك يا مملكة كمان، قرب علي. إذا بتلاقي سعر فيك يا مملكة أقل من هذا السعر وبهذه الجودة، أهم إشي قرب علي، أمامي خلفي نفس الشكل، ماشي؟ تعال راجعني، معلم عامل عليه عرض سعر، انزل على التعليقات وشوف أحلى سعر راح أعطيك إياه. سلام.\""
+      }
+    },
+    {
+      "ad_id": "1357695636343961",
+      "page_id": "100848435916915",
+      "page_name": "الدلال لزينه واكسسوارات السيارات",
+      "ad_body": "#الدلال_لزينه_واكسسوارات_السيارات #الدلال",
+      "ad_title": "",
+      "start_date": "2026-11-22",
+      "is_active": "TRUE",
+      "format": "VIDEO",
+      "media_type": "video",
+      "platforms": "FACEBOOK | INSTAGRAM | WHATSAPP",
+      "cta": "إرسال رسالة",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1357695636343961",
+      "video_url": "https://scontent.famm12-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQOEVQOG2EZ_iXOGgeQb0vqwUaSUVRHKFNOUqyND_cpw8Iwh6f67csEsUFV_cpcoPgNY3x_lK0yw2DtQFvNcDZqMMsIpTBp7xTpCsRYSTtmKHA.mp4?_nc_cat=104&_nc_oc=AdqJN8gsNHFSt4SfctfQcy3bPHBFlrBtFUJjq43XVoKf3Vp8-mm2YHiQQeIDpSB1Iws&_nc_sid=b66105&_nc_ht=scontent.famm12-1.fna.fbcdn.net&_nc_ohc=TVYkjc3pVdkQ7kNvwHp_CwG&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE1MzMyMDQ5MTE5Mzk5ODYsImFzc2V0X2FnZV9kYXlzIjoxMjEsInZpX3VzZWNhc2VfaWQiOjEyMzczLCJkdXJhdGlvbl9zIjo1MiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=4321f0d4068bd14&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC85QTRBMDlEODMxODFCOEQ0OTVEQzBBMzI0M0MwREJCQ19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzQzNERGNDhGQjNFRTBDNTM3MUU1NTAxNjAxQjUwNjk0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACakhqfiopy5BRUCKAJDMywXQEoMzMzMzM0YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=KRRqw_0R-qSeD_uJhoGXGw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeFG8Pejp-W3lySZhJq5mkKNtCEIQPloTf60IQhA-WhN_rzW3Xadujtm67M_2IuRapIooNA_p29a_mYvnS58wnxr&_nc_enc=U5aFwG6nJ_qYGc_cZRCSGEvILIlPZoLPDG7oXuDSaqaTc7DkTwHu1xqZeXrwiFhCqgyvbGEwFETIxJOO7Z6pG-f973F3GhmRg9zhYsrVzhUI4ce7gvxRTQxvAg0&oh=00_AQXGusyFpVjQvoSqOepFHaKdpcQRjwqa-j3UVxJi3lTdzA&oe=6B2732E8",
+      "image_url": "",
+      "analysis_status": "success",
+      "video_analysis": {
+        "confidence": "normal",
+        "processing_method": "gemini_video",
+        "result_type": "video_understanding",
+        "summary": "### 2.\n- **الهدف من الفيديو:** الترويج لقطع تزيينية للسيارات (الكاسحات والشفات الخلفية) والتفاعل مع المتابعين من خلال التعليقات.\n- **العناصر الجذابة:** استعراض عملي لتركيب وتثبيت إحدى قطع السيارات (الشفة الخلفية) على سيارة مرسيدس، وطريقة إزالتها بدون ترك آثار.\n- **دعوة لاتخاذ إجراء (CTA):** طلب التفاعل من المشاهدين في قسم التعليقات بسؤالهم عن موديل سياراتهم لمعرفة القطع المناسبة لها.",
+        "transcript": "بكل سرور، هذا هو تحليل محتوى الفيديو:\n\n\nجيب عليه شوف السيارة كيف بتكون. بالله قيمها شوي. ارجع شوي. طلعها قدام.  هذول مناظر تجميلية حلوة. الكاسحة وأيش؟ والشفة. هسه أغلب أنواع السيارات موجود هذول القطع. اسألني على التعليقات. قولي ايش موجود لأيش السيارة؟ الكاسحة أو الشفة. راح أجاوبك. طبعا هاي الشفة معلم. أنا ما بحب أحط عليها ايش؟ سيليكون. زي أغلب المحلات. طبعا هي بتثبت. بس بحب أحط عليها هذا الدبل فيس. هذا الدبل فيس معلم. طبعا حديد. وإذا بدك تقيمها. ماشي. ما بترك أثر. معلم. موضوعنا الأساسي. اسألني على التعليقات. إذا بدك كاسحة أو شفة خلفية. أعظم. اسألني على التعليقات ايش نوع سيارتك؟ راح أجاوبك بأحلى سيارة في كملة المملكة. ضلك متابعني بكل جديد. أهلا وسهلا فيكم. سلام."
+      }
+    },
+    {
+      "ad_id": "1716437243239534",
+      "page_id": "100848435916915",
+      "page_name": "الدلال لزينه واكسسوارات السيارات",
+      "ad_body": "#الدلال_لزينه_واكسسوارات_السيارات #الدلال",
+      "ad_title": "",
+      "start_date": "2026-11-22",
+      "is_active": "TRUE",
+      "format": "VIDEO",
+      "media_type": "video",
+      "platforms": "FACEBOOK | INSTAGRAM | WHATSAPP",
+      "cta": "إرسال رسالة",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1716437243239534",
+      "video_url": "https://scontent.famm2-3.fna.fbcdn.net/o1/v/t2/f2/m366/AQMilEnthqIyodZ0FHxj4MdV56Syw5A7ID6r-4ZLOMQZ2LceJvxjZJXlxJB_N8NaYBfuCHOvSQMmwR5n-mqkSmACRBpLPa_6QFGl-cfqVv9DcA.mp4?_nc_cat=104&_nc_oc=AdqgCzgjXIsJcnpimm4O_OmialrS5uboFumj9YMjOLsG-Aj6huuCLbf0rnhCPjKc9DE&_nc_sid=b66105&_nc_ht=scontent.famm2-3.fna.fbcdn.net&_nc_ohc=PVWc5eo5bAIQ7kNvwHaggRk&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEyNTAwODE4NjcyMDYxNzAsImFzc2V0X2FnZV9kYXlzIjoyMjksInZpX3VzZWNhc2VfaWQiOjEyMzczLCJkdXJhdGlvbl9zIjo5MCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=e2e46eb5cb00da9d&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xRTRDNEU1OEI5NjZCRTE3NTdEOUU4RDE5OUFDODBBQ19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0YwNDQzNDk1RUE2RkY5RDUxOUIzMDZDQjE1RDM2MEJBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa0uJTaq7y4BBUCKAJDMywXQFaIgxJul40YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=KRRqw_0R-qSeD_uJhoGXGw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeHo-3C5ImGmmv8xVbIL95t1jYF6fo_i4wuNgXp-j-LjC2L3_oEkq_Arb1T6iLMhk4JXfX4u0r7yQQTi5U7noQSP&_nc_enc=U4ZJix6c8DVFgcWAyZsDCmQwIx1StW920gSQhPXazlxkUISegrrBAW_G_2nTdYq0Ii0ILTsqrraufH9y-HTGKlCO1Ik6hKGY5bp30dCbPA1ZGrP2J4Px8Pb4cfk&oh=00_AQWR10VUwIl67H89VVMQ5fqKqOwOx0XVTdKiuMyXVHRurQ&oe=6B2713E4",
+      "image_url": "",
+      "analysis_status": "success",
+      "video_analysis": {
+        "confidence": "normal",
+        "processing_method": "gemini_video",
+        "result_type": "video_understanding",
+        "summary": "### 2. الملخص الاستراتيجي\n*   **نوع المحتوى:** فيديو ترويجي لخدمات تنجيد وتعديل سيارات (Custom Upholstery).\n*   **استراتيجية الإقناع:** استخدام \"شهادة العميل\" (Testimonial) كأداة لبناء الثقة، حيث يظهر صاحب السيارة (العميل) وهو يعبر عن رضاه التام عن الجودة والذوق الفني للمنجد.\n*   **نقاط القوة:**\n    *   **التركيز على الجودة:** عرض تفاصيل دقيقة (مثل \"غرزة البقلاوة\") لإثبات الاحترافية.\n    *   **التميز في الخدمة:** تسليط الضوء على قدرة المنجد على فهم طلبات العميل وتنفيذها بدقة عالية.\n    *   **عرض الحصرية:** الربط بين الجودة والأسعار التنافسية لزيادة تحويل المشاهدين إلى عملاء.\n    *   **استهداف الجمهور:** التركيز على فئة محبي تعديل السيارات (مثل \"الشاص\") الذين يهتمون بالتفاصيل الدقيقة والجمالية في داخلية السيارة.\n*   **الهدف التسويقي:** بناء \"براند\" (علامة تجارية) موثوقة في سوق خدمات السيارات من خلال الوعود بضمان الجودة، والأسعار الخاصة، والتنفيذ المتقن (شغل ألماني).",
+        "transcript": "إليك تحليل المحتوى بناءً على طلبك:\n\n التفريغ النصي الكامل\n\"معلم، اللي بيسأل: ايش صار بالشاك تاع الرويزق؟ معلم، هينا خلصنا إياه على خير وسلام، واللي بيفهم يحكي، واللي ما بيفهم يصف على جنب، عشانه أنا راح أخلي الفرش يحكي، وصاحب الشاص يحكي \"رويزق عربية\".\n(صاحب الشاص): كل الشكر دلال، الله يرضى عليك، والله من قلبي كل الشكر، وهذا المنجد أنا حبيب قلبي، حبيبي والله، شكراً إلك ما قصرت، وبدي أشكره على ملاحظة، هو كنت بصممه لأنه إيد الحاضنة تحت الهاند بريك سودة، فقلت له سو لي إياها، فوت شوف لي إياها، فهو سواها على ذوقه، زي ما بدي أنا أو مش زي ما كانت أول، شوف بالله، كل الشكر والله ما قصرت.\nفوتوا على الدرزات تاع الشاص كامل يا معلم، كل الشكر والله يا دلال ما قصرت.\nأبعد هيك شوف، طبعاً غيرنا له الموديل الكامل، شوف موديل البقلاوة، شوف وتب عليه.\n(صاحب الشاص): لأ أنت ما غيرت موديل، أنت سويت.. سويت ذوقك، سويت شوفنك، سويت شوفنك، أنت حبيبي يا رويزق، وهي أنا المرسيدس بدي أجيبها، اه؟\n(المتحدث): أبشر يا قلبي، مرسيدس بدي أجيبها..\n(صاحب الشاص): المرسيدس بدي أجيبها تشوفها.\n(المتحدث): معلم، أقل سعر فيك يا مملكة لكل بني آدم، آه والله، أقل سعر آه والله، أنا أخدم.\nاللي بيجيني من طرف رويزق أو بغض النظر، هدول زبائن المحل طبعاً إله سعر خاص مني، ماشي؟ وشغل ألماني مكفول 100%، الله يرضى عليك يا رويزق.\n(صاحب الشاص): حبيبي يا معلم، الله يعطيك العافية.\n(المتحدث): ماشي، ضلكم تابعوني بكل جديد، أهلاً وسهلاً فيكم، سلام.\"\n\n---"
+      }
     },
     {
       "ad_id": "1684023176703257",
@@ -203,7 +353,7 @@
       "cta": "اتصال الآن",
       "ad_url": "https://www.facebook.com/ads/library/?id=1684023176703257",
       "video_url": "",
-      "image_url": "https://scontent.famm9-1.fna.fbcdn.net/v/t39.35426-6/931557004_1929996281327268_7988346900100514782_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_eui2=AeGUyJuRKH1LBl_I-PlYGg1veDlX1auyiUR4OVfVq7KJRLVZo4RKUlS0X8PVhNmtDb8LMpNduFnAMEvzNrLZkIsI&_nc_ohc=kN27qu-ipegQ7kNvwFEiVdS&_nc_oc=Adoz61KZqmsgbIVNqP7H8q8d0FYd_eiZRNoyKOsIAiJCSoZdX3uhbRQaoHl61ZNZ7eo&_nc_zt=14&_nc_ht=scontent.famm9-1.fna&_nc_gid=riZv5dh1kB5KogC-acbO3A&_nc_ss=7b3a8&oh=00_AQWNbFPrwizY-Al2qzRrbZhJuoVMFdCunPzjmXHW7mLhQQ&oe=6B256D9C | https://scontent.fadj1-1.fna.fbcdn.net/v/t39.35426-6/931299568_1681426280120817_3128334056518797511_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_eui2=AeFFbuSCI8ZDKXxHMC-Nve3wsGSrwSKxiaqwZKvBIrGJqrep77tsCvyvuRnNVlgHraqGboEngr19DIAI7BKA6Tqe&_nc_ohc=q2aDWtAjiBEQ7kNvwHRSbgB&_nc_oc=Adrn-OVnydYZBQfnqIkVliQKx1lYH5JeTvipIT7SOzSWAu21G4yFl7NwSCJXABEQMDc&_nc_zt=14&_nc_ht=scontent.fadj1-1.fna&_nc_gid=riZv5dh1kB5KogC-acbO3A&_nc_ss=7b3a8&oh=00_AQW4-9TViOOFtBpuqHUXN0WXIs9XLD8aMLHNRURksSYvxw&oe=6B25844D | https://scontent.fadj1-1.fna.fbcdn.net/v/t39.35426-6/930677848_1487231816881238_4183990186690957734_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_eui2=AeEcNDMnyLjn5OnoEhy-qiZPLGclOSWY4D0sZyU5JZjgPXx44ZlyDLBhlz2DrFy7iB0MSwjebagG5kOUIpQNgpaT&_nc_ohc=zLyueCAg_bsQ7kNvwGTjWDV&_nc_oc=AdrCZqEXrrmjBGgAzwi0Kga7QuSV-7RPAvQfq9-wJQJzDwwf9Ts6uh628Ybwc3cWreU&_nc_zt=14&_nc_ht=scontent.fadj1-1.fna&_nc_gid=riZv5dh1kB5KogC-acbO3A&_nc_ss=7b3a8&oh=00_AQWi5f6oBDx4aGZ6hbKUZpAFCKHqcPLOxED0n2jF_d3ODw&oe=6B255E63 | https://scontent.fadj1-1.fna.fbcdn.net/v/t39.35426-6/933410043_1492265955745669_3573290822775352844_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_eui2=AeEvxZyxhYCOA8mGu8sMTjDmURfx-yTDiaRRF_H7JMOJpMcI_GKBRu0bgQdUl6rGnN9BbWc1lqjuHnQUVln2yxJd&_nc_ohc=xYTrE_peMjgQ7kNvwFFw2DM&_nc_oc=Ado_6wqcVf3EQ9Vy-8_0YHRu3QsQSwKFQq6j-IwQV3aagLa1R7hcJ6F4OibwFMAuCG8&_nc_zt=14&_nc_ht=scontent.fadj1-1.fna&_nc_gid=riZv5dh1kB5KogC-acbO3A&_nc_ss=7b3a8&oh=00_AQX5YpAyDMyEm5B8dirl8HXZG0XTB_K7JW4QjKTBl4kHBA&oe=6B2581EB | https://scontent.famm12-1.fna.fbcdn.net/v/t39.35426-6/932633377_1825404545245620_8724814829188634350_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_eui2=AeEd4xnsYwTPZU1R6TITXvw-MF0jqJQDTJowXSOolANMmlwGAb6G5GDhKZu1zPZmpkEBud645eonHux9_n3GScCK&_nc_ohc=TlDf7vNWsOIQ7kNvwEzgGkT&_nc_oc=Adq8GQrYCg5jOJeDGYtDBoPrbDY89fOCe-_3mujkXKwzlPIbrmSl6tshsaQYtzZmJsI&_nc_zt=14&_nc_ht=scontent.famm12-1.fna&_nc_gid=riZv5dh1kB5KogC-acbO3A&_nc_ss=7b3a8&oh=00_AQUMoyJHbQ50pOtafB7gDTW2xKeGIsKEhHaSmPzWXxE4hA&oe=6B2565A2 | https://scontent.fadj1-1.fna.fbcdn.net/v/t39.35426-6/933524377_1761286225615726_7843241332253877185_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_eui2=AeFz4L_tZvhF25V5_568-faybFUGBIZcRZBsVQYEhlxFkFb_8lRs8PSMKeUWRiz83gMIt6u3cfc2TfC5j-JBaYWd&_nc_ohc=-gthpfzCoxoQ7kNvwEopVlM&_nc_oc=AdojesbY5F7UAzKTrXOdJozEUNXDIs_aSXIP4dre3FBnR3ZlF7-bP8XjoRDsgWZGfkI&_nc_zt=14&_nc_ht=scontent.fadj1-1.fna&_nc_gid=riZv5dh1kB5KogC-acbO3A&_nc_ss=7b3a8&oh=00_AQV1PtAcTzAVWolcWvSWf2qyrEEk0CprDNAaWFOK9qqChQ&oe=6B257FA5 | https://scontent.famm12-1.fna.fbcdn.net/v/t39.35426-6/935411308_1716024626621124_3471870354885698668_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_eui2=AeGwTGVmVIWJuGfbfutCQGxbxO0BXHZfHdjE7QFcdl8d2Gi8fyvJkvLl9WJoE985JHAiK4_hPOTGYDqzGABx6rzu&_nc_ohc=HEfrrf7tiFQQ7kNvwGp9oRa&_nc_oc=Ado0-7RDBUFw0By3wNkBVLxMj32K9ULJqNeVk14iaz2sumYg1MBW5sZ2Rz1FYK-HfKk&_nc_zt=14&_nc_ht=scontent.famm12-1.fna&_nc_gid=riZv5dh1kB5KogC-acbO3A&_nc_ss=7b3a8&oh=00_AQWnvRQCP0Lzjbman_mHh3wrEXaIzcTKCI5Dvxx0d5iV2Q&oe=6B25612C | https://scontent.famm2-3.fna.fbcdn.net/v/t39.35426-6/933983704_1485913160329716_7836722621518348169_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_eui2=AeH9BdtWHDX218-NqghLGUvSnzmynqoF40-fObKeqgXjT_-twUXTeKkLegYDm9rfPnk9SGMHVSGyu_BBt2Xq53a7&_nc_ohc=brC-2a-mjtoQ7kNvwF7nTKI&_nc_oc=Adr14GOFv6fXgHpMmFzIFlHdtkqNv-kARN4SJEfhyV-QaU7dlqPOVSFBmOnF7hd6eZg&_nc_zt=14&_nc_ht=scontent.famm2-3.fna&_nc_gid=riZv5dh1kB5KogC-acbO3A&_nc_ss=7b3a8&oh=00_AQWh3DrdCBoonskob-0SQq7h5-YOFrWgePEnjt0UamSc5A&oe=6B2575EE | https://scontent.famm2-3.fna.fbcdn.net/v/t39.35426-6/936230673_1065135633290963_8188241969998994460_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_eui2=AeFZKEuy5CGZHLMvdUT9hcaG67umgnOCGf3ru6aCc4IZ_cuUfS-HD7WgBncVwDCu69RoPMaTLgw9HeUVPgdo2BP7&_nc_ohc=EtqKCjt-7QQQ7kNvwHalv28&_nc_oc=AdrTApDopu5WvxLZU-BjnSc-BaOwk2oYrpeHcppnYV8pri1h8IzMUiOaqG6bHvcHF1g&_nc_zt=14&_nc_ht=scontent.famm2-3.fna&_nc_gid=riZv5dh1kB5KogC-acbO3A&_nc_ss=7b3a8&oh=00_AQWjxrOWG77AqytuvIeGxKB0DZezpYzYbSSz7wvkwJ80DQ&oe=6B256503"
+      "image_url": "https://scontent.famm9-1.fna.fbcdn.net/v/t39.35426-6/931557004_1929996281327268_7988346900100514782_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_eui2=AeGUyJuRKH1LBl_I-PlYGg1veDlX1auyiUR4OVfVq7KJRLVZo4RKUlS0X8PVhNmtDb8LMpNduFnAMEvzNrLZkIsI&_nc_ohc=Fp7J7AYW1f8Q7kNvwFpXp1j&_nc_oc=AdoVZCIFbuBG2otMGO-CHNpChUsndu3NAUXLFKEyoy8ihoKwuKIAih9NWNLygRXMngI&_nc_zt=14&_nc_ht=scontent.famm9-1.fna&_nc_gid=prALhgeZNBkoIHOtK0RgOg&_nc_ss=7b3a8&oh=00_AQXgLmdiap_3-ip5GBLKG5SaWSr64rkPnsF8kEqMzJm0-g&oe=6B272F9C | https://scontent.fadj1-1.fna.fbcdn.net/v/t39.35426-6/931299568_1681426280120817_3128334056518797511_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_eui2=AeFFbuSCI8ZDKXxHMC-Nve3wsGSrwSKxiaqwZKvBIrGJqrep77tsCvyvuRnNVlgHraqGboEngr19DIAI7BKA6Tqe&_nc_ohc=q2aDWtAjiBEQ7kNvwHRSbgB&_nc_oc=Adrn-OVnydYZBQfnqIkVliQKx1lYH5JeTvipIT7SOzSWAu21G4yFl7NwSCJXABEQMDc&_nc_zt=14&_nc_ht=scontent.fadj1-1.fna&_nc_gid=prALhgeZNBkoIHOtK0RgOg&_nc_ss=7b3a8&oh=00_AQU7CVUYD4_a696UP_u9gfgGoR3FBBp8pCK3aFj18g2f_A&oe=6B270E0D | https://scontent.fadj1-1.fna.fbcdn.net/v/t39.35426-6/930677848_1487231816881238_4183990186690957734_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_eui2=AeEcNDMnyLjn5OnoEhy-qiZPLGclOSWY4D0sZyU5JZjgPXx44ZlyDLBhlz2DrFy7iB0MSwjebagG5kOUIpQNgpaT&_nc_ohc=zLyueCAg_bsQ7kNvwGTjWDV&_nc_oc=AdrCZqEXrrmjBGgAzwi0Kga7QuSV-7RPAvQfq9-wJQJzDwwf9Ts6uh628Ybwc3cWreU&_nc_zt=14&_nc_ht=scontent.fadj1-1.fna&_nc_gid=prALhgeZNBkoIHOtK0RgOg&_nc_ss=7b3a8&oh=00_AQXiNFfA2FEJfLTDPbebECMM3CIy5Frocz8Ij6XewfncaQ&oe=6B272063 | https://scontent.fadj1-1.fna.fbcdn.net/v/t39.35426-6/933410043_1492265955745669_3573290822775352844_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_eui2=AeEvxZyxhYCOA8mGu8sMTjDmURfx-yTDiaRRF_H7JMOJpMcI_GKBRu0bgQdUl6rGnN9BbWc1lqjuHnQUVln2yxJd&_nc_ohc=E9QMDcdiqT8Q7kNvwF1LKSi&_nc_oc=AdqpwSuopSohJ3nzOT-mFKjixB5njHqxFyK-iO4LRF4Gf5bUrtnxhnUimT9DdwD1eps&_nc_zt=14&_nc_ht=scontent.fadj1-1.fna&_nc_gid=prALhgeZNBkoIHOtK0RgOg&_nc_ss=7b3a8&oh=00_AQX4sbzyDAfQVhK4_siFY9fLY7KezOtylbq1zo4CiRpWAA&oe=6B270BAB | https://scontent.famm12-1.fna.fbcdn.net/v/t39.35426-6/932633377_1825404545245620_8724814829188634350_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_eui2=AeEd4xnsYwTPZU1R6TITXvw-MF0jqJQDTJowXSOolANMmlwGAb6G5GDhKZu1zPZmpkEBud645eonHux9_n3GScCK&_nc_ohc=TlDf7vNWsOIQ7kNvwEzgGkT&_nc_oc=Adq8GQrYCg5jOJeDGYtDBoPrbDY89fOCe-_3mujkXKwzlPIbrmSl6tshsaQYtzZmJsI&_nc_zt=14&_nc_ht=scontent.famm12-1.fna&_nc_gid=prALhgeZNBkoIHOtK0RgOg&_nc_ss=7b3a8&oh=00_AQX1hYCr3BoBfYNeumRbMtLReIsRQuON4M3nMNhBdiVacQ&oe=6B2727A2 | https://scontent.fadj1-1.fna.fbcdn.net/v/t39.35426-6/933524377_1761286225615726_7843241332253877185_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_eui2=AeFz4L_tZvhF25V5_568-faybFUGBIZcRZBsVQYEhlxFkFb_8lRs8PSMKeUWRiz83gMIt6u3cfc2TfC5j-JBaYWd&_nc_ohc=xyIblKcicIkQ7kNvwEAvF2w&_nc_oc=AdrHVPfLLpqu9dgkrN2nsF0Ee4R1V6BnEjNXqohw5Ln5PBoBiYtwLUZYxopk6z4Pr_E&_nc_zt=14&_nc_ht=scontent.fadj1-1.fna&_nc_gid=prALhgeZNBkoIHOtK0RgOg&_nc_ss=7b3a8&oh=00_AQXo4r-B7sS-8UZF0KP_lagXvMOHg_rj6AOOS8Gq4w2KLA&oe=6B270965 | https://scontent.famm12-1.fna.fbcdn.net/v/t39.35426-6/935411308_1716024626621124_3471870354885698668_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_eui2=AeGwTGVmVIWJuGfbfutCQGxbxO0BXHZfHdjE7QFcdl8d2Gi8fyvJkvLl9WJoE985JHAiK4_hPOTGYDqzGABx6rzu&_nc_ohc=HEfrrf7tiFQQ7kNvwGp9oRa&_nc_oc=Ado0-7RDBUFw0By3wNkBVLxMj32K9ULJqNeVk14iaz2sumYg1MBW5sZ2Rz1FYK-HfKk&_nc_zt=14&_nc_ht=scontent.famm12-1.fna&_nc_gid=prALhgeZNBkoIHOtK0RgOg&_nc_ss=7b3a8&oh=00_AQWRGHv40uoMStC0lykZU8iRvjEtPeXuvUI-tFYnaY2Rpg&oe=6B27232C | https://scontent.famm2-3.fna.fbcdn.net/v/t39.35426-6/933983704_1485913160329716_7836722621518348169_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_eui2=AeH9BdtWHDX218-NqghLGUvSnzmynqoF40-fObKeqgXjT_-twUXTeKkLegYDm9rfPnk9SGMHVSGyu_BBt2Xq53a7&_nc_ohc=brC-2a-mjtoQ7kNvwF7nTKI&_nc_oc=Adr14GOFv6fXgHpMmFzIFlHdtkqNv-kARN4SJEfhyV-QaU7dlqPOVSFBmOnF7hd6eZg&_nc_zt=14&_nc_ht=scontent.famm2-3.fna&_nc_gid=prALhgeZNBkoIHOtK0RgOg&_nc_ss=7b3a8&oh=00_AQW23nrUPOSparDkqNg5OyBtxKOWTHC1znK09SQvTl_ehg&oe=6B2737EE | https://scontent.famm2-3.fna.fbcdn.net/v/t39.35426-6/936230673_1065135633290963_8188241969998994460_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_eui2=AeFZKEuy5CGZHLMvdUT9hcaG67umgnOCGf3ru6aCc4IZ_cuUfS-HD7WgBncVwDCu69RoPMaTLgw9HeUVPgdo2BP7&_nc_ohc=3yfue3fbFcsQ7kNvwEx-LGU&_nc_oc=AdqfVZfZz0vTjrlkWUxW_YXqidvc4aPcKfwmeUx9p4DLlgFpU5g1mUHrpsgav03yWcE&_nc_zt=14&_nc_ht=scontent.famm2-3.fna&_nc_gid=prALhgeZNBkoIHOtK0RgOg&_nc_ss=7b3a8&oh=00_AQU8mG5ECnYSX0wo_gVtzztw343ig4zqVru_DGufk80T1w&oe=6B272703"
     },
     {
       "ad_id": "2425906921502957",
@@ -218,7 +368,7 @@
       "platforms": "FACEBOOK | INSTAGRAM | AUDIENCE_NETWORK | WHATSAPP",
       "cta": "إرسال رسالة",
       "ad_url": "https://www.facebook.com/ads/library/?id=2425906921502957",
-      "video_url": "https://scontent.famm2-3.fna.fbcdn.net/o1/v/t2/f2/m366/AQNYZ4CKSa6MPh7DEL4c8D3ZankWHA8otu9EDqeYDsQTwMfLUCV_tU2WbMNCNQ87vJL0140TnjYPSllZOORUFhlrTsaXfFgfnTYE8Mcn1y2uHg.mp4?_nc_cat=109&_nc_oc=AdrZniYTrcTT5i28yJLpHL3bquAY-VO4OV08EPZyxqmFUycrEVYqSVWiXL2VDF_FQuc&_nc_sid=b66105&_nc_ht=scontent.famm2-3.fna.fbcdn.net&_nc_ohc=hM9kZc_fIEMQ7kNvwFAk3nI&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjk5ODcyNTE5NjMzNjYwMywiYXNzZXRfYWdlX2RheXMiOjIsInZpX3VzZWNhc2VfaWQiOjEyMzczLCJkdXJhdGlvbl9zIjo0NCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=b942f61b3f2adb8c&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wNUM4RDkwQTFERkE0NDk3QUQwMEVEMTI2MThEREUwNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0RBMDYyODVBNTYwNTQ1NjFBQkJBRDk2QzFCNzZCNTI0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa2t_LIupXGAxUCKAJDMywXQEZiDEm6XjUYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=riZv5dh1kB5KogC-acbO3A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeFMVFN1aYbBIdMM2KDEvxe9KKszh1a_5BsoqzOHVr_kG-JuqhzElyFhjyyLaXmIa-6o1MEq543GURZR3GwaAjXt&_nc_enc=U1LfK5iW0wemElvDUqFp8-XskmVfMR3OTVCUQJFUswGaaQLH6ehALEYhB8m31gGVJs5UhDf30e-OYCVMVBZXbQqU4VeDdJTn1abKK2CFVxUcIK8nBO9y7v474Y4&oh=00_AQWMR0l6URSHy-Y8Apo81QPvOMucIjTzomXWhEmc4kAX2w&oe=6B2566D3",
+      "video_url": "https://scontent.famm2-3.fna.fbcdn.net/o1/v/t2/f2/m366/AQNYZ4CKSa6MPh7DEL4c8D3ZankWHA8otu9EDqeYDsQTwMfLUCV_tU2WbMNCNQ87vJL0140TnjYPSllZOORUFhlrTsaXfFgfnTYE8Mcn1y2uHg.mp4?_nc_cat=109&_nc_oc=AdrnOWSAvmQX6gLbUwmnd6uFpV42ZsVBGp_-Ia7o1WVYAqkDKNBb7_1cPoma7evK0sg&_nc_sid=b66105&_nc_ht=scontent.famm2-3.fna.fbcdn.net&_nc_ohc=ArH7wA3-3rgQ7kNvwF37aJl&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjk5ODcyNTE5NjMzNjYwMywiYXNzZXRfYWdlX2RheXMiOjMsInZpX3VzZWNhc2VfaWQiOjEyMzczLCJkdXJhdGlvbl9zIjo0NCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=b942f61b3f2adb8c&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wNUM4RDkwQTFERkE0NDk3QUQwMEVEMTI2MThEREUwNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0RBMDYyODVBNTYwNTQ1NjFBQkJBRDk2QzFCNzZCNTI0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa2t_LIupXGAxUCKAJDMywXQEZiDEm6XjUYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=prALhgeZNBkoIHOtK0RgOg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeFMVFN1aYbBIdMM2KDEvxe9KKszh1a_5BsoqzOHVr_kG-JuqhzElyFhjyyLaXmIa-6o1MEq543GURZR3GwaAjXt&_nc_enc=U2JEBXJ5G_KhqanT4gj2RCMXvaDvYArJpPcd2oT7-Sab8-lNcQ8osqFMdrg0vPHETSFEoktgVh7nls520ONIZhwPwnI5eCi3uCvssHPPWdmm_3OX5XAQPEJXiGk&oh=00_AQWEvvSfOOphF_V2enYatFRYxtYpfyi7mcNvFqNyfdaHbg&oe=6B2728D3",
       "image_url": "",
       "analysis_status": "success",
       "video_analysis": {
@@ -228,6 +378,54 @@
         "summary": "### 2.\n**ملخص استراتيجي لمحتوى الفيديو:**\n\n* **استغلال \"الطلب المرتفع\" (Social Proof):** افتتح الفيديو بعبارة \"مش ملاحقين تركيب\"، مما يعزز من قيمة المنتج كخيار شائع وموثوق لدى الزبائن.\n* **التركيز على الميزة التنافسية (USP):** سلط الضوء بوضوح على \"مراوح التبريد الفعلية\"، وهو حل تقني يمس مشكلة حقيقية (سخونة الأجهزة اللوحية وبطئها)، مما يرفع من جودة القيمة المقترحة.\n* **عرض الأداء العملي (Demo):** الانتقال السريع من عرض الجهاز كقطعة إلى استعراض واجهته وسلاسته داخل السيارة، ثم استعراض ميزات الربط (أندرويد أوتو/كار بلاي) والكاميرا الخلفية، مما يبني ثقة لدى المشاهد.\n* **وضوح \"دعوة للعمل\" (Call to Action):** لم يكتفِ بالتسويق، بل قدم توجيهاً جغرافياً دقيقاً للفروع، مما يسهل على العميل اتخاذ قرار الزيارة والشراء فوراً.\n* **نبرة البيع:** استخدام أسلوب \"الحماس الصادق\" (Casual/Enthusiastic) الذي يكسر الحاجز بين المعلن والمشاهد، مما يساعد في تحويل المشاهدة إلى مبيعات.",
         "transcript": "أقسم بالله مش ملاحقين تركيب شاشة الـ T100، شاشة \"القصة\" اللي بتيجي معك دبل مراوح تبريد فعلية، وتعال شوف السلاسة تبعتها، بسم الله ما شاء الله، ما راح تعلق معك نهائياً. وهي مراوح التبريد، شوف بعينك يا مشاهد راح تكون شغالة، بتعطيك أفضل أداء للـ CPU، لأنه الـ CPU تبعها كتير جبار، وعلى فريم مخصص كالعادة وفيش بفيش، وإشي مرتب ومواصفات كتير عالمية، اسألني عنها في التعليقات. وما نسيتك من خاصية الأندرويد أوتو والكار بلاي والكاميرا الخلفية لـ \"بيرس\" بدقة 1080 ميجابيكسل، راح تعطيك وضوح كتير مرتب. كل هاد وأكثر داخل فرعنا فرع مدارس \"إكسفورد\"، وهذا الحكي كله متوفر بجميع فروعنا، موقعنا بعبدون المشاغل، 500 متر إيدك اليمين، مبنى مدارس إكسفورد، وما ننسى باقي فروعنا، مدينة، محطة، إربد، حرية، سلام."
       }
+    },
+    {
+      "ad_id": "1172474131849720",
+      "page_id": "100179971546459",
+      "page_name": "الربيع لكهرباء وزينة السيارات",
+      "ad_body": "أكبر تشكيلة شاشات من ال SR 💯 بكفالات خطيه تمتد لغاية 3 سنوات ‼️🙌🏻..\n\n#الــربيع_وجــهتك_الأولــى\n#الافضل_على_مستوى_المملكة\n#سلسلة_عروض_الربيع",
+      "ad_title": "",
+      "start_date": "2026-12-14",
+      "is_active": "TRUE",
+      "format": "VIDEO",
+      "media_type": "video",
+      "platforms": "FACEBOOK | INSTAGRAM",
+      "cta": "اتصال الآن",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1172474131849720",
+      "video_url": "https://scontent.fadj1-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQOxHYTEOeoMloN8HWbonx2hAkeQe3PAV9Thvl06OYTkw6jIoHLaThGbFVopon3rk90H85i9Rc_V7gr8M7OLpRF5BmF9mJICWbGdo7kQ1nW-vA.mp4?_nc_cat=103&_nc_oc=AdqwpDNAY7fH-Ky-mXTLTrF7Ir4Bqxfc6nBuFK5Z4NSljiknHJkRtB7DA1L4xeEHbXs&_nc_sid=b66105&_nc_ht=scontent.fadj1-1.fna.fbcdn.net&_nc_ohc=993bfXkzOksQ7kNvwE1dD2R&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEzNzcxMTkzNjc3NTg1MjgsImFzc2V0X2FnZV9kYXlzIjoyLCJ2aV91c2VjYXNlX2lkIjoxMjM3MywiZHVyYXRpb25fcyI6NTgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=adc31537525deb81&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81M0Y4RUIzQURENjI0NTg1QjVCMTE1NjU3QUNFQTgxNV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0M2MTBGOEE2MjM2NTRCN0ZCRUZDNjgwNTU3MTk4Q0NFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaAi9Tr8p7yBBUCKAJDMywXQE03bItDlYEYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=prALhgeZNBkoIHOtK0RgOg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeFpTT3KFetsoCOWZ4AgQxoH0MpJZK_b7gLQyklkr9vuAnXCMIZDhsaTwMgxryEI2j34D8_Fvgim3AvDjn3h64Vx&_nc_enc=U66KBW4l9tgUlNysmTgZLukr5fdWsRh4YcjgAQecV_Wz0hT7Nm0EpN3fXDryxGjyFL0U-dLDuV-LdoXjBreHpWTqqHmj-Z2slzyJ9UNhhtNRC-Zs9xf2AdY-JLM&oh=00_AQVMTScGYRZeWFpE3Q2LrwuFD1UMs0ziXGpdzAmHOnxuTA&oe=6B272445",
+      "image_url": ""
+    },
+    {
+      "ad_id": "2110938109591233",
+      "page_id": "100179971546459",
+      "page_name": "الربيع لكهرباء وزينة السيارات",
+      "ad_body": "ألترا سونيك السماعه الاقوى على مستوى المملكه✅\nمن ناحية سعر ومن ناحية كفاله وكواليتي🔥",
+      "ad_title": "",
+      "start_date": "2026-12-15",
+      "is_active": "TRUE",
+      "format": "VIDEO",
+      "media_type": "video",
+      "platforms": "FACEBOOK | INSTAGRAM",
+      "cta": "اتصال الآن",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2110938109591233",
+      "video_url": "https://scontent.famm9-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQNqDcWKheMPsInksq9xh3QoMqVfqkgmWe9JiDKPXTI8djidTE1WB__ooAJCuc4KP15a50KsKFBxu67sIYlTXpK0etddaGpJdlRefB9AnIUgWQ.mp4?_nc_cat=102&_nc_oc=AdpC0mVAM1L1-op8CZfXHfBVaenj5F3gcN3_jXgdRpx8FjIieht_gLG_D8U1UV4Kosg&_nc_sid=b66105&_nc_ht=scontent.famm9-1.fna.fbcdn.net&_nc_ohc=cV9qeVkwGxYQ7kNvwEudNgb&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0ODQ1NDI2NDcxMTM1NjQsImFzc2V0X2FnZV9kYXlzIjoxLCJ2aV91c2VjYXNlX2lkIjoxMjM3MywiZHVyYXRpb25fcyI6NTQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=1f610610b7aff5bd&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9DQ0IzNzY4MkVDQ0Q0MTNFOUNDRjI0MUNDMTA1NjdGMl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0FEREVGQUE5QzQ3MTQ3RUNBRURCMkI3QTExOEI1NTUwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa43ZTS4IujBRUCKAJDMywXQEsMzMzMzM0YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=prALhgeZNBkoIHOtK0RgOg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeFp6FeSTFuUS5XD_Ri1O79PwQXwNWe9Ey7BBfA1Z70TLnsNvB7qpv2s44m6Y9u_lBxlF-lR9vH8xt708RN7cIRS&_nc_enc=U___rm8Cpen4D-K56bJbljEtPRRYRAN5NAMMgTMyGubRZkMLPsuyi8oCNSDFniQZzrCI--1dlJesI7to1ybYc_NrABqbWC2uKijIMGn_yflMMd30_RZ7uF4djBQ&oh=00_AQWqEHCY1xNmIxvbYicJW6UnXKloLmkS0tEH17xGTzd02A&oe=6B270B4E",
+      "image_url": ""
+    },
+    {
+      "ad_id": "1207805504926597",
+      "page_id": "113376180479177",
+      "page_name": "الربيع لكهرباء وزينة السيارات",
+      "ad_body": "سماعات ال UltraSonic 🔈🔥..\n\n#الــربيع_وجــهتك_الأولــى\n#الافضل_على_مستوى_المملكة\n#سلسلة_عروض_الربيع",
+      "ad_title": "",
+      "start_date": "2026-12-15",
+      "is_active": "TRUE",
+      "format": "VIDEO",
+      "media_type": "video",
+      "platforms": "FACEBOOK | INSTAGRAM",
+      "cta": "زيارة الملف الشخصي",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1207805504926597",
+      "video_url": "https://scontent.famm12-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQMgna8sVVprWIe1odeioOe9Ghh2xI8cuaO0QPB0fvn_JzJPRa6l-Pz1Q_hhbqS7KrQbEaK9kTNesXIoOITEf2mJ0dCTOylCp8qCkUqINcyqgw.mp4?_nc_cat=107&_nc_oc=AdqIyB-Y3EngSsrm6N2-Q6ySOR_9GM1jd5yN1JFA9BTujKHLldYt_1lVy8PIF5K8IkY&_nc_sid=b66105&_nc_ht=scontent.famm12-1.fna.fbcdn.net&_nc_ohc=sPiCQVOWzSQQ7kNvwEKcgKg&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExOTg0MjQ3NDk0MTY2MzcsImFzc2V0X2FnZV9kYXlzIjoyLCJ2aV91c2VjYXNlX2lkIjoxMjM3MywiZHVyYXRpb25fcyI6MjksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=9312b4260fc5dedf&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9BOENFNzQ4NjY3RjI0ODhFQUEyRDlDN0Y3NjBBRTI5M19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzYxQ0FBQkU4NDgyRDQxMEM4RjhCMUUzMjhGQjhBNkRCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb6gtWXwP2gBBUCKAJDMywXQD3MzMzMzM0YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=8D8oAeIoF0Pc3rdPKIplEQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeHYvn1XwMUfFWn_rH6apgjbFtxKMvdjBukW3Eoy92MG6RfLl8xPkJciGVqSe726AxHWQOp4Cyyz1CKmtIg8tPhe&_nc_enc=U-0-N-Xx1SgqBAwMms0L3kjWdIvmBPWGSdTp47wAINIS55cwE6XX1JZDc8hrdPd68kQtIcfvbup64Idbi_Zn3koApe-x_3ofBBmeoc_E1pYawZIH-csn0IAC8MU&oh=00_AQXK0MD-L_g0xnFMCfRTrRZ1Lk_7hLzcDLcPOYrIee0S7w&oe=6B27181D",
+      "image_url": ""
     },
     {
       "ad_id": "1890509321946035",
@@ -242,7 +440,7 @@
       "platforms": "FACEBOOK | INSTAGRAM | AUDIENCE_NETWORK",
       "cta": "إرسال رسالة",
       "ad_url": "https://www.facebook.com/ads/library/?id=1890509321946035",
-      "video_url": "https://scontent.famm12-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQNXodw67vS9ku_Sgit7mug9WzU_lxpiMernSfUixuA5ipHh7h87uUjqbaYAOvBvzfCSy7wZ-_ErH5EXj6aVvfsHgLlqB7eGhFmcaYn983Aj6w.mp4?_nc_cat=100&_nc_oc=AdpV8-0nxI76KQrtKP-VJwmGJlJRwcYx8N0VdBeugq05j5mqdELSbYA9FbEzFmlByU4&_nc_sid=b66105&_nc_ht=scontent.famm12-1.fna.fbcdn.net&_nc_ohc=Ghihau3YL7EQ7kNvwGO1yfI&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2Mjk0NDg0NDU2NDk3MzksImFzc2V0X2FnZV9kYXlzIjoxOSwidmlfdXNlY2FzZV9pZCI6MTIzNzMsImR1cmF0aW9uX3MiOjc5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=4b4e5d06899c7b9&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83NEJEMEM1OEVCMDM0M0UxQjY3QzEyQTkyNzAxMzNBNF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzVFNDNDRDEzMENFNDQwOUZCQzQxQjVCRUU2Qzk1OUJEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaWjcP8sP7kBRUCKAJDMywXQFP3bItDlYEYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=u11v_Ks_gPMwnyOUgqgv-Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeH__mV7lXdM9blSxcom5Ru4-VRc5-8F5-H5VFzn7wXn4fyHa5ZwGVOt2qGWMDcfY3WRwzkY1y--7UVPbxQ2SwLJ&_nc_enc=U1Nvn2E3WL1wSCaB9QiS0Tf8bmPe_VdpkXOJTyhtuRI0jg9e4jGU5U6r7RCBcutuWp8DNJF7JNvgnQqDDU7lzoqt7l1NZFeyLhJXbW1TZiJtORzvdcTP7PTSLaY&oh=00_AQWf3nysENeQF3yztPqHAQrmEUMaaEr_fMl_9S6v1zAEiw&oe=6B2552FC",
+      "video_url": "https://scontent.famm12-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQNXodw67vS9ku_Sgit7mug9WzU_lxpiMernSfUixuA5ipHh7h87uUjqbaYAOvBvzfCSy7wZ-_ErH5EXj6aVvfsHgLlqB7eGhFmcaYn983Aj6w.mp4?_nc_cat=100&_nc_oc=AdpV8-0nxI76KQrtKP-VJwmGJlJRwcYx8N0VdBeugq05j5mqdELSbYA9FbEzFmlByU4&_nc_sid=b66105&_nc_ht=scontent.famm12-1.fna.fbcdn.net&_nc_ohc=Ghihau3YL7EQ7kNvwGO1yfI&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2Mjk0NDg0NDU2NDk3MzksImFzc2V0X2FnZV9kYXlzIjoyMSwidmlfdXNlY2FzZV9pZCI6MTIzNzMsImR1cmF0aW9uX3MiOjc5LCJ3YXRjaF90aW1lX3MiOjEyMDAzMjIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=4b4e5d06899c7b9&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83NEJEMEM1OEVCMDM0M0UxQjY3QzEyQTkyNzAxMzNBNF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzVFNDNDRDEzMENFNDQwOUZCQzQxQjVCRUU2Qzk1OUJEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaWjcP8sP7kBRUCKAJDMywXQFP3bItDlYEYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=cpWS1udfD56RVs-LTyqYmQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeH__mV7lXdM9blSxcom5Ru4-VRc5-8F5-H5VFzn7wXn4fyHa5ZwGVOt2qGWMDcfY3WRwzkY1y--7UVPbxQ2SwLJ&_nc_enc=U-3CM0NfUKJTKnPNslTZjRWMY3sfeQzODahSFz0XOWn_24scyO-oJBKketBAuSmnU96eOI3x0qAPhOlfIyZl6o2jMWqoOcFhuUtKKgDw-l0YGRJDTz1Veq4yXBg&oh=00_AQUR7jG5ElXvKZuC17Cn3h0dNsdqy7F1vK3nSjB0k-132Q&oe=6B2714FC",
       "image_url": "",
       "analysis_status": "success",
       "video_analysis": {
@@ -266,7 +464,7 @@
       "platforms": "FACEBOOK | INSTAGRAM | AUDIENCE_NETWORK",
       "cta": "إرسال رسالة",
       "ad_url": "https://www.facebook.com/ads/library/?id=1517040130346903",
-      "video_url": "https://scontent.famm12-1.fna.fbcdn.net/o1/v/t2/f2/m367/AQMYi6D9irOMCXzJI5EVaQM8JeYKnexjggADY6XDe5KxuslpwvrnRxPUiCSC72yVPAqWf0XMzeN2AblyQ1E23AtWUILlLYOOQ0qywlOhGw.mp4?_nc_cat=110&_nc_oc=Ado0UsBbFRTOSp6sXZ8WIh7ehKBaBMp7Q8nCTA7tZkTgKjViNLgqS99Gp8PZT6bt69A&_nc_sid=ef5aa3&_nc_ht=scontent.famm12-1.fna.fbcdn.net&_nc_ohc=GF_GzaRoY7kQ7kNvwGxngI9&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxMDEzMTkzNDM1MTY1MzgxLCJhc3NldF9hZ2VfZGF5cyI6MTgsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjo1MiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=u11v_Ks_gPMwnyOUgqgv-Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeHy_6rVyIufqK1_TBXfSLNu9YchkwA6ZRn1hyGTADplGZX7S-eYjNIKM5jbaJ6hChiDVwwrmVcITFCsszmUYE2X&_nc_enc=Uw2u0srIcoeVmgVd4VyPCpU3hbHaazg8DSva5LalVcJb_JAr4_-haNkLNWEiKgRq0I7NVufKOQ4zev6DJWJDo8t5f2JJi6rvLdG9K6SCaTbZfVOkOzM0NsjTbc4&oh=00_AQW-ShYMCU3UtxnpAfuh6yfC9GJSkKyfDWhC3Um0hwuAlw&oe=6B255F5C",
+      "video_url": "https://scontent.famm12-1.fna.fbcdn.net/o1/v/t2/f2/m367/AQMYi6D9irOMCXzJI5EVaQM8JeYKnexjggADY6XDe5KxuslpwvrnRxPUiCSC72yVPAqWf0XMzeN2AblyQ1E23AtWUILlLYOOQ0qywlOhGw.mp4?_nc_cat=110&_nc_oc=Ado0UsBbFRTOSp6sXZ8WIh7ehKBaBMp7Q8nCTA7tZkTgKjViNLgqS99Gp8PZT6bt69A&_nc_sid=ef5aa3&_nc_ht=scontent.famm12-1.fna.fbcdn.net&_nc_ohc=GF_GzaRoY7kQ7kNvwGxngI9&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxMDEzMTkzNDM1MTY1MzgxLCJhc3NldF9hZ2VfZGF5cyI6MjAsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjo1Miwid2F0Y2hfdGltZV9zIjo3MTExODYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=cpWS1udfD56RVs-LTyqYmQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeHy_6rVyIufqK1_TBXfSLNu9YchkwA6ZRn1hyGTADplGZX7S-eYjNIKM5jbaJ6hChiDVwwrmVcITFCsszmUYE2X&_nc_enc=Uzft2di7JMyGr74xIVkbhFHsvqhD_I8wGQVf9C6gMDRhLi3tF-H9dqCB4FzU8Ewtk7Un0uI6Vcgf08Xsc1wB7-ipG9ak-i1_DqZVKb20-WJ-9YE30HXoLaqomV8&oh=00_AQUILd8tJQmo8-cVUkyLCTRT3DNe5r1WtXt4qMmMlKsqZw&oe=6B27215C",
       "image_url": "",
       "analysis_status": "success",
       "video_analysis": {
@@ -290,7 +488,7 @@
       "platforms": "FACEBOOK | INSTAGRAM | AUDIENCE_NETWORK",
       "cta": "إرسال رسالة",
       "ad_url": "https://www.facebook.com/ads/library/?id=1196715086286500",
-      "video_url": "https://scontent.fadj1-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQNNP56tq24gzxTxxR2mpFmQb4IeakeJ9Ud8entV9zm4xmqZ9ytp5nXcyzELcWc6IuHKegXlmEExJi3VXQjWAQzWsIgqaywg8FijZXWxS10GXg.mp4?_nc_cat=110&_nc_oc=Ado1iLdLzpdY8LdoL7vHUh33EE3lDQNr9zOvdy8-MR3G0OXUuaCTMh8KqTWmS5t6bu8&_nc_sid=b66105&_nc_ht=scontent.fadj1-1.fna.fbcdn.net&_nc_ohc=cewaNKZIQsQQ7kNvwEDviqQ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE1NDcyNzE2ODY3ODEwMzksImFzc2V0X2FnZV9kYXlzIjoxMSwidmlfdXNlY2FzZV9pZCI6MTIzNzMsImR1cmF0aW9uX3MiOjY3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=6c314b7ef33916b6&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC84MzdDNEY4Q0Q3MTg0ODhEQjk1NUNBMUM3MjhCODlGQl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0QyNUNGODJFMEEwQjRDMEJBN0I4NUUzNzhGOEVCNDA4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbe4Ze0iM-_BRUCKAJDMywXQFDKn752yLQYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=u11v_Ks_gPMwnyOUgqgv-Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeFkxrYwPX5njOSM3WxvCA2Qhs2Ek88m8umGzYSTzyby6QUDZQxgNPbhrF2f_2tt_T2wZYj3UFVVUflG_2DaPC1m&_nc_enc=UwxABjxsycDHtWF9Hv-XheQsm9466hzakXCJ_NH7bHSPLomnekvbsohy0hq-sSrM62bHkMzL7K9B58rXkVykKuyX6C5-6CuXNuqsgY6zVS_S8kzPm-EfncrBAME&oh=00_AQUISDYqfera_JzTbgEbWEvUboLqKEBPQN-5ro3eOR83Tw&oe=6B2566B6",
+      "video_url": "https://scontent.fadj1-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQNNP56tq24gzxTxxR2mpFmQb4IeakeJ9Ud8entV9zm4xmqZ9ytp5nXcyzELcWc6IuHKegXlmEExJi3VXQjWAQzWsIgqaywg8FijZXWxS10GXg.mp4?_nc_cat=110&_nc_oc=Ado1iLdLzpdY8LdoL7vHUh33EE3lDQNr9zOvdy8-MR3G0OXUuaCTMh8KqTWmS5t6bu8&_nc_sid=b66105&_nc_ht=scontent.fadj1-1.fna.fbcdn.net&_nc_ohc=cewaNKZIQsQQ7kNvwEDviqQ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE1NDcyNzE2ODY3ODEwMzksImFzc2V0X2FnZV9kYXlzIjoxMiwidmlfdXNlY2FzZV9pZCI6MTIzNzMsImR1cmF0aW9uX3MiOjY3LCJ3YXRjaF90aW1lX3MiOjczMzM0OSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=6c314b7ef33916b6&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC84MzdDNEY4Q0Q3MTg0ODhEQjk1NUNBMUM3MjhCODlGQl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0QyNUNGODJFMEEwQjRDMEJBN0I4NUUzNzhGOEVCNDA4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbe4Ze0iM-_BRUCKAJDMywXQFDKn752yLQYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=cpWS1udfD56RVs-LTyqYmQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeFkxrYwPX5njOSM3WxvCA2Qhs2Ek88m8umGzYSTzyby6QUDZQxgNPbhrF2f_2tt_T2wZYj3UFVVUflG_2DaPC1m&_nc_enc=U3cGZ12NvjsxjUSTSQfJKGQ8sFHnGHbraLug5qeUGMeELAbwtPll-ZP4b-piCdY-OQEC9_9utmUmpNydfP859AEzgnozf8eMrqn6ibJ94JyvN5o5LlNU1ZzqA9M&oh=00_AQVJhFSbY7TvyVInrp8VYKJqIqtaGTSwzotTLfmwY4Av5g&oe=6B2728B6",
       "image_url": "",
       "analysis_status": "success",
       "video_analysis": {
@@ -300,22 +498,6 @@
         "summary": "### 2.\n- يعرض الفيديو متجراً متخصصاً في إكسسوارات السيارات، مستعرضاً مجموعة متنوعة من الأرضيات (6D و 5D) وتلبيسات المقاعد (10D).\n- يبرز بوضوح تنوع المنتجات المتاحة لمختلف أنواع السيارات بأسعار تنافسية ومغرية.\n- يعكس الفيديو حماسة البائع في ترويج البضائع الجديدة واستعداداً لتلبية طلبات الزبائن مع اقتراب فصل الشتاء.",
         "transcript": "أهلاً بك، إليك طلبك:\n\n\nركز معي على هذا العرض الأرضيات ال 6D لكافة أنواع السيارات اليوم وفرت لك الخلفي قطعه وحده والامامي قطعتين موجود لأغلب أنواع السيارات وفرجيهم الكميات الكميات بحر راح يكون بس ب 16 دينار تعال معي لهون شوف لي الأرضيات راح يكونوا بس ب 16 دينار وفرت لك لكافة أنواع السيارات الأرضيات الفايف دي راح يكونوا بس ب 8 دنانير ولا تنسى الفرش المقاعد اللي بيجي خلفي أمامي ال 10 D راح يكون بس ب 17 دينار وعندك الهوايات الكوري لكافة أنواع السيارات وما نسيناكم بالهوايات الأسود خط نيكل لكافة أنواع السيارات وفرنا لكم الرزق الجديد على بداية الشتاء وعندك الهوايات والباتمان ومثلثات أفضل سعر في كيا مملكة وعندك الشف المخصص لكافة أنواع السيارات للسيارات الصيني ركز معي انسى الاي دي فور اي دي سكس كورولا انسى كل شيء عندك السيارات الصيني اليوم وصلت الرزق الجديد وأفضل سعر في كيا مملكه."
       }
-    },
-    {
-      "ad_id": "1939799254044840",
-      "page_id": "1067526050103605",
-      "page_name": "غازي الزعبي لزينة و كهرباء السيارات",
-      "ad_body": "⚡❄️ معك سيارة كهربائية؟ جهّز حالك للشتوية!\n\nبكج الشتاء الكهربائي صار عندنا بـ 7 دنانير بس! 🔥\n\n🔥 دفاية على ولاعة السيارة\n💨 بخاخ Anti-Fog لمنع تكثّف الضباب على الزجاج\n\nكل هاد ببكج واحد وبسعر 7 دنانير!\n\n📍 معرض رقم 1: شارع الحرية – بالقرب من دوار الحويان\n📍 معرض رقم 2: شارع الجامعة الأردنية – بعد جريدة الدستور\n📞 064206337 | 0782011180\n\n#سيارات_كهربائية #سيارات #شتاء #عروض #اكسسوارات_سيارات",
-      "ad_title": "‎غازي الزعبي لزينة و اكسسوارات السيارات‎ (@ghazialzoubi.jo) • Instagram photos and videos",
-      "start_date": "2026-12-13",
-      "is_active": "TRUE",
-      "format": "CAROUSEL",
-      "media_type": "image",
-      "platforms": "INSTAGRAM",
-      "cta": "زيارة الملف الشخصي على Instagram",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1939799254044840",
-      "video_url": "",
-      "image_url": "https://scontent.famm9-1.fna.fbcdn.net/v/t39.35426-6/937322230_1501699891930510_356252625627020904_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_eui2=AeFHIZ1-I-LqTKhhYHg5mQfJQHGnbVK-OAZAcadtUr44Buy2b4e3W5ScgXMmLe-v7eh-JwyNG-SWDGI7d9UALHjz&_nc_ohc=OCMQJMClK8oQ7kNvwFtRLFx&_nc_oc=AdqZS7mf6LzGtQhYSoVVao68YVDUBR58sLkEGJbMCC2evGHTvrWwO5H2ldEHF3x8XF4&_nc_zt=14&_nc_ht=scontent.famm9-1.fna&_nc_gid=0h_krfAs6s0P7hGvq9Nakw&_nc_ss=7b3a8&oh=00_AQWmwXctUjnw1pLfOQSnbMmHV_CndL8aX482b9jHxIZrfg&oe=6B256599 | https://scontent.famm9-1.fna.fbcdn.net/v/t39.35426-6/937258434_29669681845994707_3586170864875379677_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_eui2=AeFkO6GkLe1efCtRzu_J_j1IshHeWHbIz3-yEd5YdsjPf-pnefI2f2xcsPzW3GPU0d7-CEKN2TmXE5HSnAM3YK_5&_nc_ohc=KwQ092PnNgYQ7kNvwFwCkMf&_nc_oc=AdqtoUcMTk83UKJk1cFF2vd7As7RPc8hp5_BsplxJP7REsqzqwBQSY8Y6y9ivXHyyY4&_nc_zt=14&_nc_ht=scontent.famm9-1.fna&_nc_gid=0h_krfAs6s0P7hGvq9Nakw&_nc_ss=7b3a8&oh=00_AQVTGRWq_BFjw2LvJBg0HoPzseGzU7Jj7LUdGmqp7eo-hg&oe=6B256B1E"
     },
     {
       "ad_id": "1734045658332682",
@@ -331,7 +513,23 @@
       "cta": "إرسال رسالة",
       "ad_url": "https://www.facebook.com/ads/library/?id=1734045658332682",
       "video_url": "",
-      "image_url": "https://scontent.famm9-1.fna.fbcdn.net/v/t39.35426-6/936173218_1356876576506811_9128067927896954195_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_eui2=AeHNOBmH3SLRSqkhFPULPP8zZrWl5kAOrMZmtaXmQA6sxpLxJKW1s19abbAj7Ww_nFQpHx8E8SHGfGh9V2KU3laB&_nc_ohc=oeLPMg8Lrc4Q7kNvwEKts47&_nc_oc=Adrg88D4tm0cmwwAKXkuQdIkNuwPbw5D8473Lu_REjOnQjGQQYTUP__zjs6GgnIDLqU&_nc_zt=14&_nc_ht=scontent.famm9-1.fna&_nc_gid=0h_krfAs6s0P7hGvq9Nakw&_nc_ss=7b3a8&oh=00_AQVcj6RvGYRjpXYi2R15uTQm6l6s7Ujyf7wqKk9wNG-_Vw&oe=6B257637 | https://scontent.famm9-1.fna.fbcdn.net/v/t39.35426-6/931883045_2494617684401111_726132809575138202_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_eui2=AeFDQQhP6iT5O_m13ZMsAsgkY7vrET5bPFlju-sRPls8WcEmVWthj_gQJ5ik2v3Cbwybu00xGfsVf8jII9Ioqs3X&_nc_ohc=MrccNzxstEwQ7kNvwGvCw-2&_nc_oc=Adq6poUtfkaZuxvsJlTCryO8HK8mfbonmGWWU7_yQGRtwNtpo0SS7Sv3AWGhmrqoUrk&_nc_zt=14&_nc_ht=scontent.famm9-1.fna&_nc_gid=0h_krfAs6s0P7hGvq9Nakw&_nc_ss=7b3a8&oh=00_AQVmKiUYQEJ1Zt6h6s70dSKNAgY3K9BIF1sE84HFgGV0Tg&oe=6B255888"
+      "image_url": "https://scontent.famm9-1.fna.fbcdn.net/v/t39.35426-6/936173218_1356876576506811_9128067927896954195_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_eui2=AeHNOBmH3SLRSqkhFPULPP8zZrWl5kAOrMZmtaXmQA6sxpLxJKW1s19abbAj7Ww_nFQpHx8E8SHGfGh9V2KU3laB&_nc_ohc=oeLPMg8Lrc4Q7kNvwEKts47&_nc_oc=Adrg88D4tm0cmwwAKXkuQdIkNuwPbw5D8473Lu_REjOnQjGQQYTUP__zjs6GgnIDLqU&_nc_zt=14&_nc_ht=scontent.famm9-1.fna&_nc_gid=9uSZAQJ1pKXARUJlN59GBQ&_nc_ss=7b3a8&oh=00_AQWiIbyDb3wijemNLUwYPTRTbRR53VtXNHjjXo-M2FOPWw&oe=6B273837 | https://scontent.famm9-1.fna.fbcdn.net/v/t39.35426-6/931883045_2494617684401111_726132809575138202_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_eui2=AeFDQQhP6iT5O_m13ZMsAsgkY7vrET5bPFlju-sRPls8WcEmVWthj_gQJ5ik2v3Cbwybu00xGfsVf8jII9Ioqs3X&_nc_ohc=MrccNzxstEwQ7kNvwGvCw-2&_nc_oc=Adq6poUtfkaZuxvsJlTCryO8HK8mfbonmGWWU7_yQGRtwNtpo0SS7Sv3AWGhmrqoUrk&_nc_zt=14&_nc_ht=scontent.famm9-1.fna&_nc_gid=9uSZAQJ1pKXARUJlN59GBQ&_nc_ss=7b3a8&oh=00_AQV5Osh1etzwd04IaFiVITzoHoKPOHtP0Y41hrXn1wLEnA&oe=6B271A88"
+    },
+    {
+      "ad_id": "1939799254044840",
+      "page_id": "1067526050103605",
+      "page_name": "غازي الزعبي لزينة و كهرباء السيارات",
+      "ad_body": "⚡❄️ معك سيارة كهربائية؟ جهّز حالك للشتوية!\n\nبكج الشتاء الكهربائي صار عندنا بـ 7 دنانير بس! 🔥\n\n🔥 دفاية على ولاعة السيارة\n💨 بخاخ Anti-Fog لمنع تكثّف الضباب على الزجاج\n\nكل هاد ببكج واحد وبسعر 7 دنانير!\n\n📍 معرض رقم 1: شارع الحرية – بالقرب من دوار الحويان\n📍 معرض رقم 2: شارع الجامعة الأردنية – بعد جريدة الدستور\n📞 064206337 | 0782011180\n\n#سيارات_كهربائية #سيارات #شتاء #عروض #اكسسوارات_سيارات",
+      "ad_title": "‎غازي الزعبي لزينة و اكسسوارات السيارات‎ (@ghazialzoubi.jo) • Instagram photos and videos",
+      "start_date": "2026-12-13",
+      "is_active": "TRUE",
+      "format": "CAROUSEL",
+      "media_type": "image",
+      "platforms": "INSTAGRAM",
+      "cta": "زيارة الملف الشخصي على Instagram",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1939799254044840",
+      "video_url": "",
+      "image_url": "https://scontent.famm9-1.fna.fbcdn.net/v/t39.35426-6/937322230_1501699891930510_356252625627020904_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_eui2=AeFHIZ1-I-LqTKhhYHg5mQfJQHGnbVK-OAZAcadtUr44Buy2b4e3W5ScgXMmLe-v7eh-JwyNG-SWDGI7d9UALHjz&_nc_ohc=OCMQJMClK8oQ7kNvwFtRLFx&_nc_oc=AdqZS7mf6LzGtQhYSoVVao68YVDUBR58sLkEGJbMCC2evGHTvrWwO5H2ldEHF3x8XF4&_nc_zt=14&_nc_ht=scontent.famm9-1.fna&_nc_gid=9uSZAQJ1pKXARUJlN59GBQ&_nc_ss=7b3a8&oh=00_AQUrR86D5L7NyfYP7LqVcCXK1MHeWfk_cFqXXk7NnKMdhw&oe=6B272799 | https://scontent.famm9-1.fna.fbcdn.net/v/t39.35426-6/937258434_29669681845994707_3586170864875379677_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_eui2=AeFkO6GkLe1efCtRzu_J_j1IshHeWHbIz3-yEd5YdsjPf-pnefI2f2xcsPzW3GPU0d7-CEKN2TmXE5HSnAM3YK_5&_nc_ohc=S7f_2yBXutYQ7kNvwGjZ70d&_nc_oc=Adoatq4FfThPHI6JGO_WNxovMU679knWhvR5EXjJzffjT0mBXQ3HMarwH-0P6hgfwNE&_nc_zt=14&_nc_ht=scontent.famm9-1.fna&_nc_gid=9uSZAQJ1pKXARUJlN59GBQ&_nc_ss=7b3a8&oh=00_AQXLtJ2Nt5IbxylvBW5KColEdopucGOmJhdT3Dcofs0c8g&oe=6B272D1E"
     },
     {
       "ad_id": "29591308660520234",
@@ -346,7 +544,7 @@
       "platforms": "FACEBOOK | INSTAGRAM",
       "cta": "إرسال رسالة",
       "ad_url": "https://www.facebook.com/ads/library/?id=29591308660520234",
-      "video_url": "https://scontent.fadj1-1.fna.fbcdn.net/o1/v/t2/f2/m367/AQPMBK6iMmvsiX2ipZlbSU6ObqjoZS6qzB57KZD-QxRVlultQZHepPF1m4OYD3GFTQZd7CxymULqGTC5QXTf5RzCaArlHnXynZ9gC69EhA.mp4?_nc_cat=103&_nc_oc=Adoq0Mzvz4tOifsOyqhEjMX_Bcxo0zQZ83csWVfoZMVP9fJCYY9IbsLPLjmdot-Xcso&_nc_sid=ef5aa3&_nc_ht=scontent.fadj1-1.fna.fbcdn.net&_nc_ohc=vWf_2riIggwQ7kNvwH7NvMm&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxNjgzMjM4NzUwNTE0OTk0LCJhc3NldF9hZ2VfZGF5cyI6MCwidmlfdXNlY2FzZV9pZCI6MTIzNzQsImR1cmF0aW9uX3MiOjQyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=0h_krfAs6s0P7hGvq9Nakw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeFUiTZq-2DPviWaQ2IR-vFVzCGW6l65mTzMIZbqXrmZPDFOLeBpA3jjyI7uhW7afvWsyeTQzwYn3pkUOu3dMkGz&_nc_enc=U5rEdZI_eI3urGhUKsG-nr9-5pftjLG09H6lmDlaiIz9qJHELLsno3QYJUHHZpG0dZ047HW5qcOMlbm97G0p-ZKU6AbFNOCyYCC5Nr9DaPb092LWCNFWaytnXK4&oh=00_AQWC3J26iCD9ainsuX1_5Ww_eC3kf0ZI1fieAGd2QmSxNw&oe=6B258967",
+      "video_url": "https://scontent.fadj1-1.fna.fbcdn.net/o1/v/t2/f2/m367/AQPMBK6iMmvsiX2ipZlbSU6ObqjoZS6qzB57KZD-QxRVlultQZHepPF1m4OYD3GFTQZd7CxymULqGTC5QXTf5RzCaArlHnXynZ9gC69EhA.mp4?_nc_cat=103&_nc_oc=Adoq0Mzvz4tOifsOyqhEjMX_Bcxo0zQZ83csWVfoZMVP9fJCYY9IbsLPLjmdot-Xcso&_nc_sid=ef5aa3&_nc_ht=scontent.fadj1-1.fna.fbcdn.net&_nc_ohc=vWf_2riIggwQ7kNvwH7NvMm&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxNjgzMjM4NzUwNTE0OTk0LCJhc3NldF9hZ2VfZGF5cyI6MSwidmlfdXNlY2FzZV9pZCI6MTIzNzQsImR1cmF0aW9uX3MiOjQyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=9uSZAQJ1pKXARUJlN59GBQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeFUiTZq-2DPviWaQ2IR-vFVzCGW6l65mTzMIZbqXrmZPDFOLeBpA3jjyI7uhW7afvWsyeTQzwYn3pkUOu3dMkGz&_nc_enc=U8AC_0oqGgWNt3ZoHhw1DwT_jg2X5DXWuo2X0aHKBngM04bmzLc3IWryDbjs4L5XIvXCMuZZUpTCx-3coYKxMVnVaOC6LKujnsRcLI0fAJeXSMyVK7MyELAweAY&oh=00_AQVZ3TYAnQRLkJECq6wHGmr1f6YNXvya0P1_yWDrqw0W5g&oe=6B271327",
       "image_url": "",
       "analysis_status": "success",
       "video_analysis": {
@@ -356,6 +554,70 @@
         "summary": "### 2. ملخص استراتيجي للمحتوى:\n\n* **استراتيجية الجذب:** الاعتماد على \"الوجوه المألوفة\" (صناع المحتوى) لإضفاء الموثوقية والحماس على العروض الترويجية.\n* **تكتيك \"الإيقاع السريع\":** استخدام التنقل السريع بين المنتجات مع تكرار عبارة تحفيزية (\"روح!\") لكسر الملل والحفاظ على تركيز المشاهد.\n* **هندسة العرض:** تقديم قائمة عروض واضحة تتضمن (السعر + الخدمة المضافة \"التركيب\") لتقليل التردد لدى العميل عند اتخاذ قرار الشراء.\n* **وضوح \"نقطة الألم\":** التركيز على أن التركيب مشمول بالسعر، وهو أمر حيوي جداً في عالم إكسسوارات السيارات لزيادة جاذبية العرض.\n* **تحديد النطاق:** حصر العروض في أيام محددة (الأحد إلى الأربعاء) لخلق شعور بـ \"الاستعجال\" (FOMO) ودفع العميل للزيارة فوراً.\n* **دعوة واضحة للعمل (CTA):** تحديد المواقع الجغرافية للفروع بدقة في نهاية الفيديو لضمان تحويل المشاهدة إلى زيارة فعلية.",
         "transcript": "التفريغ النصي للفيديو:\n\n* **المتحدث 1:** لما تشوفني أنا وتامر طالعين بالفيديو اعرف إنه العروض جداً قوية. أحد، اثنين، ثلاثة، أربعاء.. أقوى سلسلة عروض، خليك معي لنهاية الفيديو عشان تشوفها.\n* **المتحدث 1:** وأمن السنتر فتحة وإغلاق بس بـ 8 دنانير وشامل التركيب. روح!\n* **المتحدث 2:** أكثر من 65 واط فعلي، فقط 7 دنانير شامل أجور التركيب ما عدا قياس H4 و S13. روح!\n* **المتحدث 2:** وفرش السبورت، 15 دينار شامل أجور التركيب تلبيس الأحزمة والبطانة جاهزة، فقط 15 دينار. روح!\n* **المتحدث 1:** سماعات الـ AG، تويتر منها وفيها زي ما أنت شايف، 800 واط وبس بـ 10 دنانير وشامل التركيب. روح!\n* **المتحدث 2:** شامل أجور التركيب فقط 7 دنانير حساسات خلفية.\n* **المتحدث 1:** وبعد ما حكينا لكم كل هاي العروض، صار لازم نحكي لكم إحنا وين متوفرين.\n* **المتحدث 2:** فرع شارع الحرية أو فرع شارع الجامعة، أحد، اثنين، ثلاثة، أربعاء. سلام.\n\n---"
       }
+    },
+    {
+      "ad_id": "995287550072142",
+      "page_id": "1067526050103605",
+      "page_name": "غازي الزعبي لزينة و كهرباء السيارات",
+      "ad_body": "🔥 عروض الأسبوع وصلت عند معارض غازي الزعبي!\n\nجهّز سيارتك واستفيد من أقوى العروض على منتجات وإكسسوارات السيارات بأسعار مميزة 😍🚗\n\n📅 العروض سارية من الأحد 13/12 ولغاية الأربعاء 16/12/2026 فقط.\n\n📍 زورونا في أحد فروعنا:\n\n* معرض الحرية – قرب دوار الحويان.\n* معرض الجامعة الأردنية – بعد جريدة الدستور.\n\n📞 للاستفسار والطلب:\n064206337\n0782011180\n\n⏳ لا تأجل، العروض بتنتهي الأربعاء!",
+      "ad_title": "",
+      "start_date": "2026-12-14",
+      "is_active": "TRUE",
+      "format": "MULTI_IMAGES",
+      "media_type": "image",
+      "platforms": "FACEBOOK | INSTAGRAM",
+      "cta": "إرسال رسالة",
+      "ad_url": "https://www.facebook.com/ads/library/?id=995287550072142",
+      "video_url": "",
+      "image_url": "https://scontent.famm2-3.fna.fbcdn.net/v/t39.35426-6/939768597_1032742955899764_6289268777790297642_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_eui2=AeGmxyWW4iOH6AVljbcut9V8U46OX8b1q2FTjo5fxvWrYSGfjR2HcgElqC3Xyv9ix4pkcPF69WFBtkWoF5qTTTsI&_nc_ohc=oK3cGwZ_8ZUQ7kNvwFYF838&_nc_oc=AdpoCAi9EOH11wpACd8zwp7nkRND8WFcGM2BwFtA8cl2EGG-ksLMGkMWYQDQohJhFLE&_nc_zt=14&_nc_ht=scontent.famm2-3.fna&_nc_gid=9uSZAQJ1pKXARUJlN59GBQ&_nc_ss=7b3a8&oh=00_AQUOoD8c3s0TGvCMrEs1oN3Ih6aGWGqca_uqcDG3hJ_YBg&oe=6B2732D7 | https://scontent.fadj1-1.fna.fbcdn.net/v/t39.35426-6/939706328_1166356529653527_8391032638220092233_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_eui2=AeE1IS1PF6u3XfEPW6TIyTh7tIeplTjUzkq0h6mVONTOSgpux-dx-68WU4Ir1sQHvwIno6Lb_RtjXfnqSYULTn7u&_nc_ohc=GyvzqwHIwA4Q7kNvwFkb9vX&_nc_oc=AdpjeAF5erPAO7ZvAc4AxWdOTDzaOEGU2xaqcyCyOFzoIBUa5hpk0MnfNNXVCxa4bQc&_nc_zt=14&_nc_ht=scontent.fadj1-1.fna&_nc_gid=9uSZAQJ1pKXARUJlN59GBQ&_nc_ss=7b3a8&oh=00_AQXF60SAmLFtxutP1gqpJs5AEPV83V4_DveDZ1cHN1lp1Q&oe=6B2727D8 | https://scontent.famm12-1.fna.fbcdn.net/v/t39.35426-6/939674016_1214923700962674_2061811391915797319_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_eui2=AeEF30M6B078FC2gB5IQI4Oomici3IHCE9eaJyLcgcIT1yPNlJlzRDIyCTtXa-yqiPd2rlOgxyUb7pD-llb9ndDz&_nc_ohc=OwX_Zg49Qk8Q7kNvwHHaTTW&_nc_oc=AdqzrmZxSDvgKjvBVVYWJaivGym0IvvO4fzR1PSERAbve0TsTlktrZKN5HB0ARZSMzI&_nc_zt=14&_nc_ht=scontent.famm12-1.fna&_nc_gid=9uSZAQJ1pKXARUJlN59GBQ&_nc_ss=7b3a8&oh=00_AQX2uh26lmbOeHdrEuVbhuQe3RwtophnFCQVy_yhVUDTnw&oe=6B2705D2 | https://scontent.famm9-1.fna.fbcdn.net/v/t39.35426-6/939641314_2355149648577869_2066510994934485827_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_eui2=AeHP7norNgAKXW8Jxoyv6MCQzj1h9GscqXTOPWH0axypdIn8mLIsrvEZmAP2TaTMRGz4ksmLekpyziPEWhvsPg8l&_nc_ohc=gzTEP51NFQsQ7kNvwEkhqMk&_nc_oc=AdomX_wkMHArWdW1kwRaoMI3a9XYAFpSubD0c_52rPMlL_ezxAlJXCWZWfmSz5-Z4-c&_nc_zt=14&_nc_ht=scontent.famm9-1.fna&_nc_gid=9uSZAQJ1pKXARUJlN59GBQ&_nc_ss=7b3a8&oh=00_AQX-fGJQOb17DC_d4m62gICoK94jNePSUx-lOM7IItQwrA&oe=6B2707F2 | https://scontent.famm9-1.fna.fbcdn.net/v/t39.35426-6/939673901_2184393992468410_6398953245986601953_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_eui2=AeHqz9gDvFuvRf_b6D58LRDek6NYZ1Craq2To1hnUKtqrVp7fq7_dTCO6BgvBY3sErUaThRk4m7jXUJ7751QTeEE&_nc_ohc=2nB4NC4xq6EQ7kNvwG9AnGT&_nc_oc=AdqxCK0ymztEnSoDEcMbVixBbb9fJ4Jd6dpL67LzSEnMZJlrWZ4qP2e4j3OleuUbM1o&_nc_zt=14&_nc_ht=scontent.famm9-1.fna&_nc_gid=9uSZAQJ1pKXARUJlN59GBQ&_nc_ss=7b3a8&oh=00_AQWACEweQeNRxKVzvuxtCrfI25Mu-Y9yarRyhI8U5PLdoA&oe=6B271366 | https://scontent.fadj1-1.fna.fbcdn.net/v/t39.35426-6/939673920_993214570241141_3185028164792995428_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_eui2=AeGQ9yIDgfwunW8L5eEXZl3_2iO1MpXUqFzaI7UyldSoXJ8UjtKkLvKoaeelQwH2AG1hJPqgHbgkUVhCQAGDSfJR&_nc_ohc=1HaSS-MLdFcQ7kNvwG2f896&_nc_oc=AdpRckc_h8nkaZngJs3QN6rqESEu83TpKWuAEgVMzIxZKZFGTbtyb2OXpnY5O5MWxwY&_nc_zt=14&_nc_ht=scontent.fadj1-1.fna&_nc_gid=9uSZAQJ1pKXARUJlN59GBQ&_nc_ss=7b3a8&oh=00_AQUHP7zeWal4-RIHRJP3cCyvMpHrVLtJYhXoKL3ECZNmYA&oe=6B273772 | https://scontent.famm12-1.fna.fbcdn.net/v/t39.35426-6/939740164_2692920094501730_7335820717805648920_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_eui2=AeHlLrh_Tq4Pi4liZhrErCTdY08frONiJd1jTx-s42Il3bpVEq6QajiUCiF5ySG9uH8AJ4jqJyK-Y9NuwkH1Ffnm&_nc_ohc=WIqqPI6V41YQ7kNvwGt1qOT&_nc_oc=AdowEX5bC_xXMYFOb_ktd56ebDiIEXOio_QqLpRCmjXdd7P9wP8WM8xMnJFVfGXFldc&_nc_zt=14&_nc_ht=scontent.famm12-1.fna&_nc_gid=9uSZAQJ1pKXARUJlN59GBQ&_nc_ss=7b3a8&oh=00_AQXQqyCWExL_gUNMdFtTzNkaw4Ca3f73rm0VbmHDuH1M8Q&oe=6B273D46"
+    },
+    {
+      "ad_id": "4523922884541587",
+      "page_id": "1067526050103605",
+      "page_name": "غازي الزعبي لزينة و كهرباء السيارات",
+      "ad_body": "فرش السبورت الرياضي صار بس ب 15 دينار 🤯",
+      "ad_title": "",
+      "start_date": "2026-12-15",
+      "is_active": "TRUE",
+      "format": "VIDEO",
+      "media_type": "video",
+      "platforms": "INSTAGRAM",
+      "cta": "زيارة الملف الشخصي على Instagram",
+      "ad_url": "https://www.facebook.com/ads/library/?id=4523922884541587",
+      "video_url": "https://scontent.famm9-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQNRBRDE28oEX4K6yub9mlJcwCqX-aUVbjEIjKt5KYglzhIb40tzFkeWehKwTTuR_aqOP9HWG1traCIkCkB6lq0iu_WACHUs2b1hzD5YqEILbw.mp4?_nc_cat=111&_nc_oc=Adry9wtpbVbqmn8S3gn_zEAX6wrog0k5vcYH56VBi6mO6N0-VnEbIdQ5pgCdCYuREN8&_nc_sid=b66105&_nc_ht=scontent.famm9-1.fna.fbcdn.net&_nc_ohc=OjzsOoa2c30Q7kNvwETEK3L&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0NjY3NzkxMjU2MDQ5OTMsImFzc2V0X2FnZV9kYXlzIjoxLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MjQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=2d2f58d009b75e4&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC85OTQ1MjBBRjUyQzQ0QTA1QTc0QzMzQUY3MDg5NDNCNV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzZEODJFNEYxMDJCMDRCRkRCMzdCRDA4NkMzNDgxNUY3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaCiveL5IGbBRUCKAJDMywXQDj3S8an754YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=9uSZAQJ1pKXARUJlN59GBQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeGJQE1_4z3MJd0irdfs4hsCLb6r6w21QCwtvqvrDbVALKODsgLJywUq0R2pW6VzIp9HCn1fM3uOE9UcOZeXcyaX&_nc_enc=U4o-ZtkeWQTOuKOJX4u_vozC7K4CnU2pnd7eHGQD6hnuND4H19PxMyX7-5QQ2ApVBaFk6eALaQ0hGAPfHe0k9l5iG3lzButT-oIrbWb1hEjrw9AOMHtArZJkeDo&oh=00_AQWmVZKqj6ikixKXy7m29dnPghBDfBvmGyqrUmPJFYTTeQ&oe=6B272361",
+      "image_url": ""
+    },
+    {
+      "ad_id": "1893265305197200",
+      "page_id": "1067526050103605",
+      "page_name": "غازي الزعبي لزينة و كهرباء السيارات",
+      "ad_body": "🚘🔥 كل ما بتحتاجه لسيارتك بتلاقيه عند محلات غازي الزعبي!\n\nمتوفر [عرض الشتاء الكهربائي] بأفضل الخيارات، لتجهيز سيارتك بكل اللي بتحتاجه 😍\n\n📍 فروعنا:\n▪️ شارع الجامعة\n▪️ شارع الحرية\n\nغازي الزعبي لزينة وإكسسوارات السيارات 🚗\n\n#غازي_الزعبي #زينة_واكسسوارات_السيارات #عمان #اكسسوارات_سيارات",
+      "ad_title": "",
+      "start_date": "2026-12-15",
+      "is_active": "TRUE",
+      "format": "VIDEO",
+      "media_type": "video",
+      "platforms": "INSTAGRAM",
+      "cta": "زيارة الملف الشخصي على Instagram",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1893265305197200",
+      "video_url": "https://scontent.famm12-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQPg0SuP4yfA4rdAxFtIu2fG9LvmTO0_b-8Nd40ufJZ1vhKWuxuEQtaUbSUFafbMSv1MmUU5rvB6xGwRjaMe8K7zErLu4BPX6NTmPqYqN2HjnA.mp4?_nc_cat=103&_nc_oc=Adp1mlOaZCOMNevb6uZBNiluhNcIpEW26WBhbAblzTEWPeiCptz0LSJAiIcFOv8nQCY&_nc_sid=b66105&_nc_ht=scontent.famm12-1.fna.fbcdn.net&_nc_ohc=vwkWcS9xDckQ7kNvwGQhKJi&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI0MTcxNDIwMzU3ODU0OTEsImFzc2V0X2FnZV9kYXlzIjoxLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MjAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=8fada6b3b52c3457&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zRUI5NUJDRjdGQjk0MUM3QkMyMzkwMDc5NUQyNTYwMF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzUyODQzQkUyRDE4QzQ2M0FCRDJCRjU4RjYzOTQzRDlFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACamnNHGl5jLCBUCKAJDMywXQDRdsi0OVgQYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=9uSZAQJ1pKXARUJlN59GBQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeHGiLEDJyehczIBu8mfxFNmPCaKcaYx5_08JopxpjHn_Th2lbrZTe9w2q5qG8WFaSPpN81kKpiiHQnfcKdzKWpr&_nc_enc=Uyc6vt-kh_GMaBtervZbp3C0aS3qOTOq-1LNBUtAcpp4AuXYtDio5-9J_mPMsCeC4cUR0TW4s0fSRrH9AiRffLiUp0lnx4dqRbeRx9WdfrbVGTKAF7ll2-RM1Y0&oh=00_AQW9ve6u-7zfrg0tDM1kPj1FxDokzR03TZEr7x78t5LbaQ&oe=6B27358D",
+      "image_url": ""
+    },
+    {
+      "ad_id": "1526673719380950",
+      "page_id": "1067526050103605",
+      "page_name": "غازي الزعبي لزينة و كهرباء السيارات",
+      "ad_body": "أقوى سلسلة عروض على مستوى المملكة 😎",
+      "ad_title": "",
+      "start_date": "2026-12-15",
+      "is_active": "TRUE",
+      "format": "VIDEO",
+      "media_type": "video",
+      "platforms": "INSTAGRAM",
+      "cta": "زيارة الملف الشخصي على Instagram",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1526673719380950",
+      "video_url": "https://scontent.fadj1-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQM93U2XfCpdBqAwDBc42cG2b4_CQDz2cp6MlSRzVzTMd1njfpkwyR9yPh0mvvDZEnzjdKH3Nlz0em5YH-c1LqUQHqXrpatHH49yO_La8te87g.mp4?_nc_cat=101&_nc_oc=AdqRQukxGmxHkQiYn6wt_bhuc-f-Bt3MGGqqg9csVGy0HWFMUyLF9_bWAs3yZmP-9jQ&_nc_sid=b66105&_nc_ht=scontent.fadj1-1.fna.fbcdn.net&_nc_ohc=Xn638wfa-NsQ7kNvwHswORX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0NDA5NDA2MzExMjI2NTUsImFzc2V0X2FnZV9kYXlzIjoxLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NDIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=2db0d82282557f2c&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC84QzM3RkQwNjU2RUY0MkE1OEIxOTk5OEZGMzQxNzM0MV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50Lzc4RENGMDZFQjBBQTQzOUM4NUM0NkIyMUY5QTZDQjZCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa-i6-n5KGPBRUCKAJDMywXQEVd0vGp--cYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=9uSZAQJ1pKXARUJlN59GBQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeF7GtItTUpsn1BLWs9QY45WUiPYas924fFSI9hqz3bh8cbriZ_-0uLPMLZ-YTSJ2zLzKDx-zRFX3kyXL0JNZ1K3&_nc_enc=U22ITD1GcnBgfJ1b5Wn6LsW5-wwR5K35F-biyRUsU1u7TAAHnToHsYr3DpOyGkGwasoMJFpu2PLZlF8KT_L2Vtvfr4_CCpJLULp5JzIb5Eb9hZFWfj6Mbsim8SU&oh=00_AQXkMdc1yLs-WzdTvdByNJUhJWyGyqEN2cKnAgHOrGB7_w&oe=6B27305B",
+      "image_url": ""
     }
   ]
 }
