@@ -2,7 +2,7 @@
   "scan_date": "2026-12-15",
   "total_ads": 28,
   "total_video_ads": 23,
-  "analyzed_video_ads": 20,
+  "analyzed_video_ads": 21,
   "failed_video_ads": 0,
   "competitors": [
     {
@@ -451,11 +451,11 @@
       "image_url": "",
       "analysis_status": "success",
       "video_analysis": {
-        "transcript": "التفريغ النصي\n\"هذا الفيديو حصراً لجماعة الإي جولف، إذا ما بتعرف إن الإي جولف عاملك خطين للسماعات اللي ورا، يعني إحنا بنعرف إنه ما عليها سماعات خلفية، لكن شركة جولف عاملتلك خطين عشان إنت تقدر تضيف سماعتين، مش تشبكلي إياهم مع الأماميات ويطلع نفس الآر إم إس ونفس الواط وصوت يعطيك العافية مش حلو، كل التشكيلة الجميلة من سماعات الالترا سونيك، الوحيدة اللي عليها كفالة سنة بالأردن موجودة داخل محلات الربيع، وبنستقبلكم بأي فرع المدينة، محطة إربد، وحرية، ويعطيكم العافية وسلام.\"",
-        "summary": "### 2. الملخص الاستراتيجي\n*   **استهداف الجمهور (Niche Marketing):** يركز الفيديو على فئة محددة جداً وهم مالكو سيارات \"فولكس فاجن إي جولف\"، مما يزيد من فرص التفاعل والتحويل.\n*   **تحديد المشكلة والحل (Problem-Solution):** يعالج الفيديو نقطة ضعف معروفة في طراز السيارة (نقص السماعات الخلفية) ويقدم حلاً تقنياً احترافياً يضمن جودة الصوت وتجنب أخطاء التركيب الشائعة.\n*   **بناء الثقة (Authority Building):** استخدام \"كفالة سنة\" كعنصر حاسم لتعزيز الثقة في المنتج (سماعات ألترا سونيك) وجذب العملاء الذين يخشون من تعديلات الكهرباء في السيارات الحديثة.\n*   **توجيه مباشر (Call to Action):** إنهاء الفيديو بتوجيه واضح للمواقع الجغرافية للفروع، مما يسهل على العميل اتخاذ خطوة الزيارة الفعلية للمحل.",
+        "confidence": "normal",
         "processing_method": "gemini_video",
         "result_type": "video_understanding",
-        "confidence": "normal"
+        "summary": "### 2. الملخص الاستراتيجي\n*   **استهداف الجمهور (Niche Marketing):** يركز الفيديو على فئة محددة جداً وهم مالكو سيارات \"فولكس فاجن إي جولف\"، مما يزيد من فرص التفاعل والتحويل.\n*   **تحديد المشكلة والحل (Problem-Solution):** يعالج الفيديو نقطة ضعف معروفة في طراز السيارة (نقص السماعات الخلفية) ويقدم حلاً تقنياً احترافياً يضمن جودة الصوت وتجنب أخطاء التركيب الشائعة.\n*   **بناء الثقة (Authority Building):** استخدام \"كفالة سنة\" كعنصر حاسم لتعزيز الثقة في المنتج (سماعات ألترا سونيك) وجذب العملاء الذين يخشون من تعديلات الكهرباء في السيارات الحديثة.\n*   **توجيه مباشر (Call to Action):** إنهاء الفيديو بتوجيه واضح للمواقع الجغرافية للفروع، مما يسهل على العميل اتخاذ خطوة الزيارة الفعلية للمحل.",
+        "transcript": "التفريغ النصي\n\"هذا الفيديو حصراً لجماعة الإي جولف، إذا ما بتعرف إن الإي جولف عاملك خطين للسماعات اللي ورا، يعني إحنا بنعرف إنه ما عليها سماعات خلفية، لكن شركة جولف عاملتلك خطين عشان إنت تقدر تضيف سماعتين، مش تشبكلي إياهم مع الأماميات ويطلع نفس الآر إم إس ونفس الواط وصوت يعطيك العافية مش حلو، كل التشكيلة الجميلة من سماعات الالترا سونيك، الوحيدة اللي عليها كفالة سنة بالأردن موجودة داخل محلات الربيع، وبنستقبلكم بأي فرع المدينة، محطة إربد، وحرية، ويعطيكم العافية وسلام.\""
       }
     },
     {
@@ -616,7 +616,15 @@
       "cta": "زيارة الملف الشخصي على Instagram",
       "ad_url": "https://www.facebook.com/ads/library/?id=4523922884541587",
       "video_url": "https://scontent.famm9-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQNRBRDE28oEX4K6yub9mlJcwCqX-aUVbjEIjKt5KYglzhIb40tzFkeWehKwTTuR_aqOP9HWG1traCIkCkB6lq0iu_WACHUs2b1hzD5YqEILbw.mp4?_nc_cat=111&_nc_oc=Adry9wtpbVbqmn8S3gn_zEAX6wrog0k5vcYH56VBi6mO6N0-VnEbIdQ5pgCdCYuREN8&_nc_sid=b66105&_nc_ht=scontent.famm9-1.fna.fbcdn.net&_nc_ohc=OjzsOoa2c30Q7kNvwETEK3L&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0NjY3NzkxMjU2MDQ5OTMsImFzc2V0X2FnZV9kYXlzIjoxLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MjQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=2d2f58d009b75e4&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC85OTQ1MjBBRjUyQzQ0QTA1QTc0QzMzQUY3MDg5NDNCNV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzZEODJFNEYxMDJCMDRCRkRCMzdCRDA4NkMzNDgxNUY3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaCiveL5IGbBRUCKAJDMywXQDj3S8an754YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=9uSZAQJ1pKXARUJlN59GBQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeGJQE1_4z3MJd0irdfs4hsCLb6r6w21QCwtvqvrDbVALKODsgLJywUq0R2pW6VzIp9HCn1fM3uOE9UcOZeXcyaX&_nc_enc=U4o-ZtkeWQTOuKOJX4u_vozC7K4CnU2pnd7eHGQD6hnuND4H19PxMyX7-5QQ2ApVBaFk6eALaQ0hGAPfHe0k9l5iG3lzButT-oIrbWb1hEjrw9AOMHtArZJkeDo&oh=00_AQWmVZKqj6ikixKXy7m29dnPghBDfBvmGyqrUmPJFYTTeQ&oe=6B272361",
-      "image_url": ""
+      "image_url": "",
+      "analysis_status": "success",
+      "video_analysis": {
+        "transcript": "بصفتي محللاً للمحتوى، أقدم لك التحليل التالي للفيديو:\n\n التفريغ النصي للفيديو:\n\n\"وبس بخمسطاشر دينار، فرش السبورت اللي بيركب عندك 100% لجميع أنواع السيارات، فقط 15 دينار، شامل أجور التركيب، مع طارة جاهزة لتركب عندك 100%، وتلبيسة الأحزمة بلون الفرش، وأكتر من لون وأكتر من شكل توفر من داخل معرض غازي الزعبي. وهذا العرض طلع من فرع شارع الحرية، ويتوزع لباقي الأفرع، فرع شارع الحرية دوار حمايدة 100 متر إيدك اليمين، لا تنسى فرعنا التاني شارع الجامعة بعد جريدة الدستور مقابل فندق الفنار، سلام.\"\n\n---",
+        "summary": "### 2. الملخص الاستراتيجي:\n\n*   **العرض الترويجي:** جذب الانتباه عبر عرض \"حزمة شاملة\" (فرش سيارة + طارة + تلبيسة أحزمة) بسعر منافس جداً (15 دينار) يتضمن التركيب.\n*   **عامل الثقة:** تأكيد مطابقة المنتج بنسبة 100% لجميع أنواع السيارات، مما يقلل من مخاوف العميل بشأن التوافق.\n*   **استراتيجية التوسع:** استغلال العرض لزيادة التردد على فروع مختلفة (شارع الحرية وشارع الجامعة)، مع توضيح دقيق لمواقع الفروع باستخدام معالم معروفة في المنطقة.\n*   **التسويق التحفيزي:** استخدام لغة حماسية مباشرة، وربط \"التوفر بمختلف الأشكال والألوان\" بخلق شعور بالخيار والتجديد للعميل.\n*   **الخلاصة:** الفيديو يتبع أسلوب \"التسويق السريع\" الذي يركز على إظهار القيمة مقابل السعر (Value for Money) لدفع العميل لاتخاذ قرار الشراء فورياً.",
+        "processing_method": "gemini_video",
+        "result_type": "video_understanding",
+        "confidence": "normal"
+      }
     },
     {
       "ad_id": "1893265305197200",
