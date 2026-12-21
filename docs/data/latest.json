@@ -2,7 +2,7 @@
   "scan_date": "2026-12-21",
   "total_ads": 31,
   "total_video_ads": 28,
-  "analyzed_video_ads": 21,
+  "analyzed_video_ads": 22,
   "failed_video_ads": 3,
   "competitors": [
     {
@@ -418,7 +418,15 @@
       "cta": "اتصال الآن",
       "ad_url": "https://www.facebook.com/ads/library/?id=1369894018522392",
       "video_url": "https://scontent.famm9-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQPfXljZjLpQsymb5baQH5TfEtkVYRMDf_0XWCraQRP63MXmRUeUyLtmD70qT9jAG3YCc-ngwIyHmnI2nHssILSEJ5r3bVrxCZlHPeWZt2LLEg.mp4?_nc_cat=100&_nc_oc=AdqJWpGWplAeHDDqCN7f4bXGfKrq1oMRpmARB2OPNYvM4fmYWBb5HKV--eozSlWRbvc&_nc_sid=b66105&_nc_ht=scontent.famm9-1.fna.fbcdn.net&_nc_ohc=8o85VzhcSX0Q7kNvwFtEKk0&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI2ODY5MTY2NjUxMTY1NDksImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMjM3MywiZHVyYXRpb25fcyI6NDAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=b160501b6e3d285b&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC80MkJGQ0U0ODhBQzI0OTQxQkUzMUU4Q0IzMkRCNjY0Ml9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzI0QzdFNkQxNTgzMDRBNTNCOTJDQzRDNjYwRUJCOEFCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaKnuyVke_FCRUCKAJDMywXQEQVP3ztkWgYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=H0EVW5YuGFRRsO1dJaIVcQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeGZN-0yaIcDpC_SixTr-HE5ACwXonw3QkMALBeifDdCQwo650fAkuDrlDQBOL7uuhcS-PQeWWx4u4dn1zIoxFV_&_nc_enc=U19fkMVQ1VcztlYPkAoLfYVFIvvl5Pe7VAuKVF25yvOecX3xJWhFvt23pkwJGLwKqWg_pLAx3bXqyYBzpeijRoTAHS54laC50gGY0kpwz1XEZuGoJmFTNdYR4QM&oh=00_AQVDHreWbYUYQrzF0XuRtRoxc2lavrWGVdfx0d4xgGaIXQ&oe=6B2EA898",
-      "image_url": ""
+      "image_url": "",
+      "analysis_status": "success",
+      "video_analysis": {
+        "transcript": "إليك تحليل الفيديو من منظور منافس في قطاع إكسسوارات السيارات:\n\n التفريغ النصي للفيديو:\n\n\"ول، تطلع كم شعرة! طبعاً هذا السقف بنشتغل عليه، قاعدين رولز رويس. هاي السيارة اجتنا من فلسطين، كان لون السقف تبعها بيج، حولناه الكانتارا أسود، وهسا بنشتغل عليه ايش؟ رولز رويس. بتقدر تحط أي لون بدك إياه عن طريق التطبيق على التلفون. تعال شوف، شوف ما شاء الله الشغل مية بالمية. طبعاً في ناس بتركب الرولز رويس من غير ما تسلكن، فأنت بتصير الشعرة تسحب لحالها ونصهم بطفو بعد فترة، لا، إحنا بنسلكنه وشغل ستاندر مية بالمية. حبايب قلبي، بأفضل سعر على مستوى المملكة كاملة وبأعلى أنواع الألياف بتركب عندك. وبتشرفونا بفرعنا بمدينة المحطة، طبعاً هذا الفرع الرئيسي مقابل بنك صفوة بشارع المجدلية بعد فرع مدرسة أكسفورد بـ 200 متر، مقابل بنك الصفوة، سلام.\"\n\n---",
+        "summary": "### 2. ملخص استراتيجي ذكي ومكثف:\n\n*   **استهداف النخبة:** التركيز على \"رولز رويس\" كنموذج عمل يعزز من صورة العلامة التجارية كمركز متخصص في الفخامة والتعديلات الدقيقة.\n*   **بناء الثقة (الخبرة التقنية):** التمييز بين العمل \"الاحترافي\" (التسليك) والعمل \"الرديء\" (بدون تسليك) يمنح العميل سبباً مقنعاً لاختيارهم بدلاً من المنافسين الأرخص سعراً.\n*   **عنصر القيمة المضافة:** تسليط الضوء على إمكانية التحكم بالألوان عبر تطبيق الهاتف، مما يربط الخدمة التقليدية بالتقنية الحديثة.\n*   **التسويق المحلي:** توضيح التغيير الجذري (تغيير لون وتلبيس السقف \"الكانتارا\")، مما يثبت أن المركز يقدم خدمة متكاملة وليس مجرد تركيب ألياف ضوئية.\n*   **دعوة واضحة للعمل (CTA):** تحديد الموقع بدقة مع علامات مميزة (بنوك، مدارس) يسهل على العميل الوصول، مع استغلال كلمة \"الفرع الرئيسي\" لتعزيز الموثوقية.\n*   **نقطة ضعف المنافس:** من خلال ذكر أن السعر هو \"الأفضل في المملكة\"، يقطع الطريق على أي منافس يحاول المنافسة بالسعر، ويُجبر المنافس على إعادة تقييم استراتيجيته التسعيرية.",
+        "processing_method": "gemini_video",
+        "result_type": "video_understanding",
+        "confidence": "normal"
+      }
     },
     {
       "ad_id": "1207805504926597",
