@@ -3,7 +3,7 @@
   "total_ads": 31,
   "total_video_ads": 28,
   "analyzed_video_ads": 21,
-  "failed_video_ads": 2,
+  "failed_video_ads": 3,
   "competitors": [
     {
       "name": "الدلال",
@@ -401,7 +401,8 @@
       "cta": "زيارة الملف الشخصي",
       "ad_url": "https://www.facebook.com/ads/library/?id=1936634477500738",
       "video_url": "https://scontent.fadj1-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQN0DMHOCGHokrshJN9UFDatDCyER6dgK4HXPU5Fy_xDSGTMzxAp4K5yXGfxlXExOEnnGpvguYLBlUSXDGCqqVkboqMAEt_iJ-Ap7b06CMDrNg.mp4?_nc_cat=100&_nc_oc=AdoGfGem2DqueEMR7leKmBpsDupYm9HYGS6tD18hkGgJguaU46SVpkikZRpS6IR2m-Y&_nc_sid=b66105&_nc_ht=scontent.fadj1-1.fna.fbcdn.net&_nc_ohc=eiI5T5L0sg0Q7kNvwGGplEB&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3MjE1NzI5NzU5Njk5MjgsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMjM3MywiZHVyYXRpb25fcyI6NzgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=2cfbace1a9a87500&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9BQkZDNjY4RDEyREM0NDczODJCNkE5QjAzODU5QkYzRF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzM2NjgzQThERTRBMTRERkM5NTkwNTNDMTVDRkQ0ODAzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaQmoCb3vCOBhUCKAJDMywXQFO7tkWhysEYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=H0EVW5YuGFRRsO1dJaIVcQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeH4y4V0VJhEJycBRhsRNQgv-QIIaa6enE35Aghprp6cTTDhxmifb6ghAFwrtZ3Yur76iKLbh0yTNkh2V7Kfo7hc&_nc_enc=U2WXSk2OB1bcTaGsG-T3lJcsePnJZBX4PcxrfNpcW2NEF54Y7n-74Lqp1ZxUX4-oJ9Dwfs0BpYy30gSJGF7Zg93RkSxGei4wId1EcK6Y5Xi7zYxR9U-H8vCLpks&oh=00_AQVCB6--3pOjdgMP_85H8RLPnS0nK9S41Coa8y8kzyzYfQ&oe=6B2EB190",
-      "image_url": ""
+      "image_url": "",
+      "analysis_status": "failed"
     },
     {
       "ad_id": "1369894018522392",
