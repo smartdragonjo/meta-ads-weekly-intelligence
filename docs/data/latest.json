@@ -2,7 +2,7 @@
   "scan_date": "2026-12-25",
   "total_ads": 42,
   "total_video_ads": 39,
-  "analyzed_video_ads": 18,
+  "analyzed_video_ads": 19,
   "failed_video_ads": 1,
   "competitors": [
     {
@@ -166,7 +166,15 @@
       "cta": "أرسِل رسالة",
       "ad_url": "https://www.facebook.com/ads/library/?id=4159401307686744",
       "video_url": "https://scontent.fadj1-1.fna.fbcdn.net/o1/v/t2/f2/m367/AQPbfNqnrKEGC1p97JNb8n4fP7sR--tgM2fYZsA-xZXjx9RHkCQXODuUC_CGNPvKLaw1BpQoP71p0x83lUhDPq2tWHpNlhxluymRLagtnA.mp4?_nc_cat=110&_nc_oc=Adplag0wpaefmuSzAUxi2KpSXReIJsNxOlKn6OjHEdXU1T1fS-3ihWnQD8z2oibyIgg&_nc_sid=ef5aa3&_nc_ht=scontent.fadj1-1.fna.fbcdn.net&_nc_ohc=Ll8HTvGLCAcQ7kNvwFEGwKX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxMTcxOTMxNjE4NzY5NTg0LCJhc3NldF9hZ2VfZGF5cyI6NywidmlfdXNlY2FzZV9pZCI6MTIzNzQsImR1cmF0aW9uX3MiOjM1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=fC8HoG6kB9Q8BJi7BqeSGw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeH_iMTEOtYTPJCEpCNYVzVM8edPXDrjrunx509cOuOu6QxLGeuVB8jtglpnLl5-AFTRoMX3LSQAQpd7kTcnXuTS&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=U77yQQ0k8Iz7PVK8B7XdmVpWZSGx9ftnQXkLVpVvoJUcmlqVDTkrIvT1cEorkkk2GhGBZrcigNe2G56fOIeEV85NWlqUnW5rBqF1zD1S2kH2qXmje8WaBm8o29A&oh=00_AQV165kp0zM7NeV9b4WfCBNBiEbKnwtinXlNSmYkJS9CVg&oe=6B33E97C",
-      "image_url": ""
+      "image_url": "",
+      "analysis_status": "success",
+      "video_analysis": {
+        "transcript": "دليل تحليل بصري مفصل مع تنبيه أن التفريغ الصوتي غير متاح\nالصور تظهر سلسلة من المشاهد داخل سيارة في الليل، مصممة لتعكس تجربة شخصية جديدة. \n\n- **مشهد 1 (صورة الأولى)**: يظهر السائق داخل السيارة، يرتدي ملابس داكنة، ويحمل شيئاً (قد يكون طعاماً). على لوحة المعلومات م monted جهاز لوحي يعرض شاشة تحميل (حرفياً نقطة زرقاء حمراء) مع علامة \"OFF\" في الأسفل. منصة المركز تحتوي على موس أبيض، وعملة أحمر وأخرى زرقاء، ووفرات شحن. النص \"السائق المحترف\" يوضح أن دور السائق محترم.\n- **مشهد 2 (صورة الثانية)**: من داخل السيارة، يرى النظر عبر النافذة الخارجية. في الخلفية، يوجد بناية مع أضواء، ومركبة أخرى. النص \"أول مرة في حياتي\" يفترض أن هذه هي المرة الأولى التي يواجه فيها الشخص هذا الموقف (مثل قيادة أو رحلة).\n- **مشهد 3 (صورة الثالثة)**: مشابه لصورة 2، يعرض نفس المنظر الخارجي، يوحي بثبات الموقع.\n- **مشهد 4 (صورة الرابعة)**: وجه أمامي من داخل السيارة، يظهر على الشاشة الأمامية أشياء ملفوفة في بلاستيك (أشياء حمراء/بنية)، وعلبة حبوب، وأسطوانة \"McDonald's\" في الخلفية. النص \"مكان العمل الأول\" يوضح أن هذا هو المكان الأول للعمل.\n- **مشهد 5 (صورة الخامسة)**: من داخل السيارة، ينظر إلى السقف الشمسي الذي يحمل النص الأحمر \"لأجلك\". السائق موجود في الصورة، ويحمل النص \"السائق\" على شاشة الملاحظة.\n- **مشهد 6 (صورة السادسة)**: وجه من الجانب للسائق، يظهر لوحي المعلومات مرة أخرى مع شاشة تحميل، وبلاستيك على الزجاج الأمامي.\n- **مشهد 7 (صورة السابعة)**: شاشة المعلومات المركزية (instrument cluster) مع ألوان زرقاء، وقطعة قماش على منصة المركز، واللوحي يعرض الوقت 11:19 PM. النص \"أول رحلة في الحياة\" يكرر فكرة التجربة الأولى.\n- **مشهد 8 (صورة الثامنة)**: مشابه لصورة 7، يركز على شاشة المعلومات واللوحي.\n\nكل الصور توحي بسلسلة من الأحداث المتصلة ببداية جديدة، مع التركيز على السيارة والسائق والمنظر الخارجي، مع النصوص العربية التي تضيف معنى للتجربة.",
+        "summary": "### 2. ملخص استراتيجي بصري موجز\nالصور تروي قصة عن تجربة أولية (أول مرة، أول رحلة، أول مكان عمل). العناصر الرئيسية هي السيارة، السائق المحترف، وملحقات داخلية (لوحي، شاشة المعلومات) والمنظر الخارجي (بنية، علامة مكان عمل). النصوص تربط المشاهد بفكرة البدء في دور جديد أو رحلة أولية، مع إشارة إلى أن السائق هو المحور الرئيسي للسلسلة. الاستراتيجية هي استخدام المشاهد الداخلية والخارجية مع النصوص لتمثيل تجربة جديدة بوضوح، بدون استخدام صوت.",
+        "processing_method": "visual_frames",
+        "result_type": "visual_analysis",
+        "confidence": "limited"
+      }
     },
     {
       "ad_id": "1886094129088204",
