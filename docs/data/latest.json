@@ -2,7 +2,7 @@
   "scan_date": "2026-12-25",
   "total_ads": 42,
   "total_video_ads": 39,
-  "analyzed_video_ads": 21,
+  "analyzed_video_ads": 22,
   "failed_video_ads": 1,
   "competitors": [
     {
@@ -545,11 +545,11 @@
       "image_url": "",
       "analysis_status": "success",
       "video_analysis": {
-        "transcript": "التفريغ النصي للفيديو:\n\n\"هذا أحلى فرش رح يركب على سيارتك، فرش الـ GB، وكل الألوان والأشكال موجودة عندي بالـ MM. وشو ما كان نوع سيارتك وموديلها، بيركب 100%. بيجي قماش مع جلد، اسألنا عن السعر بالتعليقات، عشان رح تاخذ سعر مميز عندي بالـ MM. فعلاً فرش، تعال امسكه وشوف خامته وشوف الثقل بإيدك. أهلاً وسهلاً فيكم، موجود منه بالفرعين؛ قبال دوار الحويان وقبال الحرية مول، سلام.\"\n\n---",
-        "summary": "### 2. الملخص الاستراتيجي:\n\n*   **القيمة المقترحة:** التركيز على الجودة العالية (القماش والجلد) والوزن \"الثقيل\" الذي يوحي بالمتانة، مع ضمان التوافق التام مع كافة أنواع السيارات.\n*   **استراتيجية التفاعل:** استخدام دعوة لاتخاذ إجراء (CTA) مباشرة عبر التعليقات (اسألنا عن السعر) لزيادة التفاعل على المنشور، مما يرفع من ظهوره (Reach) في الخوارزميات.\n*   **استراتيجية البيع (Soft Sell):** اعتماد أسلوب العرض المباشر (استعراض المنتج في اليد) لتعزيز الثقة لدى المشاهد، مع التأكيد على وجود فروع متعددة لتسهيل عملية الشراء الجغرافي.\n*   **نقاط القوة:** عرض تنوع الألوان والأنماط بشكل بصري سريع ومكثف، مما يغطي احتياجات شرائح مختلفة من العملاء في فيديو واحد قصير.",
+        "confidence": "normal",
         "processing_method": "gemini_video",
         "result_type": "video_understanding",
-        "confidence": "normal"
+        "summary": "### 2. الملخص الاستراتيجي:\n\n*   **القيمة المقترحة:** التركيز على الجودة العالية (القماش والجلد) والوزن \"الثقيل\" الذي يوحي بالمتانة، مع ضمان التوافق التام مع كافة أنواع السيارات.\n*   **استراتيجية التفاعل:** استخدام دعوة لاتخاذ إجراء (CTA) مباشرة عبر التعليقات (اسألنا عن السعر) لزيادة التفاعل على المنشور، مما يرفع من ظهوره (Reach) في الخوارزميات.\n*   **استراتيجية البيع (Soft Sell):** اعتماد أسلوب العرض المباشر (استعراض المنتج في اليد) لتعزيز الثقة لدى المشاهد، مع التأكيد على وجود فروع متعددة لتسهيل عملية الشراء الجغرافي.\n*   **نقاط القوة:** عرض تنوع الألوان والأنماط بشكل بصري سريع ومكثف، مما يغطي احتياجات شرائح مختلفة من العملاء في فيديو واحد قصير.",
+        "transcript": "التفريغ النصي للفيديو:\n\n\"هذا أحلى فرش رح يركب على سيارتك، فرش الـ GB، وكل الألوان والأشكال موجودة عندي بالـ MM. وشو ما كان نوع سيارتك وموديلها، بيركب 100%. بيجي قماش مع جلد، اسألنا عن السعر بالتعليقات، عشان رح تاخذ سعر مميز عندي بالـ MM. فعلاً فرش، تعال امسكه وشوف خامته وشوف الثقل بإيدك. أهلاً وسهلاً فيكم، موجود منه بالفرعين؛ قبال دوار الحويان وقبال الحرية مول، سلام.\"\n\n---"
       }
     },
     {
@@ -566,7 +566,15 @@
       "cta": "إرسال رسالة",
       "ad_url": "https://www.facebook.com/ads/library/?id=1681462747112885",
       "video_url": "https://scontent.fadj1-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQNgi8nB09xkaur7Khrxw4ZSaXJ8AYfOCuAYjcQ6mYETsgHZgljhX8Nqd7Z0-zC07KZwUSTko6U6x5WYqShREReTJ05xT1N4LHuz3D9-cVmNaA.mp4?_nc_cat=111&_nc_oc=AdrSejM_uppSwNJ4yEyOjqKlzORUuLnmiXlyRGDEv2PsPTaM2A1Y1YdFt3JB_dRASeM&_nc_sid=b66105&_nc_ht=scontent.fadj1-1.fna.fbcdn.net&_nc_ohc=KW9G-tvs5_wQ7kNvwFg8zJV&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwMjA0ODE4Mzc3OTU5OTksImFzc2V0X2FnZV9kYXlzIjo1LCJ2aV91c2VjYXNlX2lkIjoxMjM3MywiZHVyYXRpb25fcyI6MTksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=e36177479f75c660&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81MDI2NzkzNkE2MkM0Qzg1OTBBMkU1ODM5MTM1N0RERV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0Y1M0NFOTE1NkFCQzRGQjVCNjc5QzkzQzdENTRBQkFGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa-qoiX7ofQAxUCKAJDMywXQDNEGJN0vGoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=YX_I2p4ek_WW0vElrJYgWw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeEarq8yDbf92IxyU7ZN8tzMxsoTpIJ9g7DGyhOkgn2DsIWdT008GVyxvNBW5xnRWI2s42qILPi076U2YcpQgmEC&_nc_enc=U65kH6PVEmNC5AXhPwnslogBPVJdeeYFlMFC1B79LqtevDOd169XDVh9eO4zqCOWaBYY_OnYyEporhpktykAkqm0eFr1ccWqpSLJMAvgBNV6IGkUEf_i3kNVExM&oh=00_AQV7NxP_bAhJLIEBCKDoAJRs42tEJxeWkSJczoAOaIEtxQ&oe=6B33E37D",
-      "image_url": ""
+      "image_url": "",
+      "analysis_status": "success",
+      "video_analysis": {
+        "transcript": "بصفتي محللاً للمحتوى التسويقي، قمت بتحليل الفيديو وتقسيمه وفقاً للهيكل المطلوب:\n\n التفريغ النصي:\n\"ليزر، بديل لمبات الزينون، من شركة الكاريفا، 55 واط لكل لمبة، فيش بفيش، وفيش مخصص. هاي لمبات الزينون ما بتعطيك أداء كتير عالي، ليزر بديل الزينون، فيش بفيش مخصص، بيركب عندك 100% ومع كفالة خطية. نوع سيارتك بالتعليقات، عشان أحكيلك إذا في إلها ولا لأ.\"\n\n---",
+        "summary": "### 2. الملخص الاستراتيجي:\n* **تحديد المشكلة (Pain Point):** ركّز الفيديو على ضعف أداء لمبات الزينون الأصلية مقارنة بالمنتج الجديد.\n* **عرض الحل (Solution):** تقديم لمبات \"ليزر\" من شركة \"الكاريفا\" كبديل متطور وذو أداء أعلى.\n* **إبراز المزايا التنافسية (Selling Points):**\n    * سهولة التركيب (فيش بفيش): لا تحتاج لتعديلات كهربائية معقدة.\n    * المواصفات التقنية: 55 واط (طاقة عالية).\n    * عامل الثقة (Trust Marker): التأكيد على وجود \"كفالة خطية\" لضمان حق المشتري.\n* **دعوة لاتخاذ إجراء (CTA):** استخدام التعليقات كأداة لزيادة التفاعل (Engagement) وجمع بيانات العملاء (Lead Generation) لتسهيل عملية البيع المباشر لاحقاً.",
+        "processing_method": "gemini_video",
+        "result_type": "video_understanding",
+        "confidence": "normal"
+      }
     },
     {
       "ad_id": "1048459920959827",
