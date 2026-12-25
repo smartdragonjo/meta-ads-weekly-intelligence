@@ -2,7 +2,7 @@
   "scan_date": "2026-12-25",
   "total_ads": 42,
   "total_video_ads": 39,
-  "analyzed_video_ads": 31,
+  "analyzed_video_ads": 32,
   "failed_video_ads": 1,
   "competitors": [
     {
@@ -785,11 +785,11 @@
       "image_url": "",
       "analysis_status": "success",
       "video_analysis": {
-        "transcript": "إليك تحليل محتوى الفيديو بناءً على طلبك:\n\n التفريغ النصي الكامل:\n\"لما أقول لك كواليتي، أنا بحكي لك عن الـ MM. أنت راح تاخذ هاي الأرضية، الطبقتين اللي بتحمي لك سيارتك من الأتربة، بس بتفك هاي القطعة، بتركبها بعد ما تنظفها، وبشعار سيارتك. بتيجي مقصوصة على حِفف سيارتك وبتركب عندك 100%. حاب تعرف كم سعرها؟ اكتب لي كم سعره بالتعليقات لأزودك بباقي التفاصيل.\"",
-        "summary": "### 2. الملخص الاستراتيجي:\n*   **التركيز على القيمة (Value Proposition):** ركز المحتوى على نقطة البيع الفريدة (USP) وهي \"الجودة\" وتعدد الطبقات وسهولة التنظيف.\n*   **التخصيص كعامل جذب:** تم إبراز ميزة \"شعار السيارة\" و\"القص الدقيق\" لإقناع المشاهد بأن المنتج مصمم خصيصاً ليناسب سيارته، مما يزيد من الشعور بالاحترافية.\n*   **استراتيجية التفاعل (Call to Action):** استخدام أسلوب \"اكتب لي بالتعليقات\" بدلاً من ذكر السعر مباشرة هو تكتيك ذكي لرفع خوارزميات التفاعل (Engagement) على الفيديو، مما يزيد من فرص وصوله لجمهور أوسع عبر المنصة.\n*   **أسلوب العرض (Visual Narrative):** الفيديو قصير، سريع، وعملي؛ يوضح سهولة التركيب والفك بصرياً، وهو ما يتناسب مع سلوك المستخدم في تصفح الفيديوهات القصيرة (Reels/TikTok).",
+        "confidence": "normal",
         "processing_method": "gemini_video",
         "result_type": "video_understanding",
-        "confidence": "normal"
+        "summary": "### 2. الملخص الاستراتيجي:\n*   **التركيز على القيمة (Value Proposition):** ركز المحتوى على نقطة البيع الفريدة (USP) وهي \"الجودة\" وتعدد الطبقات وسهولة التنظيف.\n*   **التخصيص كعامل جذب:** تم إبراز ميزة \"شعار السيارة\" و\"القص الدقيق\" لإقناع المشاهد بأن المنتج مصمم خصيصاً ليناسب سيارته، مما يزيد من الشعور بالاحترافية.\n*   **استراتيجية التفاعل (Call to Action):** استخدام أسلوب \"اكتب لي بالتعليقات\" بدلاً من ذكر السعر مباشرة هو تكتيك ذكي لرفع خوارزميات التفاعل (Engagement) على الفيديو، مما يزيد من فرص وصوله لجمهور أوسع عبر المنصة.\n*   **أسلوب العرض (Visual Narrative):** الفيديو قصير، سريع، وعملي؛ يوضح سهولة التركيب والفك بصرياً، وهو ما يتناسب مع سلوك المستخدم في تصفح الفيديوهات القصيرة (Reels/TikTok).",
+        "transcript": "إليك تحليل محتوى الفيديو بناءً على طلبك:\n\n التفريغ النصي الكامل:\n\"لما أقول لك كواليتي، أنا بحكي لك عن الـ MM. أنت راح تاخذ هاي الأرضية، الطبقتين اللي بتحمي لك سيارتك من الأتربة، بس بتفك هاي القطعة، بتركبها بعد ما تنظفها، وبشعار سيارتك. بتيجي مقصوصة على حِفف سيارتك وبتركب عندك 100%. حاب تعرف كم سعرها؟ اكتب لي كم سعره بالتعليقات لأزودك بباقي التفاصيل.\""
       }
     },
     {
@@ -806,7 +806,15 @@
       "cta": "إرسال رسالة",
       "ad_url": "https://www.facebook.com/ads/library/?id=1834243661187634",
       "video_url": "https://scontent.famm9-1.fna.fbcdn.net/o1/v/t2/f2/m412/AQPSKRHiiSdaOF3o9LV3lAr8_ooLQ4lS5vEMqJj9Bwt-6cfoLIsbVXpBwdnPc9NkMx_Ds0-rH8MEHYN-KrstzPWVM8Wc_3Zkq-w6BzEBQ1yg3g.mp4?_nc_cat=109&_nc_oc=AdoBLSDdpHhxkJTlVPFpcszMxad1x4sZjfPPPRQG0sEE9MzBNuohyldLVtZtMBM9oRU&_nc_sid=b66105&_nc_ht=scontent.famm9-1.fna.fbcdn.net&_nc_ohc=8R_PU2NtpDMQ7kNvwFxmPpP&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExMjU1NTkxMTA0NDM1ODIsImFzc2V0X2FnZV9kYXlzIjo2LCJ2aV91c2VjYXNlX2lkIjoxMjM3MywiZHVyYXRpb25fcyI6MzcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=c4c5228b00ee8288&_nc_vs=HBksFQIYRWZiX3Blcm1hbmVudC80OUI1Njc5RjgyMDI0NUIyOEFDRjlDMUU1OEJGMkIzNF9tdF8zX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0FENTU2MTQ1RUY4NDQ0MENBNzg2RkREQzIwREY0Q0U4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb8iJ3vlOz_AxUCKAJDMywXQELAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=YX_I2p4ek_WW0vElrJYgWw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeHMmpbwFycuxlULuhi_CUowie2rvrqzmaaJ7au-urOZpl9AH94iDPejkYEHjxPygNeBMly-D9ge6oIvOnRuVzrM&_nc_enc=UxM2-p7n2wCYTlyyNCymns7fIbyeOKdu613LkkmBdk2q1EuIL4sK9W3AJC4iCvVqu_TLckrX_pGZOyyHuQnpKPbPW1vlZv8zSQZ_3cGrBYBVC44QDdwWboirQq0&oh=00_AQVpDnouq5LwT_p8ca5x5FeaMe28yXdCHo6aryknMV-DxA&oe=6B3404FB",
-      "image_url": ""
+      "image_url": "",
+      "analysis_status": "success",
+      "video_analysis": {
+        "transcript": "إليك التحليل المطلوب بناءً على الفيديو:\n\n التفريغ النصي للفيديو:\n\n\"إذا حابب تركبها نفس هاي على سيارتك... (المصور: اللي مش فاهم شو قاعد بتسوي؟). والله زي ما أنت شايف ركبت هالشااشة اللي بتركب على كل السيارات، بحضر عليها فيلم، الصوت منها ما بيزعج اللي حولي، وأحلى من هيك وضوحها كثير حلو وتعطيك 2K. أوليد الشاشة، طبعاً بدك تطلع منها عادي بتكبس زي هيك بتطلع، فيها كل شي ممكن تحتاجه؛ نتفليكس، بي إن سبورت تقدر تنزل، ديزني موجود عليها، بلاي ستور تقدر تنزل أي تطبيق، ألعاب، أي شيء بدك إياه. أنت متخيل يا زلمة شاشة متكاملة للي قاعدين ورا؟ اكتبوا نوعها بالتعليقات وراح أوفر لك عليها باقي التفاصيل، ومستنيناكم بالفرعين، وهادي الشاشة بحجم 13 إنش، وأهلاً وسهلاً بالجميع.\"\n\n---",
+        "summary": "### 2. الملخص الاستراتيجي:\n\n*   **القيمة المقترحة (Value Proposition):** التركيز على ميزة \"الترفيه المتكامل\" للركاب في المقاعد الخلفية مع الحفاظ على خصوصية الصوت وتجربة بصرية عالية الجودة (2K OLED).\n*   **عنصر \"الجمهور المستهدف\":** يستهدف المقطع العائلات أو الأفراد الذين يقضون وقتاً طويلاً في السيارة ويبحثون عن حلول ترفيهية متطورة وسهلة التثبيت.\n*   **استراتيجية التفاعل (Call to Action):** استخدام تقنية التلاعب بالفضول (\"اكتبوا نوعها بالتعليقات\") لرفع معدل التفاعل (Engagement) وزيادة انتشار الفيديو عبر خوارزميات المنصة.\n*   **المصداقية:** استعراض واجهة المستخدم (UI) وتطبيقات عملية (نتفليكس، يوتيوب، ألعاب) يعزز من ثقة العميل في المنتج ويجعله يبدو \"جهازاً متكاملاً\" وليس مجرد شاشة عرض.\n*   **نبرة التواصل:** الحوار باللهجة العامية البسيطة والودودة كسر الحاجز بين \"المعلن والمستهلك\"، مما يجعل الإعلان يبدو كأنه \"تجربة شخصية\" (User-Generated Content Style).",
+        "processing_method": "gemini_video",
+        "result_type": "video_understanding",
+        "confidence": "normal"
+      }
     },
     {
       "ad_id": "2197815830826050",
