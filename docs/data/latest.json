@@ -2,7 +2,7 @@
   "scan_date": "2026-12-25",
   "total_ads": 42,
   "total_video_ads": 39,
-  "analyzed_video_ads": 23,
+  "analyzed_video_ads": 24,
   "failed_video_ads": 1,
   "competitors": [
     {
@@ -593,11 +593,11 @@
       "image_url": "",
       "analysis_status": "success",
       "video_analysis": {
-        "transcript": "التفريغ النصي\n\"وزي ما حكيتلك، لما أحكيلك عن الكواليتي الكارولز. هاي السماعة بتركب عندك على التابلو الأمامي أو على التابلو الخلفي، بتيجي مدعومة بتويتر منها وفيها لينقي لك الصوت، وشوف لي كيف الربر اللي من جوا ليعطيك دقة بيس عالية. بتيجي 80 RMS وعلى الباور ماكس بتعطيك 120 وات باور ماكس. لتعرف سعرها اكتب لي كم سعره بالتعليقات، واحفظ الفيديو عندك عشان لو ناوي تركب سماعات، رح تلاقي السماعات هاي عندك في المحفوظات.\"",
-        "summary": "### 2. ملخص استراتيجي\n*   **القيمة المقترحة:** ركز المقطع على عرض ميزات تقنية أساسية (تويتر مدمج، نوعية الربر لتعزيز \"البيس\") بأسلوب تعليمي بسيط.\n*   **تكتيكات المشاركة:** استخدام دعوة للعمل (CTA) ذكية تتمثل في طلب كتابة السعر في التعليقات (لزيادة التفاعل) وحفظ الفيديو (لزيادة مؤشر القيمة الخوارزمي).\n*   **الأسلوب:** نمط البيع غير المباشر، حيث يتم استعراض المنتج كـ \"حل\" لمشكلة جودة الصوت، مما يبني ثقة مع المشاهد بدلاً من الإعلانات التقليدية الصريحة.\n*   **الجمهور المستهدف:** مهتمون بتطوير أنظمة صوت سياراتهم بميزانية معقولة وجودة ممتازة.",
+        "confidence": "normal",
         "processing_method": "gemini_video",
         "result_type": "video_understanding",
-        "confidence": "normal"
+        "summary": "### 2. ملخص استراتيجي\n*   **القيمة المقترحة:** ركز المقطع على عرض ميزات تقنية أساسية (تويتر مدمج، نوعية الربر لتعزيز \"البيس\") بأسلوب تعليمي بسيط.\n*   **تكتيكات المشاركة:** استخدام دعوة للعمل (CTA) ذكية تتمثل في طلب كتابة السعر في التعليقات (لزيادة التفاعل) وحفظ الفيديو (لزيادة مؤشر القيمة الخوارزمي).\n*   **الأسلوب:** نمط البيع غير المباشر، حيث يتم استعراض المنتج كـ \"حل\" لمشكلة جودة الصوت، مما يبني ثقة مع المشاهد بدلاً من الإعلانات التقليدية الصريحة.\n*   **الجمهور المستهدف:** مهتمون بتطوير أنظمة صوت سياراتهم بميزانية معقولة وجودة ممتازة.",
+        "transcript": "التفريغ النصي\n\"وزي ما حكيتلك، لما أحكيلك عن الكواليتي الكارولز. هاي السماعة بتركب عندك على التابلو الأمامي أو على التابلو الخلفي، بتيجي مدعومة بتويتر منها وفيها لينقي لك الصوت، وشوف لي كيف الربر اللي من جوا ليعطيك دقة بيس عالية. بتيجي 80 RMS وعلى الباور ماكس بتعطيك 120 وات باور ماكس. لتعرف سعرها اكتب لي كم سعره بالتعليقات، واحفظ الفيديو عندك عشان لو ناوي تركب سماعات، رح تلاقي السماعات هاي عندك في المحفوظات.\""
       }
     },
     {
@@ -614,7 +614,15 @@
       "cta": "إرسال رسالة",
       "ad_url": "https://www.facebook.com/ads/library/?id=1102959932796131",
       "video_url": "https://scontent.famm12-1.fna.fbcdn.net/o1/v/t2/f2/m412/AQOa38qImQ5TUrP7lWSgXkzIjwyvMzI-GMfsPJop9FsXluBNT8-O8yDowSTLgPnV-IdplFV0Kn1a7fRgb8bdoAeTk6yyrIBOcWo4Dh5QadGPXA.mp4?_nc_cat=105&_nc_oc=AdoKCkc7UFQ5hERamfpPbJkwcgqg6NyHGWwohatfTMX1jdJddwm-NOS-7TgKFtimqPY&_nc_sid=b66105&_nc_ht=scontent.famm12-1.fna.fbcdn.net&_nc_ohc=PG2_3nZhcd4Q7kNvwFUDY5v&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzE2LmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwNjU3NDE3Mjk4Nzk3MzMsImFzc2V0X2FnZV9kYXlzIjo1LCJ2aV91c2VjYXNlX2lkIjoxMjM3MywiZHVyYXRpb25fcyI6NTMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=a7a04b0dab641c30&_nc_vs=HBksFQIYRWZiX3Blcm1hbmVudC85M0FGNjE4N0YyOTA0NDRFQTQyQTU2OUExRkJFMUU4MV9tdF8zX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzlDQ0I5MDgyRjlDMjQ3NzZCNTFEMjRENTk5MTMwMjc1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbq2trTqtLkAxUCKAJDMywXQEqAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=YX_I2p4ek_WW0vElrJYgWw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeE8RDgaAnYDJDX6JfHzj05i1ANK-dyBVu7UA0r53IFW7pLv2ZoM-MFZlm-Dl8ucDOH8wqD6Jx9jG7QXPTqN-rAs&_nc_enc=U7lI8unBBQwjUDBgMVXBQYZHDgEMCNGd9cb5BXqaWbOn9oAHpvOWrT-1kieU8T_IpI-wURQSuQopr6bK-bNZch5FRth1UVdZ5U6Vdhe6DCXnmmElj-hauOa23W4&oh=00_AQV3xNHdk7yZaP7gfkkKhp3uMEb8wWd1zNjQaW0I5PTH_w&oe=6B33FD2F",
-      "image_url": ""
+      "image_url": "",
+      "analysis_status": "success",
+      "video_analysis": {
+        "transcript": "أهلاً بك. بصفتي محللاً للمحتوى التنافسي، إليك قراءة تحليلية لهذا الفيديو الترويجي:\n\n التفريغ النصي:\n\"غريب صح أنك تشوفني قاعد بلعب على شاشة أندرويد؟ هي مش غريبة لأنها أقوى شاشة، والأحلى من هيك خليني أفرجيك شوي عن مواصفاتها. هي الشاشة الوحيدة في العالم اللي بتقدر تفتح أكثر من تطبيق بنفس الوقت، يعني أنا هون فاتح خريطة وفاتح يوتيوب والموسيقى. والحلو كمان أنه فيها نظام DSP، بتقدر تشوف كم سماعة عندك بالسيارة وتتحكم بكل سماعة لحال. بدك كاميرات 360 درجة؟ فهي داعمة برضو كاميرات 360 درجة، كار بلاي أندرويد أوتو داعمة، أي شيء ممكن يخطر على بالك داعمة. طيب بتقولي طب كل هي القوة شو المعالج اللي عليها؟ المعالج اللي عليها معالج سناب دراجون، الشاشة الوحيدة بالعالم -لو تلف العالم كله مستحيل تلاقي شاشة عليها سناب دراجون-. 10 جاكات RCA، حاب تشبك سيستم؟ بتشبك أقوى سيستم عندك. بدك كمان تبريد؟ موجود بورد ألمنيوم وبالإضافة لمروحة مدمجة مش سلك، مدمجة معها لتعطيك أعلى قوة. كم جيجا بدك؟ 2 جيجا، 4 جيجا، 6 جيجا، ولا 8 جيجا؟ كل شيء موجود عندي في دبل إم (Double M)، وأهلا وسهلا بالجميع.\"\n\n---",
+        "summary": "### 2. الملخص الاستراتيجي:\n*   **استراتيجية عرض القيمة (Value Proposition):** ركّز الفيديو على إثبات \"الأداء العالي\" من خلال تسليط الضوء على تقنيات حصرية (معالج Snapdragon، تبريد مدمج)، مما يضع المنتج في خانة الفئة الفاخرة (Premium).\n*   **عامل \"الإبهار\" (Demo Experience):** استُخدمت تجربة الألعاب (Gaming) كمقدمة جاذبة لكسر التوقعات المسبقة لدى المشاهد بأن شاشات السيارات هي أجهزة محدودة القدرات، مما يرفع من مستوى الثقة في جودة الأداء.\n*   **معالجة مخاوف العميل:** نجح المحتوى في الإجابة على التساؤلات الفنية المتوقعة (مثل: تعدد المهام، التوافق مع الأنظمة الصوتية، توافق الكاميرات، وتنوع سعات الذاكرة) بشكل استباقي ومختصر.\n*   **نقطة البيع الفريدة (USP):** التركيز على معالج \"سناب دراجون\" كعنصر تفرد تنافسي في السوق، مما يمنح المنتج ميزة نوعية يصعب على المنافسين التقليديين مضاهاتها في هذا القطاع.\n*   **تكتيك \"إظهار المكونات\" (Hardware Showcase):** الانتقال في نهاية الفيديو لعرض المنافذ الخلفية ونظام التبريد يضفي طابعاً من \"المصداقية التقنية\" (Technical Credibility) التي يبحث عنها المشتري المهتم بالتطوير والتعديل (Car Audio Enthusiasts).",
+        "processing_method": "gemini_video",
+        "result_type": "video_understanding",
+        "confidence": "normal"
+      }
     },
     {
       "ad_id": "1623826426182537",
