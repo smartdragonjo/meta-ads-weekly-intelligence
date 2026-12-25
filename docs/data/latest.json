@@ -2,7 +2,7 @@
   "scan_date": "2026-12-25",
   "total_ads": 42,
   "total_video_ads": 39,
-  "analyzed_video_ads": 29,
+  "analyzed_video_ads": 30,
   "failed_video_ads": 1,
   "competitors": [
     {
@@ -737,11 +737,11 @@
       "image_url": "",
       "analysis_status": "success",
       "video_analysis": {
-        "transcript": "إليك التحليل المطلوب لمحتوى الفيديو:\n\n التفريغ النصي للفيديو:\n\"وهي الهوايات المطرية المخصصة بنوع سيارتك اللي رح تركب عندك 100%، أسود بخط نكل زي ما احنا شايفين، وموجود كمان الأسود سادة، بيعطوا للسيارة منظر كتير بجنن، وكمان مفيدة للشتاء، منفذ وما بتدخل عندك مي جوا السيارة، اكتب نوع سيارتك بالتعليقات عشان أحكيلك إذا في لها ولا لا، دبل إم بعد دوار الحويان إيدك اليمين على طول، الفرع الثاني قبال الحرية مول، سلام.\"\n\n---",
-        "summary": "### 2. الملخص الاستراتيجي:\n*   **الهدف التسويقي:** الترويج لمنتج إكسسوارات السيارات (هوايات المطر) وجذب العملاء لزيارة المركز الفعلي.\n*   **عناصر الجذب:**\n    *   **التركيز على المزايا (Benefit-Oriented):** الدمج بين المظهر الجمالي (\"بجنن\") والوظيفة العملية (منع دخول مياه الأمطار).\n    *   **إثارة التفاعل:** طلب كتابة \"نوع السيارة\" في التعليقات، وهي استراتيجية فعالة لزيادة خوارزميات الفيديو (Algorithm) وتحويل المشاهدين إلى عملاء محتملين.\n    *   **الموثوقية:** تأكيد أن المنتج \"مخصص\" لكل نوع سيارة، مما يعزز ثقة المشتري في دقة التوافق.\n*   **الدعوة لاتخاذ إجراء (CTA):** توضيح المكان بدقة (\"بعد دوار الحويان\") وتحديد الموقع بوضوح، مما يسهل على العميل عملية الوصول الفعلي.\n*   **الأسلوب:** عفوي وشبابي، يعتمد على التصوير المباشر للمنتج أثناء تركيبه لإثبات الجودة وسهولة الاستخدام.",
+        "confidence": "normal",
         "processing_method": "gemini_video",
         "result_type": "video_understanding",
-        "confidence": "normal"
+        "summary": "### 2. الملخص الاستراتيجي:\n*   **الهدف التسويقي:** الترويج لمنتج إكسسوارات السيارات (هوايات المطر) وجذب العملاء لزيارة المركز الفعلي.\n*   **عناصر الجذب:**\n    *   **التركيز على المزايا (Benefit-Oriented):** الدمج بين المظهر الجمالي (\"بجنن\") والوظيفة العملية (منع دخول مياه الأمطار).\n    *   **إثارة التفاعل:** طلب كتابة \"نوع السيارة\" في التعليقات، وهي استراتيجية فعالة لزيادة خوارزميات الفيديو (Algorithm) وتحويل المشاهدين إلى عملاء محتملين.\n    *   **الموثوقية:** تأكيد أن المنتج \"مخصص\" لكل نوع سيارة، مما يعزز ثقة المشتري في دقة التوافق.\n*   **الدعوة لاتخاذ إجراء (CTA):** توضيح المكان بدقة (\"بعد دوار الحويان\") وتحديد الموقع بوضوح، مما يسهل على العميل عملية الوصول الفعلي.\n*   **الأسلوب:** عفوي وشبابي، يعتمد على التصوير المباشر للمنتج أثناء تركيبه لإثبات الجودة وسهولة الاستخدام.",
+        "transcript": "إليك التحليل المطلوب لمحتوى الفيديو:\n\n التفريغ النصي للفيديو:\n\"وهي الهوايات المطرية المخصصة بنوع سيارتك اللي رح تركب عندك 100%، أسود بخط نكل زي ما احنا شايفين، وموجود كمان الأسود سادة، بيعطوا للسيارة منظر كتير بجنن، وكمان مفيدة للشتاء، منفذ وما بتدخل عندك مي جوا السيارة، اكتب نوع سيارتك بالتعليقات عشان أحكيلك إذا في لها ولا لا، دبل إم بعد دوار الحويان إيدك اليمين على طول، الفرع الثاني قبال الحرية مول، سلام.\"\n\n---"
       }
     },
     {
@@ -758,7 +758,15 @@
       "cta": "إرسال رسالة",
       "ad_url": "https://www.facebook.com/ads/library/?id=1894351525246133",
       "video_url": "https://scontent.famm2-3.fna.fbcdn.net/o1/v/t2/f2/m412/AQMwprh0zNdpEbCFYh8ZbmRMrZA6CNqLaeolUQy9uuCTm1K46bDl8Mq4_AhO4FmKRQ4eY2PWYYuW02L9QysGpZrtOEIa3Luvt0v5ROReC_P5aw.mp4?_nc_cat=106&_nc_oc=Ado6WoJT0Tyr9BYkn9falZIN_-xe6xQNbpPsRHTVERdRMIwsPlsWiZyBwNzpSBgKdUI&_nc_sid=b66105&_nc_ht=scontent.famm2-3.fna.fbcdn.net&_nc_ohc=N3Ve9yocO68Q7kNvwG45qqY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjM3NTI0MjY0NzQ5MzYxNjcsImFzc2V0X2FnZV9kYXlzIjo2LCJ2aV91c2VjYXNlX2lkIjoxMjM3MywiZHVyYXRpb25fcyI6MjYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=f7356101e3e36f35&_nc_vs=HBksFQIYRWZiX3Blcm1hbmVudC8zMzBFRjM4MUI3Rjk0OTRFOEY1RjUyRkExQzg4Q0VGNV9tdF8zX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0EyMTUxRTU5RkRFMDQ3Njc5MDk5NTFDN0YzMDc1MkE4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbO3azx-7OqDRUCKAJDMywXQDqzMzMzMzMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=YX_I2p4ek_WW0vElrJYgWw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeEywBLEdx4flIokZczg8Ry_THidb21VoEFMeJ1vbVWgQQ80C_K05ir_t6Cxn_jtYGrGe5ofIXdWGFnakym1UaTp&_nc_enc=U-7ybtgtUHgIgdFMCX9bk24EffaC4GURelbQ_rop0ut8c5tYoFQvMe3wIO7sVvFZ5Irl4vCU6PFmhA3QMMJE9xSQtaM79ua40MELO6g6XseX1kEBJih4KVbuRlM&oh=00_AQUNwtx8p2RMnRcY3VwiJ1pj9snO06xJndIyFRZMijsqKg&oe=6B33DF96",
-      "image_url": ""
+      "image_url": "",
+      "analysis_status": "success",
+      "video_analysis": {
+        "transcript": "إليك تحليل محتوى الفيديو بناءً على طلبك:\n\n التفريغ النصي الكامل\n\"وموقعنا راح يكون قريب من الكل، وراح يكون صدمة إلك يا عزيزي المشاهد. هاي مش صالة جيمنج، هاي أكبر معرض زينة سيارات في المملكة الأردنية الهاشمية، وإحنا ما بنحكي عن مساحات عادية، ولا قسم ولا رف ولا رفّين، إحنا بنحكي عن مساحات هائلة وكبيرة، راح يكون فيها أكثر من 50,000 منتج، راح نظل متميزين بأعلى كواليتي، شوف لي الكواليتي كيف؟ اكتب لي بالكومنتات وين تتوقع موقعنا الجديد والفرع الثالث، سلام.\"",
+        "summary": "### 2. الملخص الاستراتيجي\n*   **خلق حالة من التشويق (Teasing Strategy):** اعتمد المتحدث على أسلوب \"التخمين\" وإشراك الجمهور في التعليقات، مما يرفع من التفاعل (Engagement) على المنصة.\n*   **تحديد القيمة الفريدة (USP):** ركز المحتوى على ثلاثة عناصر قوة: المساحة الضخمة، تنوع المنتجات (أكثر من 50 ألف قطعة)، وجودة التشطيبات، مما يضع العلامة التجارية كـ \"مرجع\" في سوق إكسسوارات السيارات.\n*   **كسر التوقعات:** التلاعب بالمشاهد من خلال التمهيد لمكان يبدو كـ \"صالة ألعاب\" (بسبب الإضاءة) ثم تصحيح المعلومة بأنه معرض للسيارات، وهو أسلوب تسويقي ذكي لجذب الانتباه.\n*   **اللغة التسويقية:** استخدام نبرة حماسية مباشرة تخاطب المشاهد (\"يا عزيزي المشاهد\")، مما يعزز الثقة والولاء للعلامة التجارية.\n*   **الهدف التسويقي:** الترويج لافتتاح فرع جديد بطريقة غير تقليدية تثير فضول العملاء الحاليين والمحتملين.",
+        "processing_method": "gemini_video",
+        "result_type": "video_understanding",
+        "confidence": "normal"
+      }
     },
     {
       "ad_id": "29609829862010938",
