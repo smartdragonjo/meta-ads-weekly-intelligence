@@ -3,7 +3,7 @@
   "total_ads": 31,
   "total_video_ads": 29,
   "analyzed_video_ads": 21,
-  "failed_video_ads": 2,
+  "failed_video_ads": 3,
   "competitors": [
     {
       "name": "2x for car accessories",
@@ -607,7 +607,8 @@
       "cta": "إرسال رسالة",
       "ad_url": "https://www.facebook.com/ads/library/?id=4565193963795580",
       "video_url": "https://scontent.famm9-1.fna.fbcdn.net/o1/v/t2/f2/m412/AQN3RQFUHuGg0zgck07XYxByrDk0cTMGrB1-X8TJlMVHJD-OgAswaV_Zy1G94nE-OtoYcf-YacKYbk3xt4ZVu6oaIab0qz88zfwkKgo6YIWleQ.mp4?_nc_cat=102&_nc_oc=AdooRineKmq-eKOns8EvZl6wNcBhSqpi-_Htgyz7NwkllaenkbEgjKVuvSS9W6XSkBk&_nc_sid=b66105&_nc_ht=scontent.famm9-1.fna.fbcdn.net&_nc_ohc=42pgtaqqlqMQ7kNvwHpipcE&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIxMzc5OTAwNTAxODM0NTksImFzc2V0X2FnZV9kYXlzIjozLCJ2aV91c2VjYXNlX2lkIjoxMjM3MywiZHVyYXRpb25fcyI6OTMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=e09335c135ca603e&_nc_vs=HBksFQIYRWZiX3Blcm1hbmVudC81MEQ2M0RENzlGMEU0QjY2OTdBNTlGRUU4RkM0NTJDQV9tdF8zX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0RBQ0E3MDBFOTUyQTQ4NjM4Q0VEMDkyRDYwMUUzODg3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbG5MuXs5_MBxUCKAJDMywXQFdGZmZmZmYYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=GheFOw56b-ajTmT4qMgZTw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeGu-FEHduZLkIqddx7rUeXlFE1RHMobeAgUTVEcyht4CDZn6p4CSgIBTFrhE_y1Gk3PMmvYmw4c84EONRwZa8Ik&_nc_enc=VCgS9uM7DRxAy2gzpYqlEFtNhSErmjO80Ml-Vexu-d1MGDf6tLqnkbiiZgsQJj9hj8Qq_PJy2dezq8dQJvxzCXq_ea1Ny9CyZRY8aiShIYG52SD9T3DvTL3Wx14&oh=00_AQbUyghYybkIVxZG2Bm1_9dk2iLPyicTR9BAfoXeujG8GA&oe=6B3D2D4E",
-      "image_url": ""
+      "image_url": "",
+      "analysis_status": "failed"
     },
     {
       "ad_id": "1708435600721389",
