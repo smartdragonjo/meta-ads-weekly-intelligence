@@ -2,7 +2,7 @@
   "scan_date": "2027-01-01",
   "total_ads": 31,
   "total_video_ads": 29,
-  "analyzed_video_ads": 21,
+  "analyzed_video_ads": 22,
   "failed_video_ads": 4,
   "competitors": [
     {
@@ -641,7 +641,15 @@
       "cta": "إرسال رسالة",
       "ad_url": "https://www.facebook.com/ads/library/?id=2304598183774319",
       "video_url": "https://scontent.fadj1-1.fna.fbcdn.net/o1/v/t2/f2/m412/AQNW0uw5h71uQOVCWhWKXDREK0o8rWbJnVxQYEK8p1VvY8VhsPFCDb04HWL6Z5PMZLMCpON_yFiVzD_RizwES2RTfIlmUV19GcWhRsLHLQdGGA.mp4?_nc_cat=111&_nc_oc=Adr6rGTrYmchAzdbSg34Den-AHukKphS0lR7CtTHDggGbLOR0-I1wzpsAzVVXQzbmGg&_nc_sid=b66105&_nc_ht=scontent.fadj1-1.fna.fbcdn.net&_nc_ohc=AcgMFLGsB-8Q7kNvwFvgMeU&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE1ODg3MzE3MjY0MzA0MTMsImFzc2V0X2FnZV9kYXlzIjoxLCJ2aV91c2VjYXNlX2lkIjoxMjM3MywiZHVyYXRpb25fcyI6MjUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=ed4611073952171d&_nc_vs=HBksFQIYRWZiX3Blcm1hbmVudC85QjgyRjM0NUUxMDg0QTRGOTczODUxMTEyQjczQzAxRV9tdF8zX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0M5NEM5ODU1NUVCQjQ4NTNCMDA2MDg0MjQ0NTZDRDgwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaag5TjrbzSBRUCKAJDMywXQDkZmZmZmZoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=GheFOw56b-ajTmT4qMgZTw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeG7wLs8pceloDPix1s-i5DzUFxEsVRlD4dQXESxVGUPh6iT9MEB30JVqwgKJnKI0ZX3iShH-dKV4uu3U9SlrJ6I&_nc_enc=VFRdlsFN0eZ6WeAijUDdmrnpZQ_1V9rYiJS5UEqb3U2Q_rcYPin432nwfyjDZ-Oxfg_J54_84YuMxbbLvPdyy1gZmftfrkVl46MImfH_BKmAKOL0vevlsnRTmZ0&oh=00_AQb3rdBLzYQuyoJw3c9FW3ORxjZpFhGvj9Vo66DMqrcjbQ&oe=6B3D3B2D",
-      "image_url": ""
+      "image_url": "",
+      "analysis_status": "success",
+      "video_analysis": {
+        "transcript": "التفريغ النصي:\n\n- (المتحدث 1): وأسعار الحلق بلشت، وهالمرة بلشت من عند البطاريات، أي بطارية راح تاخذها تستبدلها بالقديمة راح يكون عليها سعر كتير مميز. ومش بس هيك، راح تاخذ معها فحص مجاني على بطارية سيارتك القديمة والدينامو كمان راح افحصلك إياه.\n- (المتحدث 2): وشو ما تكون نوع سيارتك، بس عليك تنزل تحت بالتعليقات، تكتبلي كم أمبير بتاخد سيارتك وتخلي الباقي علينا.\n- (المتحدث 1): راح يوصلك التفاصيل والسعر مباشرة، والدبل إم (Double M) الفرق مش صدفة.\n\n---",
+        "summary": "### 2. الملخص الاستراتيجي:\n\n* **العرض الترويجي:** إطلاق حملة تخفيضات على بطاريات السيارات (ACDelco) مع ميزة الاستبدال (Trade-in) لتقديم سعر تنافسي.\n* **القيمة المضافة (Value-Add):** تقديم خدمات فحص مجانية للبطارية القديمة ونظام الشحن (الدينامو) لجذب العملاء المهتمين بالصيانة الوقائية.\n* **استراتيجية التفاعل (Engagement):** استخدام الـ Call-to-Action (CTA) عبر التعليقات، مما يعزز خوارزميات المنصة ويُتيح للعلامة التجارية جمع بيانات العملاء (معرفة نوع السيارة واحتياجاتها) للرد المباشر بأسعار مخصصة.\n* **بناء الثقة:** الربط بين اسم العلامة التجارية (Double M) وبين التميز، مع التركيز على سهولة تجربة العميل (التواصل المباشر والرد الفوري).",
+        "processing_method": "gemini_video",
+        "result_type": "video_understanding",
+        "confidence": "normal"
+      }
     },
     {
       "ad_id": "1516219317117860",
