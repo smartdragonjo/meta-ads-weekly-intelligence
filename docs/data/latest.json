@@ -2,7 +2,7 @@
   "scan_date": "2027-01-01",
   "total_ads": 31,
   "total_video_ads": 29,
-  "analyzed_video_ads": 22,
+  "analyzed_video_ads": 23,
   "failed_video_ads": 4,
   "competitors": [
     {
@@ -644,11 +644,11 @@
       "image_url": "",
       "analysis_status": "success",
       "video_analysis": {
-        "transcript": "التفريغ النصي:\n\n- (المتحدث 1): وأسعار الحلق بلشت، وهالمرة بلشت من عند البطاريات، أي بطارية راح تاخذها تستبدلها بالقديمة راح يكون عليها سعر كتير مميز. ومش بس هيك، راح تاخذ معها فحص مجاني على بطارية سيارتك القديمة والدينامو كمان راح افحصلك إياه.\n- (المتحدث 2): وشو ما تكون نوع سيارتك، بس عليك تنزل تحت بالتعليقات، تكتبلي كم أمبير بتاخد سيارتك وتخلي الباقي علينا.\n- (المتحدث 1): راح يوصلك التفاصيل والسعر مباشرة، والدبل إم (Double M) الفرق مش صدفة.\n\n---",
-        "summary": "### 2. الملخص الاستراتيجي:\n\n* **العرض الترويجي:** إطلاق حملة تخفيضات على بطاريات السيارات (ACDelco) مع ميزة الاستبدال (Trade-in) لتقديم سعر تنافسي.\n* **القيمة المضافة (Value-Add):** تقديم خدمات فحص مجانية للبطارية القديمة ونظام الشحن (الدينامو) لجذب العملاء المهتمين بالصيانة الوقائية.\n* **استراتيجية التفاعل (Engagement):** استخدام الـ Call-to-Action (CTA) عبر التعليقات، مما يعزز خوارزميات المنصة ويُتيح للعلامة التجارية جمع بيانات العملاء (معرفة نوع السيارة واحتياجاتها) للرد المباشر بأسعار مخصصة.\n* **بناء الثقة:** الربط بين اسم العلامة التجارية (Double M) وبين التميز، مع التركيز على سهولة تجربة العميل (التواصل المباشر والرد الفوري).",
+        "confidence": "normal",
         "processing_method": "gemini_video",
         "result_type": "video_understanding",
-        "confidence": "normal"
+        "summary": "### 2. الملخص الاستراتيجي:\n\n* **العرض الترويجي:** إطلاق حملة تخفيضات على بطاريات السيارات (ACDelco) مع ميزة الاستبدال (Trade-in) لتقديم سعر تنافسي.\n* **القيمة المضافة (Value-Add):** تقديم خدمات فحص مجانية للبطارية القديمة ونظام الشحن (الدينامو) لجذب العملاء المهتمين بالصيانة الوقائية.\n* **استراتيجية التفاعل (Engagement):** استخدام الـ Call-to-Action (CTA) عبر التعليقات، مما يعزز خوارزميات المنصة ويُتيح للعلامة التجارية جمع بيانات العملاء (معرفة نوع السيارة واحتياجاتها) للرد المباشر بأسعار مخصصة.\n* **بناء الثقة:** الربط بين اسم العلامة التجارية (Double M) وبين التميز، مع التركيز على سهولة تجربة العميل (التواصل المباشر والرد الفوري).",
+        "transcript": "التفريغ النصي:\n\n- (المتحدث 1): وأسعار الحلق بلشت، وهالمرة بلشت من عند البطاريات، أي بطارية راح تاخذها تستبدلها بالقديمة راح يكون عليها سعر كتير مميز. ومش بس هيك، راح تاخذ معها فحص مجاني على بطارية سيارتك القديمة والدينامو كمان راح افحصلك إياه.\n- (المتحدث 2): وشو ما تكون نوع سيارتك، بس عليك تنزل تحت بالتعليقات، تكتبلي كم أمبير بتاخد سيارتك وتخلي الباقي علينا.\n- (المتحدث 1): راح يوصلك التفاصيل والسعر مباشرة، والدبل إم (Double M) الفرق مش صدفة.\n\n---"
       }
     },
     {
@@ -665,7 +665,15 @@
       "cta": "إرسال رسالة",
       "ad_url": "https://www.facebook.com/ads/library/?id=1516219317117860",
       "video_url": "https://scontent.famm2-3.fna.fbcdn.net/o1/v/t2/f2/m412/AQN8-F3jm1Mq8_AP5e_WwReUeDY0j2rLcazoPUxMmj50w_csCglBJXxMLmBdVk8Wjpx7dLJG6Trf66W7KTVVzvh6oWxn5tICy4QGdbaJD1lleg.mp4?_nc_cat=110&_nc_oc=AdoRE2-y4itJbb_vTQdrVsc-9Np6-pZZwq2siwNKIptAZg_8RA5C8vsz--VJmtk6lHM&_nc_sid=b66105&_nc_ht=scontent.famm2-3.fna.fbcdn.net&_nc_ohc=lDWARhyMQ9UQ7kNvwEKYSq5&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE1MDAwODg3ODE4Mjg3ODYsImFzc2V0X2FnZV9kYXlzIjoyLCJ2aV91c2VjYXNlX2lkIjoxMjM3MywiZHVyYXRpb25fcyI6NDEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=2bd29676007e1436&_nc_vs=HBksFQIYRWZiX3Blcm1hbmVudC8zNzg0OTZFOEFDOTM0OUVFODg1NDc2MTU4M0YyNUZDQV9tdF8zX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0MwODY2MEJFMjE3QTQ2REJCQjRFMDIzM0E4RDI5OEQ2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbkysev1JSqBRUCKAJDMywXQETZmZmZmZoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=GheFOw56b-ajTmT4qMgZTw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeGm4np7qIMgzSnzb4EksO65jTXUirf_iYaNNdSKt_-JhqzzeOExGNyY9SzGZ5edtbqrUsEpXJ98-p1H4UbgzRwN&_nc_enc=VGq6OUikc2qV2kq-m8hWw9i0KBam2aBOjXVyUGTSvndWEYUX4P4BS-lvUG21xdsvxp68Yw_ciSim7xYLytgubcStUaEyLfK3v3eUdejJ6N_aI8SF7W3EXcoJQWQ&oh=00_AQZey2kfCbjYHBlurkT80G4kuYEaSsuW_AyDOHk1tzxKRg&oe=6B3D136A",
-      "image_url": ""
+      "image_url": "",
+      "analysis_status": "success",
+      "video_analysis": {
+        "transcript": "التفريغ النصي\n\"وهيك لما أحكيلك شاشة بتركب عندك فيش بفيش، هي هي الشاشة القديمة وتعال شوفلي الشاشة الجديدة اللي وصلت للدبليو إم، شاشة التيسلا الكبيرة اللي رح تركب على فورد فيوجن، وهيك ركبت شاشة التيسلا وزي ما أنت شايف، فيها يوتيوب، جوجل، ماب، بلاي ستور، وتشبك أبل كار بلاي، بتشبك عندك مية بالمية، وهيك الكاميرا الخلفية بتكون عندك واضحة، وهي الكاميرا مش تجارية، هي كاميرا كريفا التو كي المميزة، تخيل هاي السيارة الفورد فيوجن موديل قديم حولناها لجديد عن طريق هاي الشاشة، ولا وبتقدر تشبك عليها كاميرات 360 درجة، حابب تمتلك زي هيك شاشة مميزة على سيارتك، كل اللي عليك تكتبلي نوع سيارتك بالتعليقات حتى أزودك بباقي التفاصيل، والدبليو إم الفرق مش صدفة.\"\n\n---",
+        "summary": "### 2. الملخص الاستراتيجي\n* **استراتيجية \"قبل وبعد\":** يُبرز الفيديو التحول الجذري في المظهر الداخلي للسيارة (من شاشة تقليدية إلى شاشة ذكية بنمط \"تيسلا\")، مما يولد رغبة فورية لدى المشاهد في التحديث.\n* **التركيز على سهولة التركيب:** استخدم مصطلح \"فيش بفيش\" لطمأنة العميل تقنياً، مما يزيل حاجز الخوف من تعقيدات التركيب أو التلاعب بأسلاك السيارة الأصلية.\n* **إثبات الكفاءة (Proof Points):** عرض ميزات الشاشة (التطبيقات، دقة الكاميرا 2K، دعم كاميرات 360 درجة) لربط السعر بالقيمة الفنية والتكنولوجية.\n* **دعوة لاتخاذ إجراء (CTA) تفاعلية:** طلب نوع السيارة في التعليقات ليس مجرد وسيلة لخدمة العملاء، بل استراتيجية فعالة لرفع خوارزميات الفيديو وزيادة التفاعل.\n* **بناء الثقة:** اختيار \"ماركة\" معينة للكاميرا (كريفا) يُعطي انطباعاً بأن المركز يبيع منتجات ذات جودة عالية وليست تجارية رخيصة.",
+        "processing_method": "gemini_video",
+        "result_type": "video_understanding",
+        "confidence": "normal"
+      }
     },
     {
       "ad_id": "3004080889984828",
