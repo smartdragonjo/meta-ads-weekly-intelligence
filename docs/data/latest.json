@@ -2,7 +2,7 @@
   "scan_date": "2027-01-02",
   "total_ads": 32,
   "total_video_ads": 29,
-  "analyzed_video_ads": 26,
+  "analyzed_video_ads": 27,
   "failed_video_ads": 0,
   "competitors": [
     {
@@ -714,11 +714,11 @@
       "image_url": "",
       "analysis_status": "success",
       "video_analysis": {
-        "transcript": "بصفتي محللاً للمحتوى التسويقي المنافس، إليك تحليل الفيديو:\n\n التفريغ النصي للفيديو:\n\"عروض نهاية السنة وبداية السنة الجديدة بلشت، وبلشلك ياها بطقم المساطر 18 قطعة، تركب عندك على الأربع أبواب، والتابلو، والأرضيات، وأذان الأبواب، وجيب الأبواب، 18 قطعة بالكامل، راح تكون فقط لنهاية الأسبوع هاد؛ خميس، جمعة، سبت، بـ 13 دينار. كاب بيقولك على المساطر الضوئية، بستناكم بالفرعين، ولسه استنوا أقوى عروض رح تنزل على مستوى المملكة، سلام.\"",
-        "summary": "### 2. ملخص استراتيجي:\n*   **خطف الانتباه:** استخدام مؤثرات بصرية (إيموجي النار) وعبارة افتتاحية قوية مرتبطة بمواسم التخفيضات (عروض نهاية السنة) لزيادة الموثوقية.\n*   **استراتيجية الوضوح:** استعراض المنتج عملياً داخل السيارة، مما يوضح القيمة الجمالية والعملية للمشتري بدلاً من الاكتفاء بالوصف اللفظي.\n*   **صناعة \"الندرة\" و\"الاستعجال\":** تحديد فترة زمنية قصيرة جداً للعرض (3 أيام فقط) لدفع العميل لاتخاذ قرار شراء سريع (FOMO).\n*   **استراتيجية التسعير:** تقديم سعر تنافسي ومحدد بوضوح (13 دينار) مقابل حزمة مكونة من 18 قطعة، مما يجعل القيمة المدركة للمنتج مرتفعة جداً مقارنة بسعره.\n*   **تكتيك \"التشويق\" (Cliffhanger):** إنهاء الفيديو بالتلميح إلى عروض قادمة أكبر (\"لسه استنوا أقوى عروض\") لضمان متابعة الجمهور للحساب بشكل مستمر.",
+        "confidence": "normal",
         "processing_method": "gemini_video",
         "result_type": "video_understanding",
-        "confidence": "normal"
+        "summary": "### 2. ملخص استراتيجي:\n*   **خطف الانتباه:** استخدام مؤثرات بصرية (إيموجي النار) وعبارة افتتاحية قوية مرتبطة بمواسم التخفيضات (عروض نهاية السنة) لزيادة الموثوقية.\n*   **استراتيجية الوضوح:** استعراض المنتج عملياً داخل السيارة، مما يوضح القيمة الجمالية والعملية للمشتري بدلاً من الاكتفاء بالوصف اللفظي.\n*   **صناعة \"الندرة\" و\"الاستعجال\":** تحديد فترة زمنية قصيرة جداً للعرض (3 أيام فقط) لدفع العميل لاتخاذ قرار شراء سريع (FOMO).\n*   **استراتيجية التسعير:** تقديم سعر تنافسي ومحدد بوضوح (13 دينار) مقابل حزمة مكونة من 18 قطعة، مما يجعل القيمة المدركة للمنتج مرتفعة جداً مقارنة بسعره.\n*   **تكتيك \"التشويق\" (Cliffhanger):** إنهاء الفيديو بالتلميح إلى عروض قادمة أكبر (\"لسه استنوا أقوى عروض\") لضمان متابعة الجمهور للحساب بشكل مستمر.",
+        "transcript": "بصفتي محللاً للمحتوى التسويقي المنافس، إليك تحليل الفيديو:\n\n التفريغ النصي للفيديو:\n\"عروض نهاية السنة وبداية السنة الجديدة بلشت، وبلشلك ياها بطقم المساطر 18 قطعة، تركب عندك على الأربع أبواب، والتابلو، والأرضيات، وأذان الأبواب، وجيب الأبواب، 18 قطعة بالكامل، راح تكون فقط لنهاية الأسبوع هاد؛ خميس، جمعة، سبت، بـ 13 دينار. كاب بيقولك على المساطر الضوئية، بستناكم بالفرعين، ولسه استنوا أقوى عروض رح تنزل على مستوى المملكة، سلام.\""
       }
     },
     {
@@ -735,7 +735,15 @@
       "cta": "إرسال رسالة",
       "ad_url": "https://www.facebook.com/ads/library/?id=2134641870525282",
       "video_url": "https://scontent.famm2-3.fna.fbcdn.net/o1/v/t2/f2/m412/AQPwH8zcLoJ1yrpbMSyI-esZLu_xLHI91UeBblUF48zyOPh1-EXlGsdAAUSNKbNmhzo7aeokggTNf0T4ovrkXvk5QirzG2k-7KjIxjO2lypRCw.mp4?_nc_cat=110&_nc_oc=Ado0zsdnctLqTsv6qQQaHaVYeeSJrICY9iT30Gww2C1fx2_EEUsd6ViQMV3HXr23rsE&_nc_sid=b66105&_nc_ht=scontent.famm2-3.fna.fbcdn.net&_nc_ohc=7BPBfxJHnBYQ7kNvwEMmDcW&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4Mzg3MzczNjA2ODU4MTcsImFzc2V0X2FnZV9kYXlzIjoyLCJ2aV91c2VjYXNlX2lkIjoxMjM3MywiZHVyYXRpb25fcyI6MjcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=6958e8bbf126b86d&_nc_vs=HBksFQIYRWZiX3Blcm1hbmVudC81Qzk1OEU4RDZEMzM0ODk4OUZFOTExODBBQjgxMTgwQl9tdF8zX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0Q1NTBBOTE2MDg3QTRGMDJCMkQ4NEZFMkYyN0MzMTA5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbyq8DzzJTEBhUCKAJDMywXQDsQ5WBBiTcYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=ab2r6Q3KKdgstp-qAm-DRA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeED3RfMeaqtQxAsk1C6GvXpC7D6Tu8-p1YLsPpO7z6nVjCQUF3dFBgR6oMAwrQu7T_E6YeaFDxkTfERUqvOh444&_nc_enc=VJuSAWfT9bQ2lGj0OhopSZ1DcPQqFAq-FPuJXVHgJqUQIMO1pA16EAqfW8VMBUszizsaw_KzgzOJbiPbJmgkm_hdcW_SDa0CUO1eEpf1W2o38G9525MQrnWEB1Y&oh=00_AQYmI6I0-IsMnkJOEWJQkoz2cniR9y4-kr7_PzznrwQoow&oe=6B3E7C16",
-      "image_url": ""
+      "image_url": "",
+      "analysis_status": "success",
+      "video_analysis": {
+        "transcript": "بصفتي محلل محتوى منافس، إليك تحليل الفيديو:\n\n التفريغ النصي:\n\"إذا أنت مدخن ركز معي بس ثواني. طلع لي الأحرف، بتنقص على نوع سيارتك مخصص كامل 100% ومكتوب عليها نوع سيارتك. موجود منها الأسود، والأسود وخط نِقِل. موجود لجميع أنواع السيارات، هوايات مخصص وراح يكون عليهم عرض مميز وسعر مميز صراحة وما راح يتكرر. الحق العرض: خميس، جمعة، سبت. بنستناكم بالفرعين: دوار الحويان، وعمان الحرية مول. وزي ما عودناكم: الدبل أم، الفرق مش صدفة\".",
+        "summary": "### 2. الملخص الاستراتيجي:\n*   **الجمهور المستهدف:** استهداف مباشر لفئة \"المدخنين\" من سائقي السيارات، مما يخلق حاجة فورية للمنتج.\n*   **عامل التميز:** التأكيد على \"التخصيص\" (Customization)، حيث يتم قص الهوايات لتناسب كل موديل سيارة بدقة 100%، مع إمكانية وجود شعار السيارة عليها.\n*   **استراتيجية التسعير والتحفيز:** استخدام \"خلق الندرة\" (Urgency) عبر تحديد موعد محدد للعرض (خميس، جمعة، سبت) والتأكيد على أن العرض \"لن يتكرر\".\n*   **تعدد الخيارات:** تنوع المنتج (الأسود السادة، الأسود مع الخط) يلبي ذائقة شريحة أوسع من العملاء.\n*   **استغلال الموقع الجغرافي:** التذكير بفرعي المحل (الحويان والحرية مول) لتعزيز الحضور المادي للعلامة التجارية.\n*   **بناء الثقة:** استخدام شعار المحل \"الفرق مش صدفة\" لترسيخ هوية العلامة التجارية والتميز عن المنافسين.",
+        "processing_method": "gemini_video",
+        "result_type": "video_understanding",
+        "confidence": "normal"
+      }
     },
     {
       "ad_id": "1057440247440358",
