@@ -2,7 +2,7 @@
   "scan_date": "2027-01-02",
   "total_ads": 32,
   "total_video_ads": 29,
-  "analyzed_video_ads": 22,
+  "analyzed_video_ads": 23,
   "failed_video_ads": 0,
   "competitors": [
     {
@@ -618,11 +618,11 @@
       "image_url": "",
       "analysis_status": "success",
       "video_analysis": {
-        "transcript": "بصفتي محلل محتوى فيديو منافس، إليك تحليل الفيديو بناءً على الهيكل المطلوب:\n\n التفريغ النصي للفيديو\n\n\"وأسعار الحلق بلشت، وهالمرة بلشت من عند البطاريات. أي بطارية رح تاخدها وتستبدلها بالقديمة، رح يكون عليها سعر كتير مميز، ومش بس هيك.. رح تاخد معها فحص مجاني على بطارية سيارتك القديمة، والدينامو كمان رح أفحص لك إياه.\n\nوشو ما تكون نوع سيارتك بس عليك تنزل تحت بالتعليقات وتكتب لي كم أمبير بتاخد سيارتك، وتخلي الباقي علينا، رح يوصلك التفاصيل والسعر مباشرة. والدبل إم الفرق مش صدفة.\"\n\n---",
-        "summary": "### 2. ملخص استراتيجي ذكي\n\n* **تحديد الجمهور المستهدف:** أصحاب السيارات الذين يعانون من مشاكل تقنية أو يحتاجون لاستبدال دوري للبطاريات.\n* **استراتيجية جذب الانتباه (Hook):** استخدام مصطلح \"أسعار الحلق\" كعنوان تسويقي قوي ومثير للفضول، مع التركيز على \"عرض الاستبدال\" لتحفيز المبيعات.\n* **خلق قيمة مضافة:** عرض خدمات مجانية (فحص البطارية والدينامو) كعنصر تفضيلي ومجاني (Value-add) يرفع من معدل التحويل (Conversion Rate) بعيداً عن مجرد خفض السعر.\n* **استراتيجية التفاعل (Engagement Trigger):** دعوة الجمهور للتعليق بتحديد نوع السيارة والأمبير؛ وهي حركة ذكية لزيادة وصول الفيديو (Algorithm reach) والحصول على \"عملاء محتملين\" (Leads) يمكن التواصل معهم مباشرة.\n* **بناء الهوية (Branding):** التأكيد على الشعار التسويقي \"الفرق مش صدفة\" لترسيخ اسم العلامة التجارية (Double M) في ذهن المشاهد وربطه بالجودة والتميز في الخدمة.",
+        "confidence": "normal",
         "processing_method": "gemini_video",
         "result_type": "video_understanding",
-        "confidence": "normal"
+        "summary": "### 2. ملخص استراتيجي ذكي\n\n* **تحديد الجمهور المستهدف:** أصحاب السيارات الذين يعانون من مشاكل تقنية أو يحتاجون لاستبدال دوري للبطاريات.\n* **استراتيجية جذب الانتباه (Hook):** استخدام مصطلح \"أسعار الحلق\" كعنوان تسويقي قوي ومثير للفضول، مع التركيز على \"عرض الاستبدال\" لتحفيز المبيعات.\n* **خلق قيمة مضافة:** عرض خدمات مجانية (فحص البطارية والدينامو) كعنصر تفضيلي ومجاني (Value-add) يرفع من معدل التحويل (Conversion Rate) بعيداً عن مجرد خفض السعر.\n* **استراتيجية التفاعل (Engagement Trigger):** دعوة الجمهور للتعليق بتحديد نوع السيارة والأمبير؛ وهي حركة ذكية لزيادة وصول الفيديو (Algorithm reach) والحصول على \"عملاء محتملين\" (Leads) يمكن التواصل معهم مباشرة.\n* **بناء الهوية (Branding):** التأكيد على الشعار التسويقي \"الفرق مش صدفة\" لترسيخ اسم العلامة التجارية (Double M) في ذهن المشاهد وربطه بالجودة والتميز في الخدمة.",
+        "transcript": "بصفتي محلل محتوى فيديو منافس، إليك تحليل الفيديو بناءً على الهيكل المطلوب:\n\n التفريغ النصي للفيديو\n\n\"وأسعار الحلق بلشت، وهالمرة بلشت من عند البطاريات. أي بطارية رح تاخدها وتستبدلها بالقديمة، رح يكون عليها سعر كتير مميز، ومش بس هيك.. رح تاخد معها فحص مجاني على بطارية سيارتك القديمة، والدينامو كمان رح أفحص لك إياه.\n\nوشو ما تكون نوع سيارتك بس عليك تنزل تحت بالتعليقات وتكتب لي كم أمبير بتاخد سيارتك، وتخلي الباقي علينا، رح يوصلك التفاصيل والسعر مباشرة. والدبل إم الفرق مش صدفة.\"\n\n---"
       }
     },
     {
@@ -639,7 +639,15 @@
       "cta": "إرسال رسالة",
       "ad_url": "https://www.facebook.com/ads/library/?id=2316055105918270",
       "video_url": "https://scontent.famm2-3.fna.fbcdn.net/o1/v/t2/f2/m412/AQNbtz8Dyz6KTE0r7ps0nvcy5gV6s0K_ZlXsQAKLr2UoopssMPuiL0USNFNhEh8Va84SFB9RNyuTkedWF6h5ynrKY8h1K9jZ9ZwJj5u6HP0hUA.mp4?_nc_cat=102&_nc_oc=Adp5PmTrjApU4UYCGzoBUXw60TV_AJJAYYnQwsIjSz9TcbnJzjwUrwsZQoyRn1hH6qo&_nc_sid=b66105&_nc_ht=scontent.famm2-3.fna.fbcdn.net&_nc_ohc=OnQ-xzksq98Q7kNvwFHwdox&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwOTAxNDA4NTM0ODQ4ODAsImFzc2V0X2FnZV9kYXlzIjoyLCJ2aV91c2VjYXNlX2lkIjoxMjM3MywiZHVyYXRpb25fcyI6MjcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=7460ea949992ae42&_nc_vs=HBksFQIYRWZiX3Blcm1hbmVudC9DNTUzRTk4MEYzNUY0N0Q4QkY3MTExRTcyRUY0MzM3QV9tdF8zX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzIwNzM4ODNFODg1QTQ1MjQ4ODMwNDY2NzVBOTgyQzVCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACag9Z2lxt7vAxUCKAJDMywXQDvMzMzMzM0YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=ab2r6Q3KKdgstp-qAm-DRA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeEgHVRmZPyeM5wqH2WzJgyMM6lHaTDOWxwzqUdpMM5bHCxbJGs6A_JzFeJTKqroaaKD9M-hqUPkR8vwAUzEOMVM&_nc_enc=VB9tMPvHHax9xUQ1ZUv6ICmI9zTB_HhqA65G0nOWA6v6ZYGc4rBwY2-txnpdNvlz8lBWeh5tcXx9PgrcPeblX_N9GcYDNUaMmA_HlGthbZiHmKkiDnp-NJsVUIM&oh=00_AQZslj-oASS9rbPTz2PVDJ8bHeUwP9K5n7MctvEw59I9EQ&oe=6B3E9622",
-      "image_url": ""
+      "image_url": "",
+      "analysis_status": "success",
+      "video_analysis": {
+        "transcript": "- \"وراح تكون ورشة كاملة بسيارتك، اشتراك لسيارتك، بالإضافة لمنفاخ لعجال سيارتك، وشاحن لتلفونك، وكشاف، وبطارية ليثيوم، وبتقدر تحدد قديه بدك تنفخ العجل، زي ما أنت شايف... وبس يوصل لحد المعين لحاله راح يطفي. كان ينباع 80 دينار، اليوم قاعد بقولك خميس جمعة سبت، بمناسبة السنة الجديدة راح يكون فقط بـ 25 دينار، والحق هذا العرض وراح يكون فقط لفترة محدودة، خميس جمعة سبت، والكمية موجودة، نستناكم بالفروع وأهلاً وسهلاً بالجميع.\"",
+        "summary": "### 2.\n*   **استغلال عامل الندرة والوقت:** استخدام خصم كبير ومؤقت (من 80 إلى 25 دينار) لفترة \"خميس-جمعة-سبت\" لخلق شعور بالاستعجال (FOMO) لدى العميل.\n*   **التركيز على القيمة العملية (Value-for-Money):** عرض المنتج كأداة \"10 في 1\" متعددة الوظائف، مما يبرز فائدته الاستثنائية مقابل سعره المخفض.\n*   **الاستعراض التوضيحي (Product Demo):** يعزز الفيديو الثقة من خلال العرض البصري المباشر لسهولة استخدام الجهاز (مثلاً: ميزة التوقف التلقائي عند النفخ).\n*   **دعوة واضحة لاتخاذ إجراء (CTA):** دعوة صريحة ومباشرة لزيارة الفروع مع التأكيد على توافر الكمية، مما يحفز التوجه الفوري للشراء.",
+        "processing_method": "gemini_video",
+        "result_type": "video_understanding",
+        "confidence": "normal"
+      }
     },
     {
       "ad_id": "1676619086732292",
