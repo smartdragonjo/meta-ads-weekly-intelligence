@@ -2,7 +2,7 @@
   "scan_date": "2027-01-02",
   "total_ads": 32,
   "total_video_ads": 29,
-  "analyzed_video_ads": 27,
+  "analyzed_video_ads": 28,
   "failed_video_ads": 0,
   "competitors": [
     {
@@ -738,11 +738,11 @@
       "image_url": "",
       "analysis_status": "success",
       "video_analysis": {
-        "transcript": "بصفتي محلل محتوى منافس، إليك تحليل الفيديو:\n\n التفريغ النصي:\n\"إذا أنت مدخن ركز معي بس ثواني. طلع لي الأحرف، بتنقص على نوع سيارتك مخصص كامل 100% ومكتوب عليها نوع سيارتك. موجود منها الأسود، والأسود وخط نِقِل. موجود لجميع أنواع السيارات، هوايات مخصص وراح يكون عليهم عرض مميز وسعر مميز صراحة وما راح يتكرر. الحق العرض: خميس، جمعة، سبت. بنستناكم بالفرعين: دوار الحويان، وعمان الحرية مول. وزي ما عودناكم: الدبل أم، الفرق مش صدفة\".",
-        "summary": "### 2. الملخص الاستراتيجي:\n*   **الجمهور المستهدف:** استهداف مباشر لفئة \"المدخنين\" من سائقي السيارات، مما يخلق حاجة فورية للمنتج.\n*   **عامل التميز:** التأكيد على \"التخصيص\" (Customization)، حيث يتم قص الهوايات لتناسب كل موديل سيارة بدقة 100%، مع إمكانية وجود شعار السيارة عليها.\n*   **استراتيجية التسعير والتحفيز:** استخدام \"خلق الندرة\" (Urgency) عبر تحديد موعد محدد للعرض (خميس، جمعة، سبت) والتأكيد على أن العرض \"لن يتكرر\".\n*   **تعدد الخيارات:** تنوع المنتج (الأسود السادة، الأسود مع الخط) يلبي ذائقة شريحة أوسع من العملاء.\n*   **استغلال الموقع الجغرافي:** التذكير بفرعي المحل (الحويان والحرية مول) لتعزيز الحضور المادي للعلامة التجارية.\n*   **بناء الثقة:** استخدام شعار المحل \"الفرق مش صدفة\" لترسيخ هوية العلامة التجارية والتميز عن المنافسين.",
+        "confidence": "normal",
         "processing_method": "gemini_video",
         "result_type": "video_understanding",
-        "confidence": "normal"
+        "summary": "### 2. الملخص الاستراتيجي:\n*   **الجمهور المستهدف:** استهداف مباشر لفئة \"المدخنين\" من سائقي السيارات، مما يخلق حاجة فورية للمنتج.\n*   **عامل التميز:** التأكيد على \"التخصيص\" (Customization)، حيث يتم قص الهوايات لتناسب كل موديل سيارة بدقة 100%، مع إمكانية وجود شعار السيارة عليها.\n*   **استراتيجية التسعير والتحفيز:** استخدام \"خلق الندرة\" (Urgency) عبر تحديد موعد محدد للعرض (خميس، جمعة، سبت) والتأكيد على أن العرض \"لن يتكرر\".\n*   **تعدد الخيارات:** تنوع المنتج (الأسود السادة، الأسود مع الخط) يلبي ذائقة شريحة أوسع من العملاء.\n*   **استغلال الموقع الجغرافي:** التذكير بفرعي المحل (الحويان والحرية مول) لتعزيز الحضور المادي للعلامة التجارية.\n*   **بناء الثقة:** استخدام شعار المحل \"الفرق مش صدفة\" لترسيخ هوية العلامة التجارية والتميز عن المنافسين.",
+        "transcript": "بصفتي محلل محتوى منافس، إليك تحليل الفيديو:\n\n التفريغ النصي:\n\"إذا أنت مدخن ركز معي بس ثواني. طلع لي الأحرف، بتنقص على نوع سيارتك مخصص كامل 100% ومكتوب عليها نوع سيارتك. موجود منها الأسود، والأسود وخط نِقِل. موجود لجميع أنواع السيارات، هوايات مخصص وراح يكون عليهم عرض مميز وسعر مميز صراحة وما راح يتكرر. الحق العرض: خميس، جمعة، سبت. بنستناكم بالفرعين: دوار الحويان، وعمان الحرية مول. وزي ما عودناكم: الدبل أم، الفرق مش صدفة\"."
       }
     },
     {
@@ -759,7 +759,15 @@
       "cta": "إرسال رسالة",
       "ad_url": "https://www.facebook.com/ads/library/?id=1057440247440358",
       "video_url": "https://scontent.famm12-1.fna.fbcdn.net/o1/v/t2/f2/m412/AQMmMW77-mn2ssZyrNBRpEJk3hF7WGwUmcd-mhKFtFMCTbuH1kLhkwhMCJuUp7bU2c8GqaD9yXCWHYQ__RM3Aq5rlofarRUBspg5nbEvVK_2SA.mp4?_nc_cat=103&_nc_oc=AdpzqJT1Klw41Ab3jeA2oJHVD1aysMa2PRe8SDCyFGxT5MqjwFiwBAGEa-CEQo5xYog&_nc_sid=b66105&_nc_ht=scontent.famm12-1.fna.fbcdn.net&_nc_ohc=hi_Kp0WrcjkQ7kNvwGbETqS&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExNjE5ODIxNzY2NDEwMTgsImFzc2V0X2FnZV9kYXlzIjoxLCJ2aV91c2VjYXNlX2lkIjoxMjM3MywiZHVyYXRpb25fcyI6MzksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=803857fa7db1f9ca&_nc_vs=HBksFQIYRWZiX3Blcm1hbmVudC85RDhEMThDREExREY0NEE3OTM5NDdGMzlDOTgzODAwMF9tdF8zX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNGRjQwMzAyODFBMTQxMTg5MDY3QkFBMkU1MkNGRUJEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb0__3tobSQBBUCKAJDMywXQEPd0vGp--cYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=ab2r6Q3KKdgstp-qAm-DRA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeE1PKVEK9WM3vyPpWDksc9eTx4hmzxAshRPHiGbPECyFIYT1DvoKk-TJoJaCLQnEoyP5wycCfazCPYjmdECIWOW&_nc_enc=VF6Q_as--SHAS9T74udG5kM830k951q8eDGYrIfY0F9fuIePvNYRxwo_ra7dToMBbyy0QmWWL3yK7FOfvkEO40siMZBKFuV424Inn1Y9PbTpbY0ShYAWuzVgaNU&oh=00_AQamr_U-XEt_YZohkLZjobJW6NppM7uu1Q0pkrXMTFkkFw&oe=6B3E5FF5",
-      "image_url": ""
+      "image_url": "",
+      "analysis_status": "success",
+      "video_analysis": {
+        "transcript": "بصفتي محللاً للمحتوى التسويقي المنافس، إليك تحليل الفيديو:\n\n التفريغ النصي للفيديو:\n\n\"سيرتك من بره إلنا نصيب لعروض نهاية السنة. هوايات الأسود السادة أو الخط النيكل فقط بـ 9 دنانير عند الدبل إم. مضخة الغسيل مع بطاريتين 48 فولت بدل 35 دينار فقط بـ 15 دينار. وطقم الليد الليزر اللي بيركب على سيارتك فيش بفيش فقط بـ 9 دنانير. ومع كل طقم مساحات راح تاخذ مية المساحات الكاريفا الأصلي فقط بدينارين ونصف. وبدينار واحد تقدر تجدد لون سيارتك مع بوليش الإتش زيرو الأصلي بدل 7 دنانير. والعروض طبعاً معكم خميس وجمعة وسبت اللي هو بتاريخ 31/12 وبـ 1/1 و2/1، دبل إم.. الفرق مش صدفة.\"\n\n---",
+        "summary": "### 2. ملخص استراتيجي:\n\n* **أسلوب الجذب:** يعتمد الفيديو أسلوب \"العرض المحدود\" (Limited Time Offer) لزيادة شعور العميل بالاستعجال (Urgency).\n* **إستراتيجية التسعير:** استخدام أسلوب المقارنة السعرية (السعر القديم المشطوب vs السعر الجديد المخفض) لتعزيز قيمة الصفقة في نظر المشاهد.\n* **استهداف الشريحة:** التركيز على فئة الشباب ومحبي تعديل السيارات (Car Enthusiasts) من خلال المنتجات المختارة (إضاءة، مساحات، أدوات غسيل، مستحضرات تجميل للسيارة).\n* **الوضوح في التنفيذ:** الانتقال السريع بين المنتجات مع عرض سعر كل منتج بوضوح يمنع التشتت ويجعل العرض مباشراً.\n* **النداء للعمل (CTA):** تحديد أيام محددة (نهاية العام وبداية العام الجديد) يربط المحل بحدث زمني يرتبط في أذهان الناس بالموسمية والتخفيضات.\n* **العلامة التجارية:** تعزيز شعار المحل \"دبل إم\" في بداية ونهاية المقطع لترسيخ الهوية البصرية والذهنية.",
+        "processing_method": "gemini_video",
+        "result_type": "video_understanding",
+        "confidence": "normal"
+      }
     },
     {
       "ad_id": "1829827534740754",
